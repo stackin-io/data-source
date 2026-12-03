@@ -2,32 +2,66 @@
   "context": "svrs/nfe/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos",
-  "generated_at": "2026-12-02T06:24:45+00:00",
-  "started_at": "2026-12-02T06:24:40+00:00",
-  "duration_s": 5.19,
+  "generated_at": "2026-12-03T10:52:22+00:00",
+  "started_at": "2026-12-03T10:52:15+00:00",
+  "duration_s": 7.2,
   "totals": {
-    "discovered": 106,
-    "persisted": 0,
+    "discovered": 109,
+    "persisted": 3,
     "skipped": 100,
     "failed": 0
   },
   "items": [
     {
-      "slug": "2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional",
-      "title": "Nota Técnica 2026.005 v1.00 - RTC - Simples Nacional",
-      "description": "Nota Técnica 2026.005 v1.00 - RTC - Simples Nacional",
-      "published_at": "2026-10-30",
-      "source_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.005_v1.00_RTC_SimplesNacional.pdf",
-      "folder": "data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional",
+      "slug": "2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional",
+      "title": "Nota Técnica 2026.005 v1.01 - RTC - Simples Nacional",
+      "description": "Nota Técnica 2026.005 v1.01 - RTC - Simples Nacional",
+      "published_at": "2026-12-02",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.005_v1.01_RTC_SimplesNacional.pdf",
+      "folder": "data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional",
       "files": [
-        "data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional/nt-2026.005-v1.00-rtc-simplesnacional.pdf"
+        "data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional/nt-2026.005-v1.01-rtc-simplesnacional.pdf"
       ],
       "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional/nt-2026.005-v1.00-rtc-simplesnacional.pdf"
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional/nt-2026.005-v1.01-rtc-simplesnacional.pdf"
       ],
-      "downloaded_at": "",
-      "status": "skipped"
+      "downloaded_at": "2026-12-03T10:52:16+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-02_nota-tecnica-2026.006-v1.02-rtc-vinculacao-pagamento",
+      "title": "Nota Técnica 2026.006 v1.02 - RTC - Vinculação Pagamento",
+      "description": "Nota Técnica 2026.006 v1.02 - RTC - Vinculação Pagamento",
+      "published_at": "2026-12-02",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.006_v1.02_RTC_VinculacaoPagamento.pdf",
+      "folder": "data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.006-v1.02-rtc-vinculacao-pagamento",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.006-v1.02-rtc-vinculacao-pagamento",
+      "files": [
+        "data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.006-v1.02-rtc-vinculacao-pagamento/nt-2026.006-v1.02-rtc-vinculacaopagamento.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.006-v1.02-rtc-vinculacao-pagamento/nt-2026.006-v1.02-rtc-vinculacaopagamento.pdf"
+      ],
+      "downloaded_at": "2026-12-03T10:52:17+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-02_nota-tecnica-2026.008-v1.02-valor-liquido",
+      "title": "Nota Técnica 2026.008 v1.02 - Valor Líquido",
+      "description": "Nota Técnica 2026.008 v1.02 - Valor Líquido",
+      "published_at": "2026-12-02",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.008_v1.02_RTC_ValorLiquido.pdf",
+      "folder": "data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.008-v1.02-valor-liquido",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.008-v1.02-valor-liquido",
+      "files": [
+        "data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.008-v1.02-valor-liquido/nt-2026.008-v1.02-rtc-valorliquido.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.008-v1.02-valor-liquido/nt-2026.008-v1.02-rtc-valorliquido.pdf"
+      ],
+      "downloaded_at": "2026-12-03T10:52:17+00:00",
+      "status": "ok"
     },
     {
       "slug": "2026-10-30_nota-tecnica-2025.002-v1.53-rtc",
@@ -93,6 +127,23 @@
       ],
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.007-v1.11/nt2026.007-v1.11-emissao-nf-e-sem-ie.pdf"
+      ],
+      "downloaded_at": "",
+      "status": "skipped"
+    },
+    {
+      "slug": "2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional",
+      "title": "Nota Técnica 2026.005 v1.00 - RTC - Simples Nacional",
+      "description": "Nota Técnica 2026.005 v1.00 - RTC - Simples Nacional",
+      "published_at": "2026-10-30",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.005_v1.00_RTC_SimplesNacional.pdf",
+      "folder": "data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional",
+      "files": [
+        "data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional/nt-2026.005-v1.00-rtc-simplesnacional.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional/nt-2026.005-v1.00-rtc-simplesnacional.pdf"
       ],
       "downloaded_at": "",
       "status": "skipped"
@@ -1343,7 +1394,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-02T06:24:41+00:00",
+      "downloaded_at": "2026-12-03T10:52:18+00:00",
       "status": "empty"
     },
     {
@@ -1933,7 +1984,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-02T06:24:42+00:00",
+      "downloaded_at": "2026-12-03T10:52:19+00:00",
       "status": "empty"
     },
     {
@@ -1946,7 +1997,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-02T06:24:43+00:00",
+      "downloaded_at": "2026-12-03T10:52:20+00:00",
       "status": "empty"
     },
     {
@@ -1959,7 +2010,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-02T06:24:44+00:00",
+      "downloaded_at": "2026-12-03T10:52:20+00:00",
       "status": "empty"
     },
     {
@@ -1972,7 +2023,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-02T06:24:44+00:00",
+      "downloaded_at": "2026-12-03T10:52:21+00:00",
       "status": "empty"
     },
     {
@@ -1985,7 +2036,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-02T06:24:45+00:00",
+      "downloaded_at": "2026-12-03T10:52:22+00:00",
       "status": "empty"
     },
     {
