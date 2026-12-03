@@ -39,6 +39,7 @@ geckodriver
 *.pfx
 *.p12
 *.pem
+!data_source/certs/*.pem
 *.key
 *.jks
 *.keystore

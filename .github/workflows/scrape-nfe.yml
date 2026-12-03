@@ -3,6 +3,7 @@ name: scrape-nfe
 on:
   schedule:
     - cron: "0 9 * * *"
+    - cron: "17 21 * * *"
   workflow_dispatch:
 
 concurrency:
@@ -38,18 +39,28 @@ jobs:
         run: poetry install --no-interaction --no-ansi
 
       - name: Run NFe Esquemas XML scraper
+        id: esquemas
+        continue-on-error: true
         run: poetry run data-source scrape nfe/esquemas-xml --out ./data
 
       - name: Run NFe Notas Técnicas scraper
+        id: notas
+        continue-on-error: true
         run: poetry run data-source scrape nfe/notas-tecnicas --out ./data
 
       - name: Run NFe Informes Técnicos scraper
+        id: informes
+        continue-on-error: true
         run: poetry run data-source scrape nfe/informes-tecnicos --out ./data
 
       - name: Run NFe Diversos scraper
+        id: diversos
+        continue-on-error: true
         run: poetry run data-source scrape nfe/diversos --out ./data
 
       - name: Run NFe Manuais scraper
+        id: manuais
+        continue-on-error: true
         run: poetry run data-source scrape nfe/manuais --out ./data
 
       - name: Merge new files through a pull request
@@ -57,6 +68,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: .github/scripts/commit-data.sh nfe
+
+      - name: Fail when any NF-e scrape failed
+        if: contains(join(steps.*.outcome, ','), 'failure')
+        run: |
+          echo "::error::At least one NF-e scrape failed. The others were committed; see the steps above."
+          exit 1
 
       - name: Alert Discord on failure
         if: failure()

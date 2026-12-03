@@ -2,11 +2,14 @@ from __future__ import annotations
 
 import hashlib
 import re
+import ssl
 import time
 import unicodedata
 from dataclasses import dataclass
+from importlib import resources
 from urllib.parse import unquote, urlparse
 
+import certifi
 import httpx
 from tenacity import retry, retry_if_exception_type, stop_after_attempt, wait_exponential
 
@@ -23,6 +26,17 @@ _CONTENT_TYPE_EXT = {
     "application/vnd.openxmlformats-officedocument.wordprocessingml.document": ".docx",
     "application/octet-stream": ".bin",
 }
+
+EXTRA_CA_FILES = ("isrg-root-yr-cross-x1.pem",)
+
+
+def build_ssl_context() -> ssl.SSLContext:
+    """Verifying context: certifi's roots plus the intermediates in `data_source/certs`."""
+    ctx = ssl.create_default_context(cafile=certifi.where())
+    certs = resources.files("data_source.certs")
+    for name in EXTRA_CA_FILES:
+        ctx.load_verify_locations(cadata=certs.joinpath(name).read_text(encoding="ascii"))
+    return ctx
 
 
 @dataclass(frozen=True)
@@ -50,7 +64,12 @@ class Downloader:
         self._retry_max_wait_s = retry_max_wait_s
         self._throttle_s = throttle_ms / 1000.0
         headers = {"User-Agent": user_agent} if user_agent else {}
-        self._client = httpx.Client(timeout=timeout_s, follow_redirects=True, headers=headers)
+        self._client = httpx.Client(
+            timeout=timeout_s,
+            follow_redirects=True,
+            headers=headers,
+            verify=build_ssl_context(),
+        )
         self._log = get_logger(__name__)
         self._last_request_at = 0.0
 
