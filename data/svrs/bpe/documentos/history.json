@@ -856,5 +856,16 @@
       "skipped": 32,
       "failed": 0
     }
+  },
+  {
+    "started_at": "2026-12-03T10:52:32+00:00",
+    "generated_at": "2026-12-03T10:52:35+00:00",
+    "duration_s": 3.47,
+    "totals": {
+      "discovered": 32,
+      "persisted": 4,
+      "skipped": 28,
+      "failed": 0
+    }
   }
 ]
