@@ -2,7 +2,7 @@ name: scrape-svrs
 
 on:
   schedule:
-    - cron: "0 9 * * *"
+    - cron: "10 9 * * *"
     - cron: "23 21 * * *"
   workflow_dispatch:
 
