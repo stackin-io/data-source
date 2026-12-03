@@ -47,9 +47,11 @@ print(data["generated_at"], "→", len(data["entries"]), "docs")
 
 ## Como funciona
 
-**Uma vez por dia, às 09:00 UTC**, um robô varre os portais oficiais, identifica o que é novidade em relação à última passagem, baixa os arquivos, descompacta os ZIPs, e organiza tudo por data de publicação. Cada documento fica numa pasta própria com título completo, data e todos os arquivos que compõem o pacote.
+**Duas vezes por dia, a partir das 09:00 e das 21:17 UTC**, um robô varre os portais oficiais, identifica o que é novidade em relação à última passagem, baixa os arquivos, descompacta os ZIPs, e organiza tudo por data de publicação. Cada documento fica numa pasta própria com título completo, data e todos os arquivos que compõem o pacote.
 
-NF-e, SVRS, a tabela de cBenef de SC, a CNAE do IBGE e o Anexo XI do MEI rodam no GitHub Actions (`.github/workflows/`). A NFS-e roda num runner próprio, porque o gov.br derruba conexões vindas dos runners do GitHub.
+NF-e, SVRS, a tabela de cBenef de SC, a CNAE do IBGE e o Anexo XI do MEI rodam no GitHub Actions (`.github/workflows/`). Cada workflow tem dois crons, com cerca de 12 horas de intervalo, porque o GitHub atrasa ou descarta execuções agendadas; como o scrape pula o que já está espelhado, a segunda passada só baixa o que faltou. Todos compartilham o grupo de concorrência `scrape-data-source`, então duas execuções nunca se sobrepõem. No workflow da NF-e, cada seção roda mesmo se outra falhar: o que foi baixado é commitado e o job termina em falha, apontando a seção que falhou.
+
+O download HTTP verifica TLS contra o bundle do `certifi` mais os certificados intermediários em `data_source/certs/`. Hoje há um: o `Root YR` da Let's Encrypt com assinatura cruzada pela `ISRG Root X1`, que o portal da NF-e não envia na cadeia. A confiança continua ancorada numa raiz do `certifi`; a verificação nunca é desligada. A NFS-e roda num runner próprio, porque o gov.br derruba conexões vindas dos runners do GitHub.
 
 Nenhum scrape escreve direto em `master`. Quando há arquivo novo, o `.github/scripts/commit-data.sh` commita no branch `chore/scrape-<contexto>-<AAAAMMDD-HHMM>` (`chore(data): scheduled <contexto> scrape …`), abre um pull request, liga o auto-merge (squash) e espera o merge, que acontece quando os checks obrigatórios (`gitflow`, `conventional-commit`) passam; depois apaga o branch. Sem arquivo novo, não há pull request. No Actions, o PR é aberto com o `GITHUB_TOKEN`, que não dispara workflows de `pull_request`, então o script dispara `gitflow` e `conventional-commit` no branch por `workflow_dispatch`. Check run de `workflow_dispatch` não entra no PR, então cada um publica o resultado como commit status com o mesmo nome no SHA do branch, que é o que o ruleset lê.
 
@@ -133,7 +135,7 @@ Base: `https://raw.githubusercontent.com/stackin-io/data-source/master/data/`
 
 ### Manifest JSON (integração via código)
 
-Sua aplicação consome o manifest diretamente e reage a mudanças. Recomendado consultar uma vez por dia após 09:15 UTC e comparar `generated_at` com a última leitura.
+Sua aplicação consome o manifest diretamente e reage a mudanças. Recomendado consultar duas vezes por dia, após 12:30 e 00:30 UTC, e comparar `generated_at` com a última leitura.
 
 - **Sitemap geral:** `https://raw.githubusercontent.com/stackin-io/data-source/master/data/manifest.json`
 - **Histórico por fonte:** `.../data/<fonte>/history.json`
