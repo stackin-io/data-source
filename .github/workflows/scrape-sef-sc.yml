@@ -3,6 +3,7 @@ name: scrape-sef-sc
 on:
   schedule:
     - cron: "0 9 * * *"
+    - cron: "47 21 * * *"
   workflow_dispatch:
 
 concurrency:
