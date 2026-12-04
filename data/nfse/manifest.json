@@ -2,13 +2,13 @@
   "context": "nfse",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse",
-  "generated_at": "2026-12-03T09:01:48+00:00",
-  "started_at": "2026-12-03T09:01:44+00:00",
-  "duration_s": 4.02,
+  "generated_at": "2026-12-04T09:01:20+00:00",
+  "started_at": "2026-12-04T09:01:18+00:00",
+  "duration_s": 1.73,
   "totals": {
     "discovered": 47,
-    "persisted": 2,
-    "skipped": 45,
+    "persisted": 0,
+    "skipped": 47,
     "failed": 0
   },
   "items": [
@@ -630,8 +630,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-009-versao-1.02-23102026/nt-009-se-cgnfse-v1-02.pdf"
       ],
-      "downloaded_at": "2026-12-03T09:01:48+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "undated_rtc-anexovi-leiautesrnrtcibscbs-v1.04.02-nt009-v1.02",
@@ -647,8 +647,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-anexovi-leiautesrnrtcibscbs-v1.04.02-nt009-v1.02/anexovi-leiautesrn_rtc_ibscbs-v1-04-02-nt009.xlsx"
       ],
-      "downloaded_at": "2026-12-03T09:01:48+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "undated_rtc-anexovii-indopibscbsv1.03.00-nt009-v1.01",
