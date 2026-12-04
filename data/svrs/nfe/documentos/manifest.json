@@ -2,13 +2,13 @@
   "context": "svrs/nfe/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos",
-  "generated_at": "2026-12-03T10:52:22+00:00",
-  "started_at": "2026-12-03T10:52:15+00:00",
-  "duration_s": 7.2,
+  "generated_at": "2026-12-04T10:42:08+00:00",
+  "started_at": "2026-12-04T10:42:03+00:00",
+  "duration_s": 5.07,
   "totals": {
     "discovered": 109,
-    "persisted": 3,
-    "skipped": 100,
+    "persisted": 0,
+    "skipped": 103,
     "failed": 0
   },
   "items": [
@@ -26,8 +26,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional/nt-2026.005-v1.01-rtc-simplesnacional.pdf"
       ],
-      "downloaded_at": "2026-12-03T10:52:16+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-02_nota-tecnica-2026.006-v1.02-rtc-vinculacao-pagamento",
@@ -43,8 +43,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.006-v1.02-rtc-vinculacao-pagamento/nt-2026.006-v1.02-rtc-vinculacaopagamento.pdf"
       ],
-      "downloaded_at": "2026-12-03T10:52:17+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-02_nota-tecnica-2026.008-v1.02-valor-liquido",
@@ -60,8 +60,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.008-v1.02-valor-liquido/nt-2026.008-v1.02-rtc-valorliquido.pdf"
       ],
-      "downloaded_at": "2026-12-03T10:52:17+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-10-30_nota-tecnica-2025.002-v1.53-rtc",
@@ -1394,7 +1394,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-03T10:52:18+00:00",
+      "downloaded_at": "2026-12-04T10:42:05+00:00",
       "status": "empty"
     },
     {
@@ -1984,7 +1984,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-03T10:52:19+00:00",
+      "downloaded_at": "2026-12-04T10:42:05+00:00",
       "status": "empty"
     },
     {
@@ -1997,7 +1997,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-03T10:52:20+00:00",
+      "downloaded_at": "2026-12-04T10:42:06+00:00",
       "status": "empty"
     },
     {
@@ -2010,7 +2010,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-03T10:52:20+00:00",
+      "downloaded_at": "2026-12-04T10:42:07+00:00",
       "status": "empty"
     },
     {
@@ -2023,7 +2023,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-03T10:52:21+00:00",
+      "downloaded_at": "2026-12-04T10:42:08+00:00",
       "status": "empty"
     },
     {
@@ -2036,7 +2036,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-03T10:52:22+00:00",
+      "downloaded_at": "2026-12-04T10:42:08+00:00",
       "status": "empty"
     },
     {

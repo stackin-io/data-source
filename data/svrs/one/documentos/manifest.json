@@ -2,9 +2,9 @@
   "context": "svrs/one/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/one/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/one/documentos",
-  "generated_at": "2026-12-03T10:53:00+00:00",
-  "started_at": "2026-12-03T10:52:59+00:00",
-  "duration_s": 0.88,
+  "generated_at": "2026-12-04T10:42:31+00:00",
+  "started_at": "2026-12-04T10:42:30+00:00",
+  "duration_s": 0.73,
   "totals": {
     "discovered": 10,
     "persisted": 0,
