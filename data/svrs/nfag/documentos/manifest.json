@@ -2,13 +2,13 @@
   "context": "svrs/nfag/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfag/documentos",
-  "generated_at": "2026-12-03T10:52:46+00:00",
-  "started_at": "2026-12-03T10:52:43+00:00",
-  "duration_s": 2.17,
+  "generated_at": "2026-12-04T10:42:20+00:00",
+  "started_at": "2026-12-04T10:42:19+00:00",
+  "duration_s": 0.78,
   "totals": {
     "discovered": 17,
-    "persisted": 2,
-    "skipped": 15,
+    "persisted": 0,
+    "skipped": 17,
     "failed": 0
   },
   "items": [
@@ -22,39 +22,39 @@
       "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02",
       "files": [
         "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02.zip",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/consSitNFAgTiposBasico_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/consSitNFAg_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/consStatServNFAgTiposBasico_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/consStatServNFAg_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/DFeTiposBasicos_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/evCancNFAg_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/evCancVincPgto_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/eventoNFAgTiposBasico_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/eventoNFAg_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/evVincPgto_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/nfagTiposBasico_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/nfag_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/procEventoNFAg_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/procNFAg_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/retConsSitNFAg_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/retConsStatServNFAg_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/retEventoNFAg_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/retNFAg_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/tiposGeralNFAg_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/xmldsig-core-schema_v1.01.xsd"
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/DFeTiposBasicos_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/consSitNFAgTiposBasico_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/consSitNFAg_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/consStatServNFAgTiposBasico_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/consStatServNFAg_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/evCancNFAg_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/evCancVincPgto_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/evVincPgto_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/eventoNFAgTiposBasico_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/eventoNFAg_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/nfagTiposBasico_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/nfag_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/procEventoNFAg_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/procNFAg_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/retConsSitNFAg_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/retConsStatServNFAg_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/retEventoNFAg_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/retNFAg_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/tiposGeralNFAg_v1.00.xsd",
+        "data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/xmldsig-core-schema_v1.01.xsd"
       ],
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02.zip",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/DFeTiposBasicos_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/consSitNFAgTiposBasico_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/consSitNFAg_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/consStatServNFAgTiposBasico_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/consStatServNFAg_v1.00.xsd",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/DFeTiposBasicos_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/evCancNFAg_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/evCancVincPgto_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/evVincPgto_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/eventoNFAgTiposBasico_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/eventoNFAg_v1.00.xsd",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/evVincPgto_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/nfagTiposBasico_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/nfag_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/procEventoNFAg_v1.00.xsd",
@@ -66,8 +66,8 @@
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/tiposGeralNFAg_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/pl-nfag-nt2026.004-rtc-1.02/PL_NFAg_NT2026.004 RTC_1.02/xmldsig-core-schema_v1.01.xsd"
       ],
-      "downloaded_at": "2026-12-03T10:52:44+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-02_nota-tecnica-2026.004-v1.02",
@@ -83,8 +83,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfag/documentos/2026-12-02_nota-tecnica-2026.004-v1.02/nfag-nota-tecnica-2026-004-v1.02.pdf"
       ],
-      "downloaded_at": "2026-12-03T10:52:46+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-10-30_tabela-de-codigo-de-classificacao-tributaria-da-rt",

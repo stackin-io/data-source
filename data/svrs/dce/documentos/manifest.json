@@ -2,13 +2,13 @@
   "context": "svrs/dce/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/dce/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/dce/documentos",
-  "generated_at": "2026-12-03T10:52:51+00:00",
-  "started_at": "2026-12-03T10:52:50+00:00",
-  "duration_s": 1.44,
+  "generated_at": "2026-12-04T10:42:23+00:00",
+  "started_at": "2026-12-04T10:42:23+00:00",
+  "duration_s": 0.74,
   "totals": {
     "discovered": 15,
-    "persisted": 1,
-    "skipped": 14,
+    "persisted": 0,
+    "skipped": 15,
     "failed": 0
   },
   "items": [
@@ -26,8 +26,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/dce/documentos/2026-12-02_nt-2024.001-v1.40/nt2024.001-v1.40-alteracao-de-leiaute-e-correcoes.pdf"
       ],
-      "downloaded_at": "2026-12-03T10:52:51+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-10-30_tabela-de-codigo-de-classificacao-tributaria-da-rt",
