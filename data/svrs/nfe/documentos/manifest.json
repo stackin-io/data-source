@@ -2,16 +2,33 @@
   "context": "svrs/nfe/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos",
-  "generated_at": "2026-12-04T17:53:26+00:00",
-  "started_at": "2026-12-04T17:53:20+00:00",
-  "duration_s": 5.19,
+  "generated_at": "2026-12-05T02:57:20+00:00",
+  "started_at": "2026-12-05T02:57:14+00:00",
+  "duration_s": 6.74,
   "totals": {
-    "discovered": 109,
-    "persisted": 0,
+    "discovered": 110,
+    "persisted": 1,
     "skipped": 103,
     "failed": 0
   },
   "items": [
+    {
+      "slug": "2026-12-04_nota-tecnica-2025.002-v1.60-rtc",
+      "title": "Nota Técnica 2025.002 v1.60 - RTC",
+      "description": "Nota Técnica 2025.002 v1.60 - RTC",
+      "published_at": "2026-12-04",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2025.002_v1.60_RTC_NF-e_IBS_CBS_IS.pdf",
+      "folder": "data/svrs/nfe/documentos/2026-12-04_nota-tecnica-2025.002-v1.60-rtc",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-04_nota-tecnica-2025.002-v1.60-rtc",
+      "files": [
+        "data/svrs/nfe/documentos/2026-12-04_nota-tecnica-2025.002-v1.60-rtc/nt-2025.002-v1.60-rtc-nf-e-ibs-cbs-is.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-04_nota-tecnica-2025.002-v1.60-rtc/nt-2025.002-v1.60-rtc-nf-e-ibs-cbs-is.pdf"
+      ],
+      "downloaded_at": "2026-12-05T02:57:16+00:00",
+      "status": "ok"
+    },
     {
       "slug": "2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional",
       "title": "Nota Técnica 2026.005 v1.01 - RTC - Simples Nacional",
@@ -1394,7 +1411,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-04T17:53:22+00:00",
+      "downloaded_at": "2026-12-05T02:57:17+00:00",
       "status": "empty"
     },
     {
@@ -1984,7 +2001,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-04T17:53:23+00:00",
+      "downloaded_at": "2026-12-05T02:57:17+00:00",
       "status": "empty"
     },
     {
@@ -1997,7 +2014,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-04T17:53:23+00:00",
+      "downloaded_at": "2026-12-05T02:57:18+00:00",
       "status": "empty"
     },
     {
@@ -2010,7 +2027,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-04T17:53:24+00:00",
+      "downloaded_at": "2026-12-05T02:57:19+00:00",
       "status": "empty"
     },
     {
@@ -2023,7 +2040,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-04T17:53:25+00:00",
+      "downloaded_at": "2026-12-05T02:57:20+00:00",
       "status": "empty"
     },
     {
@@ -2036,7 +2053,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-04T17:53:26+00:00",
+      "downloaded_at": "2026-12-05T02:57:20+00:00",
       "status": "empty"
     },
     {
