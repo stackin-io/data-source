@@ -2,13 +2,13 @@
   "context": "nfe/notas-tecnicas",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/notas-tecnicas",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/notas-tecnicas",
-  "generated_at": "2026-12-05T02:55:08+00:00",
-  "started_at": "2026-12-05T02:55:01+00:00",
-  "duration_s": 6.64,
+  "generated_at": "2026-12-05T17:37:03+00:00",
+  "started_at": "2026-12-05T17:37:00+00:00",
+  "duration_s": 3.33,
   "totals": {
     "discovered": 332,
-    "persisted": 1,
-    "skipped": 329,
+    "persisted": 0,
+    "skipped": 330,
     "failed": 0
   },
   "items": [
@@ -26,8 +26,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/notas-tecnicas/2026-12-04_nota-tecnica-2025.002-v.1.60-publicada-em-04122026/NT_2025.002_v1.60_RTC_NF-e_IBS_CBS_IS_261127.pdf"
       ],
-      "downloaded_at": "2026-12-05T02:55:06+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-02_nota-tecnica-2026.008-v1.02-publicada-em-02122026",
@@ -5632,7 +5632,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-05T02:55:07+00:00",
+      "downloaded_at": "2026-12-05T17:37:03+00:00",
       "status": "no_file"
     },
     {
@@ -5645,7 +5645,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-05T02:55:07+00:00",
+      "downloaded_at": "2026-12-05T17:37:03+00:00",
       "status": "no_file"
     }
   ]
