@@ -2,13 +2,13 @@
   "context": "svrs/nfe/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos",
-  "generated_at": "2026-12-05T02:57:20+00:00",
-  "started_at": "2026-12-05T02:57:14+00:00",
-  "duration_s": 6.74,
+  "generated_at": "2026-12-05T17:54:51+00:00",
+  "started_at": "2026-12-05T17:54:45+00:00",
+  "duration_s": 6.1,
   "totals": {
     "discovered": 110,
-    "persisted": 1,
-    "skipped": 103,
+    "persisted": 0,
+    "skipped": 104,
     "failed": 0
   },
   "items": [
@@ -26,8 +26,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-04_nota-tecnica-2025.002-v1.60-rtc/nt-2025.002-v1.60-rtc-nf-e-ibs-cbs-is.pdf"
       ],
-      "downloaded_at": "2026-12-05T02:57:16+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional",
@@ -1411,7 +1411,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-05T02:57:17+00:00",
+      "downloaded_at": "2026-12-05T17:54:48+00:00",
       "status": "empty"
     },
     {
@@ -2001,7 +2001,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-05T02:57:17+00:00",
+      "downloaded_at": "2026-12-05T17:54:48+00:00",
       "status": "empty"
     },
     {
@@ -2014,7 +2014,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-05T02:57:18+00:00",
+      "downloaded_at": "2026-12-05T17:54:49+00:00",
       "status": "empty"
     },
     {
@@ -2027,7 +2027,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-05T02:57:19+00:00",
+      "downloaded_at": "2026-12-05T17:54:50+00:00",
       "status": "empty"
     },
     {
@@ -2040,7 +2040,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-05T02:57:20+00:00",
+      "downloaded_at": "2026-12-05T17:54:51+00:00",
       "status": "empty"
     },
     {
@@ -2053,7 +2053,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-05T02:57:20+00:00",
+      "downloaded_at": "2026-12-05T17:54:51+00:00",
       "status": "empty"
     },
     {
