@@ -2,9 +2,9 @@
   "context": "svrs/nfe/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos",
-  "generated_at": "2026-12-06T02:27:08+00:00",
-  "started_at": "2026-12-06T02:27:02+00:00",
-  "duration_s": 5.93,
+  "generated_at": "2026-12-06T17:48:23+00:00",
+  "started_at": "2026-12-06T17:48:17+00:00",
+  "duration_s": 5.68,
   "totals": {
     "discovered": 110,
     "persisted": 0,
@@ -1411,7 +1411,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-06T02:27:04+00:00",
+      "downloaded_at": "2026-12-06T17:48:19+00:00",
       "status": "empty"
     },
     {
@@ -2001,7 +2001,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-06T02:27:05+00:00",
+      "downloaded_at": "2026-12-06T17:48:20+00:00",
       "status": "empty"
     },
     {
@@ -2014,7 +2014,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-06T02:27:05+00:00",
+      "downloaded_at": "2026-12-06T17:48:21+00:00",
       "status": "empty"
     },
     {
@@ -2027,7 +2027,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-06T02:27:06+00:00",
+      "downloaded_at": "2026-12-06T17:48:22+00:00",
       "status": "empty"
     },
     {
@@ -2040,7 +2040,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-06T02:27:07+00:00",
+      "downloaded_at": "2026-12-06T17:48:22+00:00",
       "status": "empty"
     },
     {
@@ -2053,7 +2053,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-06T02:27:08+00:00",
+      "downloaded_at": "2026-12-06T17:48:23+00:00",
       "status": "empty"
     },
     {
