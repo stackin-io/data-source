@@ -2,13 +2,13 @@
   "context": "nfe/manuais",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/manuais",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/manuais",
-  "generated_at": "2026-12-07T02:31:49+00:00",
-  "started_at": "2026-12-07T02:31:46+00:00",
-  "duration_s": 3.12,
+  "generated_at": "2026-12-07T22:16:54+00:00",
+  "started_at": "2026-12-07T22:16:49+00:00",
+  "duration_s": 5.86,
   "totals": {
     "discovered": 14,
-    "persisted": 0,
-    "skipped": 12,
+    "persisted": 1,
+    "skipped": 11,
     "failed": 0
   },
   "items": [
@@ -22,7 +22,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-07T02:31:49+00:00",
+      "downloaded_at": "2026-12-07T22:16:53+00:00",
       "status": "no_file"
     },
     {
@@ -35,7 +35,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-07T02:31:49+00:00",
+      "downloaded_at": "2026-12-07T22:16:53+00:00",
       "status": "no_file"
     },
     {
@@ -124,21 +124,21 @@
       "status": "skipped"
     },
     {
-      "slug": "undated_manual-de-especificacoes-tecnicas-do-danfenfc-e-e-qrcode-versao-6.0",
-      "title": "Manual de especificações técnicas do DANFE_NFC-e e Qr_Code Versão 6.0",
-      "description": "Manual de especificações técnicas do DANFE_NFC-e e Qr_Code Versão 6.0",
+      "slug": "undated_manual-de-especificacoes-tecnicas-do-danfenfc-e-e-qrcode-versao-6.1",
+      "title": "Manual de especificações técnicas do DANFE_NFC-e e Qr_Code Versão 6.1",
+      "description": "Manual de especificações técnicas do DANFE_NFC-e e Qr_Code Versão 6.1",
       "published_at": "",
-      "source_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=k/IuuaW4YiY=",
-      "folder": "data/nfe/manuais/undated_manual-de-especificacoes-tecnicas-do-danfenfc-e-e-qrcode-versao-6.0",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/manuais/undated_manual-de-especificacoes-tecnicas-do-danfenfc-e-e-qrcode-versao-6.0",
+      "source_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=Dw3K4SSf2zg=",
+      "folder": "data/nfe/manuais/undated_manual-de-especificacoes-tecnicas-do-danfenfc-e-e-qrcode-versao-6.1",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/manuais/undated_manual-de-especificacoes-tecnicas-do-danfenfc-e-e-qrcode-versao-6.1",
       "files": [
-        "data/nfe/manuais/undated_manual-de-especificacoes-tecnicas-do-danfenfc-e-e-qrcode-versao-6.0/20250324 - Manual_de_EspecificaÃ§Ãµes_TÃ©cnicas_do_DANFE_NFC-e_QR_Code.pdf"
+        "data/nfe/manuais/undated_manual-de-especificacoes-tecnicas-do-danfenfc-e-e-qrcode-versao-6.1/Manual_DANFE_NFCe_Proposta_IBS_CBS_IS_v6.1.pdf"
       ],
       "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/manuais/undated_manual-de-especificacoes-tecnicas-do-danfenfc-e-e-qrcode-versao-6.0/20250324 - Manual_de_EspecificaÃ§Ãµes_TÃ©cnicas_do_DANFE_NFC-e_QR_Code.pdf"
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/manuais/undated_manual-de-especificacoes-tecnicas-do-danfenfc-e-e-qrcode-versao-6.1/Manual_DANFE_NFCe_Proposta_IBS_CBS_IS_v6.1.pdf"
       ],
-      "downloaded_at": "",
-      "status": "skipped"
+      "downloaded_at": "2026-12-07T22:16:54+00:00",
+      "status": "ok"
     },
     {
       "slug": "undated_manual-de-especificacoes-da-contingencia-offline-para-nfc-e-versao-2.0",
