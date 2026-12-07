@@ -2,9 +2,9 @@
   "context": "svrs/nfabi/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfabi/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfabi/documentos",
-  "generated_at": "2026-12-07T02:41:20+00:00",
-  "started_at": "2026-12-07T02:41:19+00:00",
-  "duration_s": 0.95,
+  "generated_at": "2026-12-07T22:45:41+00:00",
+  "started_at": "2026-12-07T22:45:40+00:00",
+  "duration_s": 1.03,
   "totals": {
     "discovered": 14,
     "persisted": 0,
