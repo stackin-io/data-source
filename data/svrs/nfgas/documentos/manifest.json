@@ -2,9 +2,9 @@
   "context": "svrs/nfgas/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfgas/documentos",
-  "generated_at": "2026-12-07T02:41:15+00:00",
-  "started_at": "2026-12-07T02:41:14+00:00",
-  "duration_s": 1.57,
+  "generated_at": "2026-12-07T22:45:36+00:00",
+  "started_at": "2026-12-07T22:45:35+00:00",
+  "duration_s": 1.28,
   "totals": {
     "discovered": 17,
     "persisted": 0,
