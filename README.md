@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/stackin-io/stackin-python-sdk/master/docs/assets/stackin.png" width="120" />
+<img src="https://raw.githubusercontent.com/stackin-io/stackin-python-sdk/master/docs/assets/stackin.png" alt="Stackin, dados fiscais abertos do Brasil" width="120" />
 
-**A base fiscal brasileira, sempre atualizada — sem clicar em nada.**
+**Dados fiscais abertos do Brasil: NF-e, NFS-e, CEST, CNAE e MEI, sempre atualizados.**
 
 [![Scrape NF-e](https://github.com/stackin-io/data-source/actions/workflows/scrape-nfe.yml/badge.svg)](https://github.com/stackin-io/data-source/actions/workflows/scrape-nfe.yml)
 [![Scrape NFS-e](https://img.shields.io/badge/scrape%20NFS--e-di%C3%A1rio-informational?style=flat-square)](data/nfse/)
@@ -19,9 +19,11 @@
 
 ---
 
-# data-source
+# data-source: dados fiscais abertos do Brasil (NF-e, NFS-e, CEST, CNAE, MEI)
 
-Publicações oficiais da **NF-e** (portal SEFAZ), **NFS-e** (ADN nacional gov.br) e SVRS (22 UFs) sempre atualizadas e organizadas. Nunca mais entra num portal fiscal pra ver se saiu XSD novo, MOC novo, Nota Técnica nova, anexo novo. A gente monitora, baixa, versiona e avisa.
+Open fiscal data for Brazil: a versioned mirror of the official NF-e and NFS-e publications (XSD schemas, technical notes, manuals), the CEST table (Convênio ICMS 142/2018), CNAE 2.3 and the MEI occupation annex, with an Atom feed and a JSON manifest.
+
+**Em português:** publicações oficiais da **NF-e** (portal SEFAZ), da **NFS-e** (ADN nacional gov.br) e da SVRS (22 UFs), mais a tabela CEST do CONFAZ, as subclasses do CNAE 2.3 do IBGE e as ocupações do MEI, sempre atualizadas e organizadas. Nunca mais entra num portal fiscal pra ver se saiu XSD novo, MOC novo, Nota Técnica nova, anexo novo. A gente monitora, baixa, versiona e avisa.
 
 **Sumário:** [Quickstart](#quickstart) · [Como funciona](#como-funciona) · [Assinar](#como-se-inscrever) · [Formato](#o-que-você-recebe) · [Fontes](#fontes-cobertas) · [Correlação curada](#correlação-curada-mei--ctribnac) · [Por que existe](#por-que-existe) · [Licença](#licença)
 
@@ -187,7 +189,7 @@ Cada item aparece com estrutura completa em ambos os canais:
 
 ## Fontes cobertas
 
-Legenda de origem: **SEFAZ** = portal SEFAZ homologação (base normativa nacional). **ADN** = ADN nacional gov.br. **SVRS** = portal DF-e da SEFAZ Virtual RS (22 UFs). **IBGE** = API de serviço de dados do IBGE. **Receita** = site do Simples Nacional na Receita Federal.
+Legenda de origem: **SEFAZ** = portal SEFAZ homologação (base normativa nacional). **ADN** = ADN nacional gov.br. **SVRS** = portal DF-e da SEFAZ Virtual RS (22 UFs). **CONFAZ** = Convênio ICMS 142/2018 no site do CONFAZ. **IBGE** = API de serviço de dados do IBGE. **Receita** = site do Simples Nacional na Receita Federal.
 
 | Fonte | Origem | Tipo | O que traz | Formatos |
 |---|---|---|---|---|
@@ -212,6 +214,7 @@ Legenda de origem: **SEFAZ** = portal SEFAZ homologação (base normativa nacion
 | NFF | SVRS | infra | Nota Fiscal Fácil — meta-documento de infraestrutura | PDF, ZIP, XLSX |
 | PES | SVRS | infra | Portal de Entrega Simplificada — meta-documento | PDF, ZIP, XLSX |
 | ONE | SVRS | infra | Operador Nacional do Estacionamento — meta-documento | PDF, ZIP, XLSX |
+| Tabela CEST | CONFAZ | cadastro | Código Especificador da Substituição Tributária: tabela consolidada dos anexos do Convênio ICMS 142/2018 (`confaz/cest/<data>_convenio-icms-142-2018/tabela-cest.json`) | JSON |
 | CNAE 2.3 — subclasses | IBGE | cadastro | As subclasses com classe, grupo, divisão e seção (`ibge/cnae/<data>_cnae-2.3-subclasses/cnae-subclasses.json`); pasta nova só quando o conteúdo muda | JSON |
 | MEI — ocupações permitidas | Receita | cadastro | Anexo XI da Resolução CGSN 140/2018, Tabelas A e B: ocupação, subclasse CNAE, ISS e ICMS (`rfb/mei-ocupacoes/<data>_anexo-xi-cgsn-140/anexo-xi.json`, mais o PDF); pasta nova só quando o PDF muda | PDF, JSON |
 
@@ -252,4 +255,4 @@ Para uso comercial fora da AGPL, contatar [support@stackin.io](mailto:support@st
 
 ---
 
-<sub>**Keywords:** NF-e, NFe, NFS-e, NFSe, NFC-e, CT-e, MDF-e, BP-e, NF3e, NFCom, SEFAZ, ADN, gov.br, SVRS, Brasil, Nota Fiscal Eletrônica, Nota Fiscal de Serviços, MOC, Manual de Orientação do Contribuinte, Nota Técnica, XSD, XML schema, Pacote de Liberação, fiscal, tax, invoicing, stackin, atom, RSS feed, newsletter fiscal.</sub>
+<sub>**Keywords:** dados fiscais abertos, open data, tabela CEST, Convênio ICMS 142, CNAE, MEI, NF-e, NFe, NFS-e, NFSe, NFC-e, CT-e, MDF-e, BP-e, NF3e, NFCom, SEFAZ, ADN, gov.br, SVRS, Brasil, Nota Fiscal Eletrônica, Nota Fiscal de Serviços, MOC, Manual de Orientação do Contribuinte, Nota Técnica, XSD, XML schema, Pacote de Liberação, fiscal, tax, invoicing, stackin, atom, RSS feed, newsletter fiscal.</sub>
