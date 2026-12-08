@@ -9,3 +9,12 @@ Rules an AI agent (or a new contributor) follows in this repo.
 ## Branches
 
 Git-flow: work on `<kind>/<code>[-slug]`. Kinds: `feature bugfix hotfix release support chore docs refactor test ci perf`. Never commit on `main`, `master` or `develop`; `feature`/`bugfix` merge into `develop`, `release`/`hotfix` into `main` and `develop`.
+
+## Public repository
+
+This repository is public.
+
+- Never commit secrets, tokens, internal hostnames or infrastructure details.
+- Never reference private repositories or internal planning, and never add staff contact data.
+- README and docs speak to users of the product only.
+- Write issues, pull requests and commits so they stand alone.
