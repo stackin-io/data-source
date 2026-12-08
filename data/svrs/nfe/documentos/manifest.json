@@ -2,13 +2,13 @@
   "context": "svrs/nfe/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos",
-  "generated_at": "2026-12-07T22:45:17+00:00",
-  "started_at": "2026-12-07T22:45:10+00:00",
-  "duration_s": 7.64,
+  "generated_at": "2026-12-08T07:10:09+00:00",
+  "started_at": "2026-12-08T07:10:03+00:00",
+  "duration_s": 5.39,
   "totals": {
     "discovered": 112,
-    "persisted": 2,
-    "skipped": 104,
+    "persisted": 0,
+    "skipped": 106,
     "failed": 0
   },
   "items": [
@@ -22,32 +22,32 @@
       "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00",
       "files": [
         "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02.zip",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e110001_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e112110_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e112120_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e112130_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e112140_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e112150_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e211110_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e211122_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e211124_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e211128_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e211130_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e211134_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e211140_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e211150_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e212110_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e212120_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e412120_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e412130_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e412150_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e412154_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/tiposBasico_v1.03.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/NFe/DFeTiposBasicos_v1.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/NFe/leiauteNFe_v4.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/NFe/nfe_v4.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/NFe/tiposBasico_v4.00.xsd",
-        "/home/runner/work/data-source/data-source/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/NFe/xmldsig-core-schema_v1.01.xsd"
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e110001_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e112110_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e112120_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e112130_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e112140_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e112150_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e211110_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e211122_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e211124_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e211128_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e211130_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e211134_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e211140_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e211150_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e212110_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e212120_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e412120_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e412130_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e412150_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/e412154_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/Evento/tiposBasico_v1.03.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/NFe/DFeTiposBasicos_v1.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/NFe/leiauteNFe_v4.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/NFe/nfe_v4.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/NFe/tiposBasico_v4.00.xsd",
+        "data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/NFe/xmldsig-core-schema_v1.01.xsd"
       ],
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02.zip",
@@ -78,8 +78,8 @@
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/NFe/tiposBasico_v4.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00/pl-010i-v1.02/PL_010i_v1.02/NFe/xmldsig-core-schema_v1.01.xsd"
       ],
-      "downloaded_at": "2026-12-07T22:45:12+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-07_nota-tecnica-2026.011-v1.00-eventos-rtc",
@@ -95,8 +95,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-07_nota-tecnica-2026.011-v1.00-eventos-rtc/nt-2026.011.v-1-0-eventos-rtc.pdf"
       ],
-      "downloaded_at": "2026-12-07T22:45:13+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-04_nota-tecnica-2025.002-v1.60-rtc",
@@ -1497,7 +1497,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-07T22:45:14+00:00",
+      "downloaded_at": "2026-12-08T07:10:05+00:00",
       "status": "empty"
     },
     {
@@ -2087,7 +2087,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-07T22:45:14+00:00",
+      "downloaded_at": "2026-12-08T07:10:06+00:00",
       "status": "empty"
     },
     {
@@ -2100,7 +2100,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-07T22:45:15+00:00",
+      "downloaded_at": "2026-12-08T07:10:06+00:00",
       "status": "empty"
     },
     {
@@ -2113,7 +2113,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-07T22:45:16+00:00",
+      "downloaded_at": "2026-12-08T07:10:07+00:00",
       "status": "empty"
     },
     {
@@ -2126,7 +2126,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-07T22:45:17+00:00",
+      "downloaded_at": "2026-12-08T07:10:08+00:00",
       "status": "empty"
     },
     {
@@ -2139,7 +2139,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-07T22:45:17+00:00",
+      "downloaded_at": "2026-12-08T07:10:09+00:00",
       "status": "empty"
     },
     {
