@@ -2,13 +2,13 @@
   "context": "nfe/manuais",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/manuais",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/manuais",
-  "generated_at": "2026-12-07T22:16:54+00:00",
-  "started_at": "2026-12-07T22:16:49+00:00",
-  "duration_s": 5.86,
+  "generated_at": "2026-12-08T07:06:53+00:00",
+  "started_at": "2026-12-08T07:06:49+00:00",
+  "duration_s": 4.46,
   "totals": {
     "discovered": 14,
-    "persisted": 1,
-    "skipped": 11,
+    "persisted": 0,
+    "skipped": 12,
     "failed": 0
   },
   "items": [
@@ -22,7 +22,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-07T22:16:53+00:00",
+      "downloaded_at": "2026-12-08T07:06:53+00:00",
       "status": "no_file"
     },
     {
@@ -35,7 +35,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-07T22:16:53+00:00",
+      "downloaded_at": "2026-12-08T07:06:53+00:00",
       "status": "no_file"
     },
     {
@@ -137,8 +137,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/manuais/undated_manual-de-especificacoes-tecnicas-do-danfenfc-e-e-qrcode-versao-6.1/Manual_DANFE_NFCe_Proposta_IBS_CBS_IS_v6.1.pdf"
       ],
-      "downloaded_at": "2026-12-07T22:16:54+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "undated_manual-de-especificacoes-da-contingencia-offline-para-nfc-e-versao-2.0",
