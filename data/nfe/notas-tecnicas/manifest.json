@@ -2,16 +2,33 @@
   "context": "nfe/notas-tecnicas",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/notas-tecnicas",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/notas-tecnicas",
-  "generated_at": "2026-12-09T05:41:39+00:00",
-  "started_at": "2026-12-09T05:41:33+00:00",
-  "duration_s": 5.28,
+  "generated_at": "2026-12-09T23:47:07+00:00",
+  "started_at": "2026-12-09T23:47:00+00:00",
+  "duration_s": 7.3,
   "totals": {
-    "discovered": 334,
-    "persisted": 0,
+    "discovered": 335,
+    "persisted": 1,
     "skipped": 332,
     "failed": 0
   },
   "items": [
+    {
+      "slug": "2026-12-09_nota-tecnica-2025.002-v.1.61-publicada-em-09122026",
+      "title": "Nota Técnica 2025.002 v.1.61 - Publicada em 09/12/2026",
+      "description": "Nota Técnica 2025.002 v.1.61",
+      "published_at": "2026-12-09",
+      "source_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=YtdheW9Fohk=",
+      "folder": "data/nfe/notas-tecnicas/2026-12-09_nota-tecnica-2025.002-v.1.61-publicada-em-09122026",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/notas-tecnicas/2026-12-09_nota-tecnica-2025.002-v.1.61-publicada-em-09122026",
+      "files": [
+        "data/nfe/notas-tecnicas/2026-12-09_nota-tecnica-2025.002-v.1.61-publicada-em-09122026/NT_2025.002_v1.61_RTC.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/notas-tecnicas/2026-12-09_nota-tecnica-2025.002-v.1.61-publicada-em-09122026/NT_2025.002_v1.61_RTC.pdf"
+      ],
+      "downloaded_at": "2026-12-09T23:47:06+00:00",
+      "status": "ok"
+    },
     {
       "slug": "2026-12-07_nota-tecnica-2026.010-v.1.10-publicada-em-07122026",
       "title": "Nota Técnica 2026.010 v.1.10 - Publicada em 07/12/2026",
@@ -5666,7 +5683,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-09T05:41:38+00:00",
+      "downloaded_at": "2026-12-09T23:47:07+00:00",
       "status": "no_file"
     },
     {
@@ -5679,7 +5696,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-09T05:41:39+00:00",
+      "downloaded_at": "2026-12-09T23:47:07+00:00",
       "status": "no_file"
     }
   ]
