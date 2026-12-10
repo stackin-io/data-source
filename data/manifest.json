@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:58:46+00:00",
+  "generated_at": "2026-12-10T10:20:01+00:00",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data",
   "browse_base_url": "https://github.com/stackin-io/data-source/tree/master/data",
   "feed_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/feed.xml",
@@ -22,7 +22,7 @@
       "manifest_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/ibge/cnae/manifest.json",
       "feed_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/ibge/cnae/feed.xml",
       "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/ibge/cnae",
-      "generated_at": "2026-12-10T00:23:04+00:00",
+      "generated_at": "2026-12-10T10:20:01+00:00",
       "totals": {
         "discovered": 1,
         "persisted": 0,
