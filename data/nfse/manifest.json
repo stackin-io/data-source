@@ -2,16 +2,192 @@
   "context": "nfse",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse",
-  "generated_at": "2026-12-08T09:01:09+00:00",
-  "started_at": "2026-12-08T09:01:07+00:00",
-  "duration_s": 1.74,
+  "generated_at": "2026-12-10T09:02:29+00:00",
+  "started_at": "2026-12-10T09:01:58+00:00",
+  "duration_s": 31.0,
   "totals": {
     "discovered": 47,
-    "persisted": 0,
-    "skipped": 47,
+    "persisted": 10,
+    "skipped": 37,
     "failed": 0
   },
   "items": [
+    {
+      "slug": "2026-12-08_nfse-esquemasxsd-v1.02",
+      "title": "NFSe-ESQUEMAS_XSD-v1.02",
+      "description": "NFSe-ESQUEMAS_XSD-v1.02",
+      "published_at": "2026-12-08",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/esquemas-xsd-v1.02-20261208.zip",
+      "folder": "data/nfse/2026-12-08_nfse-esquemasxsd-v1.02",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02",
+      "files": [
+        "data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208.zip",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/CNC_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/DPS_v1.02.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/evento_v1.02.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/NFSe_v1.02.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/pedRegEvento_v1.02.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/tiposCnc_v1.02.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/tiposComplexos_v1.02.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/tiposEventos_v1.02.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/tiposSimples_v1.02.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/xmldsig-core-schema.xsd"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208.zip",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/CNC_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/DPS_v1.02.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/evento_v1.02.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/NFSe_v1.02.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/pedRegEvento_v1.02.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/tiposCnc_v1.02.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/tiposComplexos_v1.02.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/tiposEventos_v1.02.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/tiposSimples_v1.02.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_nfse-esquemasxsd-v1.02/esquemas-xsd-v1.02-20261208/1.02/xmldsig-core-schema.xsd"
+      ],
+      "downloaded_at": "2026-12-10T09:02:00+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-08_anexoi-sefinadn-dpsnfse-snnfse-v1.02",
+      "title": "ANEXO_I-SEFIN_ADN-DPS_NFSe-SNNFSe-v1.02",
+      "description": "ANEXO_I-SEFIN_ADN-DPS_NFSe-SNNFSe-v1.02",
+      "published_at": "2026-12-08",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-i-sefin-adn-dps-nfse-snnfse-v1.02-20261208.xlsx",
+      "folder": "data/nfse/2026-12-08_anexoi-sefinadn-dpsnfse-snnfse-v1.02",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-12-08_anexoi-sefinadn-dpsnfse-snnfse-v1.02",
+      "files": [
+        "data/nfse/2026-12-08_anexoi-sefinadn-dpsnfse-snnfse-v1.02/anexo-i-sefin-adn-dps-nfse-snnfse-v1.02-20261208.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_anexoi-sefinadn-dpsnfse-snnfse-v1.02/anexo-i-sefin-adn-dps-nfse-snnfse-v1.02-20261208.xlsx"
+      ],
+      "downloaded_at": "2026-12-10T09:02:01+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-08_anexoii-sefinadn-pedregevtevt-snnfse-v1.02",
+      "title": "ANEXO_II-SEFIN_ADN-PEDREGEVT_EVT-SNNFSe-v1.02",
+      "description": "ANEXO_II-SEFIN_ADN-PEDREGEVT_EVT-SNNFSe-v1.02",
+      "published_at": "2026-12-08",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-ii-sefin-adn-pedregevt-evt-snnfse-v1.02-20261208.xlsx",
+      "folder": "data/nfse/2026-12-08_anexoii-sefinadn-pedregevtevt-snnfse-v1.02",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-12-08_anexoii-sefinadn-pedregevtevt-snnfse-v1.02",
+      "files": [
+        "data/nfse/2026-12-08_anexoii-sefinadn-pedregevtevt-snnfse-v1.02/anexo-ii-sefin-adn-pedregevt-evt-snnfse-v1.02-20261208.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_anexoii-sefinadn-pedregevtevt-snnfse-v1.02/anexo-ii-sefin-adn-pedregevt-evt-snnfse-v1.02-20261208.xlsx"
+      ],
+      "downloaded_at": "2026-12-10T09:02:02+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-08_guia-do-emissor-publico-nacional-web",
+      "title": "Guia do Emissor Público Nacional Web",
+      "description": "Guia do Emissor Público Nacional Web",
+      "published_at": "2026-12-08",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/guia-emissor-publico-nacional-web-snnfse-erv-v1.4-20261208.pdf",
+      "folder": "data/nfse/2026-12-08_guia-do-emissor-publico-nacional-web",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-12-08_guia-do-emissor-publico-nacional-web",
+      "files": [
+        "data/nfse/2026-12-08_guia-do-emissor-publico-nacional-web/guia-emissor-publico-nacional-web-snnfse-erv-v1.4-20261208.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_guia-do-emissor-publico-nacional-web/guia-emissor-publico-nacional-web-snnfse-erv-v1.4-20261208.pdf"
+      ],
+      "downloaded_at": "2026-12-10T09:02:09+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-08_guia-do-painel-administrativo-municipal",
+      "title": "Guia do Painel Administrativo Municipal",
+      "description": "Guia do Painel Administrativo Municipal",
+      "published_at": "2026-12-08",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/guia-painel-administrativo-municipal-snnfse-v1.4-20261208.pdf",
+      "folder": "data/nfse/2026-12-08_guia-do-painel-administrativo-municipal",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-12-08_guia-do-painel-administrativo-municipal",
+      "files": [
+        "data/nfse/2026-12-08_guia-do-painel-administrativo-municipal/guia-painel-administrativo-municipal-snnfse-v1.4-20261208.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_guia-do-painel-administrativo-municipal/guia-painel-administrativo-municipal-snnfse-v1.4-20261208.pdf"
+      ],
+      "downloaded_at": "2026-12-10T09:02:25+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-08_prodrest-anexo-i-sefin-adn-dps-nfse-snnfse-producao-restrita-versao-1.02-20261208",
+      "title": "Anexo I SEFIN ADN DPS NFSe SNNFSe Produção Restrita versão 1.02 20261208",
+      "description": "Anexo I SEFIN ADN DPS NFSe SNNFSe Produção Restrita versão 1.02 20261208",
+      "published_at": "2026-12-08",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_i-sefin_adn-dps_nfse-snnfse_prodrest-v1-02-20261208.xlsx",
+      "folder": "data/nfse/2026-12-08_prodrest-anexo-i-sefin-adn-dps-nfse-snnfse-producao-restrita-versao-1.02-20261208",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-12-08_prodrest-anexo-i-sefin-adn-dps-nfse-snnfse-producao-restrita-versao-1.02-20261208",
+      "files": [
+        "data/nfse/2026-12-08_prodrest-anexo-i-sefin-adn-dps-nfse-snnfse-producao-restrita-versao-1.02-20261208/anexo_i-sefin_adn-dps_nfse-snnfse_prodrest-v1-02-20261208.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_prodrest-anexo-i-sefin-adn-dps-nfse-snnfse-producao-restrita-versao-1.02-20261208/anexo_i-sefin_adn-dps_nfse-snnfse_prodrest-v1-02-20261208.xlsx"
+      ],
+      "downloaded_at": "2026-12-10T09:02:26+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-08_prodrest-anexo-ii-sefin-adn-pedregevt-evt-snnfse-producao-restrita-versao-1.02-20261208",
+      "title": "Anexo II SEFIN ADN PEDREGEVT EVT SNNFSe Produção Restrita versão 1.02 20261208",
+      "description": "Anexo II SEFIN ADN PEDREGEVT EVT SNNFSe Produção Restrita versão 1.02 20261208",
+      "published_at": "2026-12-08",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_ii-sefin_adn-pedregevt_evt-snnfse_prodrest-v1-02-20261208.xlsx",
+      "folder": "data/nfse/2026-12-08_prodrest-anexo-ii-sefin-adn-pedregevt-evt-snnfse-producao-restrita-versao-1.02-20261208",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-12-08_prodrest-anexo-ii-sefin-adn-pedregevt-evt-snnfse-producao-restrita-versao-1.02-20261208",
+      "files": [
+        "data/nfse/2026-12-08_prodrest-anexo-ii-sefin-adn-pedregevt-evt-snnfse-producao-restrita-versao-1.02-20261208/anexo_ii-sefin_adn-pedregevt_evt-snnfse_prodrest-v1-02-20261208.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_prodrest-anexo-ii-sefin-adn-pedregevt-evt-snnfse-producao-restrita-versao-1.02-20261208/anexo_ii-sefin_adn-pedregevt_evt-snnfse_prodrest-v1-02-20261208.xlsx"
+      ],
+      "downloaded_at": "2026-12-10T09:02:27+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208",
+      "title": "Esquemas XSD Produção Restrita 20261208",
+      "description": "Esquemas XSD Produção Restrita 20261208",
+      "published_at": "2026-12-08",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/esquemas-xsd-producao-restrita-20261208.zip",
+      "folder": "data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208",
+      "files": [
+        "data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208.zip",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/CNC_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/DPS_v1.02.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/evento_v1.02.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/NFSe_v1.02.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/pedRegEvento_v1.02.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/tiposCnc_v1.02.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/tiposComplexos_v1.02.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/tiposEventos_v1.02.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/tiposSimples_v1.02.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-nfse/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/xmldsig-core-schema.xsd"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208.zip",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/CNC_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/DPS_v1.02.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/evento_v1.02.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/NFSe_v1.02.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/pedRegEvento_v1.02.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/tiposCnc_v1.02.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/tiposComplexos_v1.02.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/tiposEventos_v1.02.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/tiposSimples_v1.02.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_prodrest-esquemas-xsd-producao-restrita-20261208/esquemas-xsd-producao-restrita-20261208/1.02/xmldsig-core-schema.xsd"
+      ],
+      "downloaded_at": "2026-12-10T09:02:27+00:00",
+      "status": "ok"
+    },
     {
       "slug": "2026-11-24_prodrest-guia-do-emissor-publico-nacional-web-com-formulario-ibscbs-versao-1.4-20261124",
       "title": "Guia do Emissor Público Nacional Web (com formulário IBS/CBS) versão 1.4 20261124",
@@ -25,60 +201,6 @@
       ],
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-11-24_prodrest-guia-do-emissor-publico-nacional-web-com-formulario-ibscbs-versao-1.4-20261124/prod-res-guia-emissor-publico-nacional-web-snnfse-ern-v1-4-20261124.pdf"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
-      "slug": "2026-11-24_prodrest-anexo-i-sefin-adn-dps-nfse-snnfse-producao-restrita-versao-1.01-20261124",
-      "title": "Anexo I SEFIN ADN DPS NFSe SNNFSe Produção Restrita versão 1.01 20261124",
-      "description": "Anexo I SEFIN ADN DPS NFSe SNNFSe Produção Restrita versão 1.01 20261124",
-      "published_at": "2026-11-24",
-      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_i-sefin_adn-dps_nfse-snnfse_prodrest-v1-01-20261124.xlsx",
-      "folder": "data/nfse/2026-11-24_prodrest-anexo-i-sefin-adn-dps-nfse-snnfse-producao-restrita-versao-1.01-20261124",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-11-24_prodrest-anexo-i-sefin-adn-dps-nfse-snnfse-producao-restrita-versao-1.01-20261124",
-      "files": [
-        "data/nfse/2026-11-24_prodrest-anexo-i-sefin-adn-dps-nfse-snnfse-producao-restrita-versao-1.01-20261124/anexo_i-sefin_adn-dps_nfse-snnfse_prodrest-v1-01-20261124.xlsx"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-11-24_prodrest-anexo-i-sefin-adn-dps-nfse-snnfse-producao-restrita-versao-1.01-20261124/anexo_i-sefin_adn-dps_nfse-snnfse_prodrest-v1-01-20261124.xlsx"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
-      "slug": "2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124",
-      "title": "Esquemas XSD Produção Restrita 20261124",
-      "description": "Esquemas XSD Produção Restrita 20261124",
-      "published_at": "2026-11-24",
-      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/esquemas-xsd-producao-restrita-20261124.zip",
-      "folder": "data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124",
-      "files": [
-        "data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124.zip",
-        "data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/CNC_v1.00.xsd",
-        "data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/DPS_v1.01.xsd",
-        "data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/NFSe_v1.01.xsd",
-        "data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/evento_v1.01.xsd",
-        "data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/pedRegEvento_v1.01.xsd",
-        "data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/tiposCnc_v1.00.xsd",
-        "data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/tiposComplexos_v1.01.xsd",
-        "data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/tiposEventos_v1.01.xsd",
-        "data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/tiposSimples_v1.01.xsd",
-        "data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/xmldsig-core-schema.xsd"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124.zip",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/CNC_v1.00.xsd",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/DPS_v1.01.xsd",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/NFSe_v1.01.xsd",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/evento_v1.01.xsd",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/pedRegEvento_v1.01.xsd",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/tiposCnc_v1.00.xsd",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/tiposComplexos_v1.01.xsd",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/tiposEventos_v1.01.xsd",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/tiposSimples_v1.01.xsd",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-11-24_prodrest-esquemas-xsd-producao-restrita-20261124/esquemas-xsd-producao-restrita-20261124/xmldsig-core-schema.xsd"
       ],
       "downloaded_at": "",
       "status": "skipped"
@@ -152,23 +274,6 @@
       "status": "skipped"
     },
     {
-      "slug": "2026-10-31_guia-do-emissor-publico-nacional-web",
-      "title": "Guia do Emissor Público Nacional Web",
-      "description": "Guia do Emissor Público Nacional Web",
-      "published_at": "2026-10-31",
-      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/guia-emissor-publico-nacional-web-snnfse-ern-v1.3-20261031.pdf",
-      "folder": "data/nfse/2026-10-31_guia-do-emissor-publico-nacional-web",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-10-31_guia-do-emissor-publico-nacional-web",
-      "files": [
-        "data/nfse/2026-10-31_guia-do-emissor-publico-nacional-web/guia-emissor-publico-nacional-web-snnfse-ern-v1.3-20261031.pdf"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-10-31_guia-do-emissor-publico-nacional-web/guia-emissor-publico-nacional-web-snnfse-ern-v1.3-20261031.pdf"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
       "slug": "2026-10-26_rtc-anexo-viii-versao-1.02.00-26102026-correlacao-entre-item-de-serv.-nbs-cclasstrib-e-cindop-anexovii",
       "title": "Anexo VIII versão 1.02.00 (26/10/2026) - Correlação entre Item de Serv., NBS, cClassTrib e cIndOp (AnexoVII)",
       "description": "Anexo VIII versão 1.02.00 (26/10/2026) - Correlação entre Item de Serv., NBS, cClassTrib e cIndOp (AnexoVII)",
@@ -181,23 +286,6 @@
       ],
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-10-26_rtc-anexo-viii-versao-1.02.00-26102026-correlacao-entre-item-de-serv.-nbs-cclasstrib-e-cindop-anexovii/anexo_viii-tabela-correlacao-v01-02-00-20261026.xlsx"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
-      "slug": "2026-10-20_prodrest-anexo-ii-sefin-adn-pedregevt-evt-snnfse-producao-restrita-versao-1.01-20261020",
-      "title": "Anexo II SEFIN ADN PEDREGEVT EVT SNNFSe Produção Restrita versão 1.01 20261020",
-      "description": "Anexo II SEFIN ADN PEDREGEVT EVT SNNFSe Produção Restrita versão 1.01 20261020",
-      "published_at": "2026-10-20",
-      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_ii-sefin_adn-pedregevt_evt-snnfse_prodrest-v1-01-20261020.xlsx",
-      "folder": "data/nfse/2026-10-20_prodrest-anexo-ii-sefin-adn-pedregevt-evt-snnfse-producao-restrita-versao-1.01-20261020",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-10-20_prodrest-anexo-ii-sefin-adn-pedregevt-evt-snnfse-producao-restrita-versao-1.01-20261020",
-      "files": [
-        "data/nfse/2026-10-20_prodrest-anexo-ii-sefin-adn-pedregevt-evt-snnfse-producao-restrita-versao-1.01-20261020/anexo_ii-sefin_adn-pedregevt_evt-snnfse_prodrest-v1-01-20261020.xlsx"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-10-20_prodrest-anexo-ii-sefin-adn-pedregevt-evt-snnfse-producao-restrita-versao-1.01-20261020/anexo_ii-sefin_adn-pedregevt_evt-snnfse_prodrest-v1-01-20261020.xlsx"
       ],
       "downloaded_at": "",
       "status": "skipped"
@@ -311,23 +399,6 @@
       "status": "skipped"
     },
     {
-      "slug": "2026-01-22_anexob-nbs2-listaserviconacional-snnfse-v1.01",
-      "title": "ANEXO_B-NBS2-LISTA_SERVICO_NACIONAL-SNNFSe-v1.01",
-      "description": "ANEXO_B-NBS2-LISTA_SERVICO_NACIONAL-SNNFSe-v1.01",
-      "published_at": "2026-01-22",
-      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-b-nbs2-lista-servico-nacional-snnfse-v1.01-20260122.xlsx",
-      "folder": "data/nfse/2026-01-22_anexob-nbs2-listaserviconacional-snnfse-v1.01",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-01-22_anexob-nbs2-listaserviconacional-snnfse-v1.01",
-      "files": [
-        "data/nfse/2026-01-22_anexob-nbs2-listaserviconacional-snnfse-v1.01/anexo-b-nbs2-lista-servico-nacional-snnfse-v1.01-20260122.xlsx"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-01-22_anexob-nbs2-listaserviconacional-snnfse-v1.01/anexo-b-nbs2-lista-servico-nacional-snnfse-v1.01-20260122.xlsx"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
       "slug": "2026-01-22_anexoii-sefinadn-pedregevtevt-snnfse-v1.01",
       "title": "ANEXO_II-SEFIN_ADN-PEDREGEVT_EVT-SNNFSe-v1.01",
       "description": "ANEXO_II-SEFIN_ADN-PEDREGEVT_EVT-SNNFSe-v1.01",
@@ -345,35 +416,18 @@
       "status": "skipped"
     },
     {
-      "slug": "2026-01-22_prodrest-anexo-b-nbs2-lista-de-servicos-nacional-snnfse-producao-restrita-versao-1.01-20260122",
-      "title": "Anexo B NBS2 Lista de Serviços Nacional SNNFSe Produção Restrita versão 1.01 20260122",
-      "description": "Anexo B NBS2 Lista de Serviços Nacional SNNFSe Produção Restrita versão 1.01 20260122",
+      "slug": "2026-01-22_anexob-nbs2-listaserviconacional-snnfse-v1.01",
+      "title": "ANEXO_B-NBS2-LISTA_SERVICO_NACIONAL-SNNFSe-v1.01",
+      "description": "ANEXO_B-NBS2-LISTA_SERVICO_NACIONAL-SNNFSe-v1.01",
       "published_at": "2026-01-22",
-      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_b-nbs2-lista_servico_nacional-snnfse-prodrest-v1-01-20260122.xlsx",
-      "folder": "data/nfse/2026-01-22_prodrest-anexo-b-nbs2-lista-de-servicos-nacional-snnfse-producao-restrita-versao-1.01-20260122",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-01-22_prodrest-anexo-b-nbs2-lista-de-servicos-nacional-snnfse-producao-restrita-versao-1.01-20260122",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-b-nbs2-lista-servico-nacional-snnfse-v1.01-20260122.xlsx",
+      "folder": "data/nfse/2026-01-22_anexob-nbs2-listaserviconacional-snnfse-v1.01",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-01-22_anexob-nbs2-listaserviconacional-snnfse-v1.01",
       "files": [
-        "data/nfse/2026-01-22_prodrest-anexo-b-nbs2-lista-de-servicos-nacional-snnfse-producao-restrita-versao-1.01-20260122/anexo_b-nbs2-lista_servico_nacional-snnfse-prodrest-v1-01-20260122.xlsx"
+        "data/nfse/2026-01-22_anexob-nbs2-listaserviconacional-snnfse-v1.01/anexo-b-nbs2-lista-servico-nacional-snnfse-v1.01-20260122.xlsx"
       ],
       "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-01-22_prodrest-anexo-b-nbs2-lista-de-servicos-nacional-snnfse-producao-restrita-versao-1.01-20260122/anexo_b-nbs2-lista_servico_nacional-snnfse-prodrest-v1-01-20260122.xlsx"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
-      "slug": "2026-01-22_prodrest-anexo-c-indop-ibscbs-snnfse-producao-restrita-versao-1.01-20260122",
-      "title": "Anexo C IndOp IBSCBS SNNFSe Produção Restrita versão 1.01 20260122",
-      "description": "Anexo C IndOp IBSCBS SNNFSe Produção Restrita versão 1.01 20260122",
-      "published_at": "2026-01-22",
-      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_c-indop_ibscbs-snnfse-prodrest-v1-01-20260122.xlsx",
-      "folder": "data/nfse/2026-01-22_prodrest-anexo-c-indop-ibscbs-snnfse-producao-restrita-versao-1.01-20260122",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-01-22_prodrest-anexo-c-indop-ibscbs-snnfse-producao-restrita-versao-1.01-20260122",
-      "files": [
-        "data/nfse/2026-01-22_prodrest-anexo-c-indop-ibscbs-snnfse-producao-restrita-versao-1.01-20260122/anexo_c-indop_ibscbs-snnfse-prodrest-v1-01-20260122.xlsx"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-01-22_prodrest-anexo-c-indop-ibscbs-snnfse-producao-restrita-versao-1.01-20260122/anexo_c-indop_ibscbs-snnfse-prodrest-v1-01-20260122.xlsx"
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-01-22_anexob-nbs2-listaserviconacional-snnfse-v1.01/anexo-b-nbs2-lista-servico-nacional-snnfse-v1.01-20260122.xlsx"
       ],
       "downloaded_at": "",
       "status": "skipped"
@@ -498,23 +552,6 @@
       "status": "skipped"
     },
     {
-      "slug": "2025-10-01_guia-do-painel-administrativo-municipal",
-      "title": "Guia do Painel Administrativo Municipal",
-      "description": "Guia do Painel Administrativo Municipal",
-      "published_at": "2025-10-01",
-      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/guia-painel-administrativo-municipal-snnfse-v1.2-20251001.pdf",
-      "folder": "data/nfse/2025-10-01_guia-do-painel-administrativo-municipal",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2025-10-01_guia-do-painel-administrativo-municipal",
-      "files": [
-        "data/nfse/2025-10-01_guia-do-painel-administrativo-municipal/guia-do-painel-administrativo-municipal-nfs-e-v1-2-out2025.pdf"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2025-10-01_guia-do-painel-administrativo-municipal/guia-do-painel-administrativo-municipal-nfs-e-v1-2-out2025.pdf"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
       "slug": "2025-03-25_api-manual-de-municipios-cnc-cadastro-nacional-de-contribuintes",
       "title": "API - Manual de Municípios - CNC (Cadastro Nacional de Contribuintes)",
       "description": "API - Manual de Municípios - CNC (Cadastro Nacional de Contribuintes)",
@@ -600,38 +637,38 @@
       "status": "skipped"
     },
     {
-      "slug": "undated_prodrest-nota-tecnica-secgnfs-e-no-009",
-      "title": "Nota Técnica SE/CGNFS-e nº 009",
-      "description": "Nota Técnica SE/CGNFS-e nº 009",
-      "published_at": "",
-      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nota-tecnica-009-se-cgnfs-e-v-1-01.pdf",
-      "folder": "data/nfse/undated_prodrest-nota-tecnica-secgnfs-e-no-009",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_prodrest-nota-tecnica-secgnfs-e-no-009",
-      "files": [
-        "data/nfse/undated_prodrest-nota-tecnica-secgnfs-e-no-009/nota-tecnica-009-se-cgnfs-e-v-1-01.pdf"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_prodrest-nota-tecnica-secgnfs-e-no-009/nota-tecnica-009-se-cgnfs-e-v-1-01.pdf"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
-      "slug": "undated_rtc-nota-tecnica-secgnfs-e-no-009-versao-1.02-23102026",
-      "title": "Nota Técnica SE/CGNFS-e nº 009 versão 1.02 (23/10/2026)",
-      "description": "Nota Técnica SE/CGNFS-e nº 009 versão 1.02 (23/10/2026)",
+      "slug": "undated_prodrest-nota-tecnica-secgnfs-e-no-009-v1.02",
+      "title": "Nota Técnica SE/CGNFS-e nº 009 v1.02",
+      "description": "Nota Técnica SE/CGNFS-e nº 009 v1.02",
       "published_at": "",
       "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf",
-      "folder": "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-009-versao-1.02-23102026",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-009-versao-1.02-23102026",
+      "folder": "data/nfse/undated_prodrest-nota-tecnica-secgnfs-e-no-009-v1.02",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_prodrest-nota-tecnica-secgnfs-e-no-009-v1.02",
       "files": [
-        "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-009-versao-1.02-23102026/nt-009-se-cgnfse-v1-02.pdf"
+        "data/nfse/undated_prodrest-nota-tecnica-secgnfs-e-no-009-v1.02/nt-009-se-cgnfse-v1-02.pdf"
       ],
       "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-009-versao-1.02-23102026/nt-009-se-cgnfse-v1-02.pdf"
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_prodrest-nota-tecnica-secgnfs-e-no-009-v1.02/nt-009-se-cgnfse-v1-02.pdf"
       ],
-      "downloaded_at": "",
-      "status": "skipped"
+      "downloaded_at": "2026-12-10T09:02:29+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "undated_prodrest-anexo-vii-indop-ibscbs-versao-1.03.00",
+      "title": "Anexo VII IndOp IBSCBS versão 1.03.00",
+      "description": "Anexo VII IndOp IBSCBS versão 1.03.00",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx",
+      "folder": "data/nfse/undated_prodrest-anexo-vii-indop-ibscbs-versao-1.03.00",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_prodrest-anexo-vii-indop-ibscbs-versao-1.03.00",
+      "files": [
+        "data/nfse/undated_prodrest-anexo-vii-indop-ibscbs-versao-1.03.00/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_prodrest-anexo-vii-indop-ibscbs-versao-1.03.00/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx"
+      ],
+      "downloaded_at": "2026-12-10T09:02:29+00:00",
+      "status": "ok"
     },
     {
       "slug": "undated_rtc-anexovi-leiautesrnrtcibscbs-v1.04.02-nt009-v1.02",
@@ -646,23 +683,6 @@
       ],
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-anexovi-leiautesrnrtcibscbs-v1.04.02-nt009-v1.02/anexovi-leiautesrn_rtc_ibscbs-v1-04-02-nt009.xlsx"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
-      "slug": "undated_rtc-anexovii-indopibscbsv1.03.00-nt009-v1.01",
-      "title": "AnexoVII-IndOp_IBSCBS_v1.03.00 - NT009 v1.01",
-      "description": "AnexoVII-IndOp_IBSCBS_v1.03.00 - NT009 v1.01",
-      "published_at": "",
-      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx",
-      "folder": "data/nfse/undated_rtc-anexovii-indopibscbsv1.03.00-nt009-v1.01",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-anexovii-indopibscbsv1.03.00-nt009-v1.01",
-      "files": [
-        "data/nfse/undated_rtc-anexovii-indopibscbsv1.03.00-nt009-v1.01/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-anexovii-indopibscbsv1.03.00-nt009-v1.01/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx"
       ],
       "downloaded_at": "",
       "status": "skipped"
