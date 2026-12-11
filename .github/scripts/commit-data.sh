@@ -80,6 +80,27 @@ await_merge() {
   echo "not merged after 10 minutes"
 }
 
+create_pr() {
+  local existing delay
+  for delay in 0 5 15 30; do
+    sleep "${delay}"
+    existing="$(gh pr list --repo "${repo}" --head "${branch}" --state open --json url --jq '.[0].url // empty' 2>/dev/null || true)"
+    if [ -n "${existing}" ]; then
+      echo "${existing}"
+      return 0
+    fi
+
+    if gh pr create --repo "${repo}" --base "${base}" --head "${branch}" --title "${title}" \
+      --body "Scheduled scrape of \`data/${context}\`, opened by ${run_url}. Merges itself once the required checks pass."; then
+      return 0
+    fi
+
+    echo "::warning::Pull request creation failed, retrying" >&2
+  done
+
+  return 1
+}
+
 pr=""
 for attempt in 1 2 3; do
   rebase_on_base
@@ -96,8 +117,7 @@ for attempt in 1 2 3; do
   git push -q --force origin "HEAD:refs/heads/${branch}"
 
   if [ -z "${pr}" ]; then
-    if ! url="$(gh pr create --repo "${repo}" --base "${base}" --head "${branch}" --title "${title}" \
-      --body "Scheduled scrape of \`data/${context}\`, opened by ${run_url}. Merges itself once the required checks pass.")"; then
+    if ! url="$(create_pr)"; then
       echo "::warning::Could not open a pull request; pushing to ${base} directly, which only an unprotected ${base} accepts"
       if git push -q origin "HEAD:${base}"; then
         git push -q origin --delete "${branch}" 2>/dev/null || true
