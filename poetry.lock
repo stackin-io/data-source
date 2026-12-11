@@ -1952,14 +1952,14 @@ shellingham = ">=1.3.0"
 
 [[package]]
 name = "types-openpyxl"
-version = "3.1.5.20261122"
+version = "3.1.5.20261204"
 description = "Typing stubs for openpyxl"
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "types_openpyxl-3.1.5.20261122-py3-none-any.whl", hash = "sha256:cc6d93aab042fa27f69e9b89f3b7b671d5630e632199326ee3d18c2e22977839"},
-    {file = "types_openpyxl-3.1.5.20261122.tar.gz", hash = "sha256:10b4b572021af793fabd87446594e621fc9a222e6e664b6b1f40fd51f638dee3"},
+    {file = "types_openpyxl-3.1.5.20261204-py3-none-any.whl", hash = "sha256:abad76f2b02bcef41d978cf148d3d09c9c20311a7a9dc8aaf49c0b2da1b58a8d"},
+    {file = "types_openpyxl-3.1.5.20261204.tar.gz", hash = "sha256:bbfeee95a1bf41b3a6264f6a3ad8a1746f5094452e9cf0be7edb120a902d104d"},
 ]
 
 [[package]]
