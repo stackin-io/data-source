@@ -2,9 +2,9 @@
   "context": "nfe/esquemas-xml",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/esquemas-xml",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/esquemas-xml",
-  "generated_at": "2026-12-11T02:09:43+00:00",
-  "started_at": "2026-12-11T02:09:27+00:00",
-  "duration_s": 16.2,
+  "generated_at": "2026-12-11T10:55:19+00:00",
+  "started_at": "2026-12-11T10:55:13+00:00",
+  "duration_s": 6.16,
   "totals": {
     "discovered": 137,
     "persisted": 0,
@@ -6836,7 +6836,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-11T02:09:42+00:00",
+      "downloaded_at": "2026-12-11T10:55:19+00:00",
       "status": "no_file"
     },
     {
@@ -6849,7 +6849,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-11T02:09:43+00:00",
+      "downloaded_at": "2026-12-11T10:55:19+00:00",
       "status": "no_file"
     },
     {
