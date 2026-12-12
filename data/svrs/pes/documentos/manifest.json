@@ -2,9 +2,9 @@
   "context": "svrs/pes/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/pes/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/pes/documentos",
-  "generated_at": "2026-12-11T10:57:57+00:00",
-  "started_at": "2026-12-11T10:57:56+00:00",
-  "duration_s": 0.96,
+  "generated_at": "2026-12-12T11:15:39+00:00",
+  "started_at": "2026-12-12T11:15:38+00:00",
+  "duration_s": 1.23,
   "totals": {
     "discovered": 10,
     "persisted": 0,
