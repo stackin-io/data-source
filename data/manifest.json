@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:15:41+00:00",
+  "generated_at": "2026-12-12T11:32:10+00:00",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data",
   "browse_base_url": "https://github.com/stackin-io/data-source/tree/master/data",
   "feed_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/feed.xml",
@@ -126,7 +126,7 @@
       "manifest_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/sef/sc/cbenef/manifest.json",
       "feed_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/sef/sc/cbenef/feed.xml",
       "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/sef/sc/cbenef",
-      "generated_at": "2026-12-11T11:11:46+00:00",
+      "generated_at": "2026-12-12T11:32:10+00:00",
       "totals": {
         "discovered": 1,
         "persisted": 0,
