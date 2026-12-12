@@ -2,13 +2,13 @@
   "context": "nfse",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse",
-  "generated_at": "2026-12-11T09:01:56+00:00",
-  "started_at": "2026-12-11T09:01:53+00:00",
-  "duration_s": 3.43,
+  "generated_at": "2026-12-12T09:02:00+00:00",
+  "started_at": "2026-12-12T09:01:55+00:00",
+  "duration_s": 5.01,
   "totals": {
     "discovered": 47,
-    "persisted": 2,
-    "skipped": 45,
+    "persisted": 1,
+    "skipped": 46,
     "failed": 0
   },
   "items": [
@@ -26,8 +26,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-10_anexoi-sefinadn-dpsnfse-snnfse-v1.02/anexo_i-sefin_adn-dps_nfse-snnfse-v1-02-20261210.xlsx"
       ],
-      "downloaded_at": "2026-12-11T09:01:56+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-10_prodrest-anexo-i-sefin-adn-dps-nfse-snnfse-producao-restrita-versao-1.02-20261210",
@@ -43,8 +43,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-10_prodrest-anexo-i-sefin-adn-dps-nfse-snnfse-producao-restrita-versao-1.02-20261210/anexo_i-sefin_adn-dps_nfse-snnfse_prodrest-v1-02-20261210.xlsx"
       ],
-      "downloaded_at": "2026-12-11T09:01:56+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-08_nfse-esquemasxsd-v1.02",
@@ -286,23 +286,6 @@
       ],
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-10-26_rtc-anexo-viii-versao-1.02.00-26102026-correlacao-entre-item-de-serv.-nbs-cclasstrib-e-cindop-anexovii/anexo_viii-tabela-correlacao-v01-02-00-20261026.xlsx"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
-      "slug": "2026-07-14_rtc-nota-tecnica-secgnfs-e-no-008",
-      "title": "Nota Técnica SE/CGNFS-e nº 008",
-      "description": "Nota Técnica SE/CGNFS-e nº 008",
-      "published_at": "2026-07-14",
-      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-20260714-v1-02.pdf",
-      "folder": "data/nfse/2026-07-14_rtc-nota-tecnica-secgnfs-e-no-008",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-07-14_rtc-nota-tecnica-secgnfs-e-no-008",
-      "files": [
-        "data/nfse/2026-07-14_rtc-nota-tecnica-secgnfs-e-no-008/nt-008-se-cgnfse-danfse-20260714-v1-02.pdf"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-07-14_rtc-nota-tecnica-secgnfs-e-no-008/nt-008-se-cgnfse-danfse-20260714-v1-02.pdf"
       ],
       "downloaded_at": "",
       "status": "skipped"
@@ -669,6 +652,23 @@
       ],
       "downloaded_at": "",
       "status": "skipped"
+    },
+    {
+      "slug": "undated_rtc-nota-tecnica-secgnfs-e-no-008-versao-1.3-02122026",
+      "title": "Nota Técnica SE/CGNFS-e nº 008 versão 1.3 (02/12/2026)",
+      "description": "Nota Técnica SE/CGNFS-e nº 008 versão 1.3 (02/12/2026)",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-v1-03.pdf",
+      "folder": "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-008-versao-1.3-02122026",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-008-versao-1.3-02122026",
+      "files": [
+        "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-008-versao-1.3-02122026/nt-008-se-cgnfse-danfse-v1-03.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-008-versao-1.3-02122026/nt-008-se-cgnfse-danfse-v1-03.pdf"
+      ],
+      "downloaded_at": "2026-12-12T09:02:00+00:00",
+      "status": "ok"
     },
     {
       "slug": "undated_rtc-anexovi-leiautesrnrtcibscbs-v1.04.02-nt009-v1.02",
