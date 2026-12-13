@@ -2,13 +2,13 @@
   "context": "nfse",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse",
-  "generated_at": "2026-12-12T09:02:00+00:00",
-  "started_at": "2026-12-12T09:01:55+00:00",
-  "duration_s": 5.01,
+  "generated_at": "2026-12-13T09:01:41+00:00",
+  "started_at": "2026-12-13T09:01:39+00:00",
+  "duration_s": 1.72,
   "totals": {
     "discovered": 47,
-    "persisted": 1,
-    "skipped": 46,
+    "persisted": 0,
+    "skipped": 47,
     "failed": 0
   },
   "items": [
@@ -667,8 +667,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-008-versao-1.3-02122026/nt-008-se-cgnfse-danfse-v1-03.pdf"
       ],
-      "downloaded_at": "2026-12-12T09:02:00+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "undated_rtc-anexovi-leiautesrnrtcibscbs-v1.04.02-nt009-v1.02",
