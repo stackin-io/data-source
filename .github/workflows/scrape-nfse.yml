@@ -11,6 +11,7 @@ permissions:
   contents: write
   pull-requests: write
   actions: write
+  deployments: read
 
 jobs:
   scrape:
@@ -19,7 +20,34 @@ jobs:
     env:
       DATA_SOURCE_LOG_LEVEL: INFO
     steps:
+      - name: Resolve the release deployed to prod
+        id: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/${GITHUB_REPOSITORY}/deployments"
+          read -r id ref sha < <(gh api "${api}?environment=scrapes-prod&per_page=1" --jq '.[0] // {} | "\(.id) \(.ref) \(.sha)"')
+
+          if [ "${id}" = "null" ]; then
+            echo "::error::No release is deployed to the prod scope, so nothing was scraped. Deploy a release on the Action Platform first."
+            exit 1
+          fi
+
+          state="$(gh api "${api}/${id}/statuses?per_page=1" --jq '.[0].state // "none"')"
+
+          if [ "${state}" != "success" ]; then
+            echo "::error::The latest prod deployment of ${ref} is ${state}, so nothing was scraped. Deploy a release again."
+            exit 1
+          fi
+
+          echo "Running ${ref} (${sha})"
+          echo "sha=${sha}" >> "${GITHUB_OUTPUT}"
+
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ steps.release.outputs.sha }}
+          fetch-depth: 0
 
       - uses: actions/setup-python@v7
         with:

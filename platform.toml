@@ -10,3 +10,25 @@ repo = "stackin-io/data-source"
 [release]
 strategy = "semver"
 changelog = "conventional"
+
+[[scopes]]
+name = "prod"
+kind = "job"
+criticality = "high"
+
+[[deploy.targets]]
+name = "scrape-nfse-prod"
+kind = "jenkins"
+run_by = "jenkins"
+observe = false
+job = "data-source/scrape-nfse"
+version_parameter = "RELEASE_TAG"
+stages = ["prod"]
+branch = "master"
+
+[[deploy.targets]]
+name = "scrapes-prod"
+kind = "github_actions"
+run_by = "github_actions"
+workflow = "deploy-prod.yml"
+stages = ["prod"]

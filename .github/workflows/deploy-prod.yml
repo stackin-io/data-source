@@ -1,0 +1,45 @@
+name: deploy-prod
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Release version without the leading v, sent by the Action Platform Deploy
+        required: true
+      registry:
+        description: Sent by the Action Platform Deploy; unused
+        required: false
+        default: ""
+
+concurrency:
+  group: deploy-prod
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  deployments: write
+
+jobs:
+  pin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Record the release as the prod deployment of the scrapes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          tag="v${VERSION}"
+
+          if [ "${GITHUB_REF}" != "refs/tags/${tag}" ]; then
+            echo "::error::Run on the tag ${tag}, not ${GITHUB_REF}: nothing was deployed."
+            exit 1
+          fi
+
+          id="$(jq -n --arg ref "${tag}" '{ref: $ref, environment: "scrapes-prod", auto_merge: false, required_contexts: [], description: "Scheduled scrapes"}' |
+            gh api "repos/${GITHUB_REPOSITORY}/deployments" --input - --jq .id)"
+          gh api "repos/${GITHUB_REPOSITORY}/deployments/${id}/statuses" -f state=success -F auto_inactive=true \
+            -f log_url="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" >/dev/null
+
+          echo "Deployed ${tag} (${GITHUB_SHA}) to scrapes-prod as deployment ${id}"
