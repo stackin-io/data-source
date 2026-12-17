@@ -1,3 +1,4 @@
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -87,3 +88,41 @@ class TestNFSeScraperReadsEveryPageWhereNotesLand(unittest.TestCase):
             f"{_DOCS}/producao-restrita/documentacao-tecnica-rtc-producao-restrita",
             self.by_url,
         )
+
+
+class TestNFSeScraperReadsLinksEmbeddedInTheClientData(unittest.TestCase):
+    """gov.br ships the page content as an HTML string inside `window.__data`."""
+
+    def test_anchors_inside_window_data_are_collected(self):
+        from data_source.scrapers.nfse import _items_on
+
+        fragment = '<p><a href="/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/esquemas-xsd-v1.01-20260209.zip">Esquemas XSD</a></p>'
+        data = json.dumps({"router": {"content": {"text": fragment}}, "gone": None})
+        data = data.replace("null", "undefined").replace("/", "\\u002F")
+        page = f"<html><body><script>window.__data={data}</script></body></html>"
+
+        items = _items_on(page, ADN_ROOT, "", set())
+
+        self.assertEqual(len(items), 1)
+        self.assertTrue(items[0].url.endswith("esquemas-xsd-v1.01-20260209.zip"))
+        self.assertEqual(items[0].metadata["published_at"], "2026-02-09")
+
+    def test_escaped_line_breaks_stay_line_breaks_in_titles(self):
+        from data_source.scrapers.nfse import _items_on
+
+        data = r'{"t":"<a href=\"\u002Fx\u002Fguia.pdf\">Manual de\n Contribuintes</a>"}'
+        page = f"<script>window.__data={data}</script>"
+
+        items = _items_on(page, ADN_ROOT, "", set())
+
+        self.assertEqual(items[0].metadata["title"], "Manual de Contribuintes")
+
+    def test_a_page_without_window_data_is_read_as_before(self):
+        from data_source.scrapers.nfse import _embedded_html
+
+        self.assertEqual(_embedded_html(PRODUCTION), "")
+
+    def test_unterminated_window_data_does_not_raise(self):
+        from data_source.scrapers.nfse import _embedded_html
+
+        self.assertEqual(_embedded_html("<script>window.__data={broken"), "")

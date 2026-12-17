@@ -50,8 +50,9 @@ class NFSeScraper(BaseScraper):
     """ADN nacional (gov.br/nfse) — collects the current guides, manuals, XSDs
     and appendix files and stores each under `data/nfse/<YYYY-MM-DD>_<slug>/`.
 
-    The listing is server-rendered, so no browser is needed: Chrome's renderer
-    timed out on the page's third-party scripts long before the anchors mattered.
+    The page ships its content as JSON inside `window.__data`, so no browser is
+    needed: Chrome's renderer timed out on the page's third-party scripts long
+    before the anchors mattered.
     """
 
     context = "nfse"
@@ -83,10 +84,47 @@ class NFSeScraper(BaseScraper):
         )
 
 
+_DATA_MARKER = "window.__data="
+_DATA_END = "</script>"
+_STRING_RE = re.compile(r'"((?:[^"\\]|\\.)*)"', flags=re.DOTALL)
+_ESCAPE_RE = re.compile(r"\\u([0-9a-fA-F]{4})|\\(.)", flags=re.DOTALL)
+
+
+_ESCAPED_WHITESPACE = {"n": "\n", "t": "\t", "r": "\r"}
+
+
+def _unescape(match: re.Match[str]) -> str:
+    code, char = match.groups()
+
+    if code:
+        return chr(int(code, 16))
+
+    return _ESCAPED_WHITESPACE.get(char, char)
+
+
+def _embedded_html(page: str) -> str:
+    """The HTML fragments the page carries as string literals in `window.__data`.
+
+    The blob is a JavaScript literal, not strict JSON, so its strings are
+    unescaped instead of the whole thing parsed.
+    """
+    start = page.find(_DATA_MARKER)
+
+    if start < 0:
+        return ""
+
+    end = page.find(_DATA_END, start)
+    raw = page[start + len(_DATA_MARKER) : end if end > 0 else len(page)]
+    fragments = (_ESCAPE_RE.sub(_unescape, text) for text in _STRING_RE.findall(raw))
+
+    return "\n".join(f"<div>{fragment}</div>" for fragment in fragments if "<a " in fragment)
+
+
 def _items_on(page: str, root: str, prefix: str, seen: set[str]) -> list[ScrapeItem]:
     """The downloadable links of one listing page not already seen on another."""
-    soup = BeautifulSoup(page, "lxml")
+    soup = BeautifulSoup(page + _embedded_html(page), "lxml")
     items: list[ScrapeItem] = []
+
     for anchor in soup.find_all("a", href=True):
         href = str(anchor["href"]).strip()
         parsed = urlparse(href)
