@@ -1,5 +1,24 @@
 # Changelog
 
+## v0.1.1 — 2026-12-17
+
+### Bug Fixes
+- **ci:** start scrapes from the current data on master (#230)
+
+### CI
+- **deploy:** add Jenkins targets for the sef-sc, ibge, rfb-mei and svrs scrapes (#236)
+
+### Chores
+- **data:** scheduled rfb/mei-ocupacoes scrape 2026-12-17T02:35Z (#234)
+- **data:** scheduled sef/sc scrape 2026-12-17T02:25Z (#233)
+- **data:** scheduled ibge/cnae scrape 2026-12-17T02:24Z (#232)
+- **data:** scheduled ibge/cnae scrape 2026-12-17T02:22Z (#231)
+- **data:** scheduled rfb/mei-ocupacoes scrape 2026-12-16T09:54Z (#228)
+- **data:** scheduled ibge/cnae scrape 2026-12-16T09:46Z (#227)
+- **data:** scheduled sef/sc scrape 2026-12-16T09:38Z (#226)
+- **data:** scheduled svrs scrape 2026-12-16T09:33Z (#225)
+- **data:** scheduled nfe scrape 2026-12-16T09:30Z (#224)
+
 ## v0.1.0 — 2026-12-16
 
 ### Bug Fixes
