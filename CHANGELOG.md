@@ -1,5 +1,21 @@
 # Changelog
 
+## v0.1.2 — 2026-12-17
+
+### Bug Fixes
+- **nfse:** read the links gov.br now ships inside window.__data (#249)
+
+### Chores
+- **data:** scheduled rfb/mei-ocupacoes scrape 2026-12-17T03:15Z (#247)
+- **data:** scheduled svrs scrape 2026-12-17T03:13Z (#246)
+- **data:** scheduled sef/sc scrape 2026-12-17T03:11Z (#245)
+- **data:** scheduled ibge/cnae scrape 2026-12-17T03:09Z (#244)
+- **data:** scheduled nfe scrape 2026-12-17T03:07Z (#243)
+- **data:** scheduled rfb/mei-ocupacoes scrape 2026-12-17T02:55Z (#242)
+- **data:** scheduled svrs scrape 2026-12-17T02:52Z (#241)
+- **data:** scheduled ibge/cnae scrape 2026-12-17T02:51Z (#239)
+- **data:** scheduled sef/sc scrape 2026-12-17T02:51Z (#238)
+
 ## v0.1.1 — 2026-12-17
 
 ### Bug Fixes
