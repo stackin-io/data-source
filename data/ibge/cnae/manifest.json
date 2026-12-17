@@ -2,9 +2,9 @@
   "context": "ibge/cnae",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/ibge/cnae",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/ibge/cnae",
-  "generated_at": "2026-12-16T09:46:55+00:00",
-  "started_at": "2026-12-16T09:46:51+00:00",
-  "duration_s": 3.8,
+  "generated_at": "2026-12-17T02:22:33+00:00",
+  "started_at": "2026-12-17T02:22:30+00:00",
+  "duration_s": 3.31,
   "totals": {
     "discovered": 1,
     "persisted": 0,
