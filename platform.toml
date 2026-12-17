@@ -27,6 +27,46 @@ stages = ["prod"]
 branch = "master"
 
 [[deploy.targets]]
+name = "scrape-sef-sc-prod"
+kind = "jenkins"
+run_by = "jenkins"
+observe = false
+job = "data-source/scrape-sef-sc"
+version_parameter = "RELEASE_TAG"
+stages = ["prod"]
+branch = "master"
+
+[[deploy.targets]]
+name = "scrape-ibge-prod"
+kind = "jenkins"
+run_by = "jenkins"
+observe = false
+job = "data-source/scrape-ibge"
+version_parameter = "RELEASE_TAG"
+stages = ["prod"]
+branch = "master"
+
+[[deploy.targets]]
+name = "scrape-rfb-mei-prod"
+kind = "jenkins"
+run_by = "jenkins"
+observe = false
+job = "data-source/scrape-rfb-mei"
+version_parameter = "RELEASE_TAG"
+stages = ["prod"]
+branch = "master"
+
+[[deploy.targets]]
+name = "scrape-svrs-prod"
+kind = "jenkins"
+run_by = "jenkins"
+observe = false
+job = "data-source/scrape-svrs"
+version_parameter = "RELEASE_TAG"
+stages = ["prod"]
+branch = "master"
+
+[[deploy.targets]]
 name = "scrapes-prod"
 kind = "github_actions"
 run_by = "github_actions"
