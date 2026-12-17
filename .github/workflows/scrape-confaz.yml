@@ -58,6 +58,13 @@ jobs:
           ref: ${{ steps.release.outputs.sha }}
           fetch-depth: 0
 
+      - name: Use the current data
+        run: |
+          git fetch -q origin "${GITHUB_REF_NAME}"
+          git rm -rq --ignore-unmatch data
+          git checkout "origin/${GITHUB_REF_NAME}" -- data
+          git -c user.name=stackin-bot -c user.email=bot@stackin.io commit -q --allow-empty -m "chore(data): sync"
+
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
