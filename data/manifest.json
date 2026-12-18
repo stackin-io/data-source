@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:31:44+00:00",
+  "generated_at": "2026-12-18T09:01:31+00:00",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data",
   "browse_base_url": "https://github.com/stackin-io/data-source/tree/master/data",
   "feed_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/feed.xml",
@@ -100,7 +100,7 @@
       "manifest_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/manifest.json",
       "feed_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/feed.xml",
       "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse",
-      "generated_at": "2026-12-17T09:01:53+00:00",
+      "generated_at": "2026-12-18T09:01:31+00:00",
       "totals": {
         "discovered": 20,
         "persisted": 0,
