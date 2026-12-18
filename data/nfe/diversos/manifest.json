@@ -2,9 +2,9 @@
   "context": "nfe/diversos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/diversos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/diversos",
-  "generated_at": "2026-12-18T00:31:37+00:00",
-  "started_at": "2026-12-18T00:31:31+00:00",
-  "duration_s": 6.05,
+  "generated_at": "2026-12-18T15:30:06+00:00",
+  "started_at": "2026-12-18T15:30:02+00:00",
+  "duration_s": 3.52,
   "totals": {
     "discovered": 100,
     "persisted": 0,
@@ -1484,7 +1484,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-18T00:31:37+00:00",
+      "downloaded_at": "2026-12-18T15:30:06+00:00",
       "status": "no_file"
     },
     {
@@ -1497,7 +1497,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-18T00:31:37+00:00",
+      "downloaded_at": "2026-12-18T15:30:06+00:00",
       "status": "no_file"
     },
     {
