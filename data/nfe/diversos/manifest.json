@@ -2,13 +2,13 @@
   "context": "nfe/diversos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/diversos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/diversos",
-  "generated_at": "2026-12-19T00:27:38+00:00",
-  "started_at": "2026-12-19T00:27:32+00:00",
-  "duration_s": 5.45,
+  "generated_at": "2026-12-19T14:49:29+00:00",
+  "started_at": "2026-12-19T14:49:24+00:00",
+  "duration_s": 4.99,
   "totals": {
     "discovered": 102,
-    "persisted": 2,
-    "skipped": 98,
+    "persisted": 0,
+    "skipped": 100,
     "failed": 0
   },
   "items": [
@@ -26,8 +26,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/diversos/2026-12-18_tabela-de-ncm-do-imposto-seletivo-publicada-em-18122026/IT 2026_004-v.1.00-Tabela_NCMIS.xlsx"
       ],
-      "downloaded_at": "2026-12-19T00:27:36+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-18_tabela-de-classificacao-tributaria-do-imposto-seletivo-publicada-em-18122026",
@@ -43,8 +43,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/diversos/2026-12-18_tabela-de-classificacao-tributaria-do-imposto-seletivo-publicada-em-18122026/IT 2026_004-v.1.00-Tabela_cClassTribIS.xlsx"
       ],
-      "downloaded_at": "2026-12-19T00:27:36+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-10-30_tabela-de-classificacao-tributaria-do-ibs-e-cbs-publicada-em-30102026",
@@ -1518,7 +1518,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-19T00:27:37+00:00",
+      "downloaded_at": "2026-12-19T14:49:29+00:00",
       "status": "no_file"
     },
     {
@@ -1531,7 +1531,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-19T00:27:38+00:00",
+      "downloaded_at": "2026-12-19T14:49:29+00:00",
       "status": "no_file"
     },
     {

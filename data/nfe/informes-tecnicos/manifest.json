@@ -2,13 +2,13 @@
   "context": "nfe/informes-tecnicos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/informes-tecnicos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/informes-tecnicos",
-  "generated_at": "2026-12-19T00:27:32+00:00",
-  "started_at": "2026-12-19T00:27:27+00:00",
-  "duration_s": 5.03,
+  "generated_at": "2026-12-19T14:49:23+00:00",
+  "started_at": "2026-12-19T14:49:18+00:00",
+  "duration_s": 5.0,
   "totals": {
     "discovered": 54,
-    "persisted": 1,
-    "skipped": 51,
+    "persisted": 0,
+    "skipped": 52,
     "failed": 0
   },
   "items": [
@@ -26,8 +26,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/informes-tecnicos/2026-12-18_informe-tecnico-2026.004-v1.00-publicado-em-18122026/IT 2026_004-v.1.00-Tabelas_do_Imposto_Seletivo.pdf"
       ],
-      "downloaded_at": "2026-12-19T00:27:31+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-10-30_informe-tecnico-2026.003-v1.00-publicado-em-30102026",
@@ -906,7 +906,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-19T00:27:31+00:00",
+      "downloaded_at": "2026-12-19T14:49:22+00:00",
       "status": "no_file"
     },
     {
@@ -919,7 +919,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-19T00:27:32+00:00",
+      "downloaded_at": "2026-12-19T14:49:23+00:00",
       "status": "no_file"
     }
   ]
