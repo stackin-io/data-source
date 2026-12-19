@@ -2,16 +2,33 @@
   "context": "nfse",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse",
-  "generated_at": "2026-12-18T09:01:31+00:00",
-  "started_at": "2026-12-18T09:01:30+00:00",
-  "duration_s": 1.8,
+  "generated_at": "2026-12-19T09:01:54+00:00",
+  "started_at": "2026-12-19T09:01:32+00:00",
+  "duration_s": 21.78,
   "totals": {
-    "discovered": 20,
-    "persisted": 0,
-    "skipped": 20,
-    "failed": 0
+    "discovered": 41,
+    "persisted": 9,
+    "skipped": 29,
+    "failed": 3
   },
   "items": [
+    {
+      "slug": "2026-12-15_rtc-nota-tecnica-secgnfs-e-no-008-versao-1.03.01-15122026",
+      "title": "Nota Técnica SE/CGNFS-e nº 008 versão 1.03.01 15/12/2026",
+      "description": "Nota Técnica SE/CGNFS-e nº 008 versão 1.03.01 15/12/2026",
+      "published_at": "2026-12-15",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-20261215-v-1-03-01.pdf",
+      "folder": "data/nfse/2026-12-15_rtc-nota-tecnica-secgnfs-e-no-008-versao-1.03.01-15122026",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-12-15_rtc-nota-tecnica-secgnfs-e-no-008-versao-1.03.01-15122026",
+      "files": [
+        "data/nfse/2026-12-15_rtc-nota-tecnica-secgnfs-e-no-008-versao-1.03.01-15122026/nt-008-se-cgnfse-danfse-20261215-v-1-03-01.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-15_rtc-nota-tecnica-secgnfs-e-no-008-versao-1.03.01-15122026/nt-008-se-cgnfse-danfse-20261215-v-1-03-01.pdf"
+      ],
+      "downloaded_at": "2026-12-19T09:01:35+00:00",
+      "status": "ok"
+    },
     {
       "slug": "2026-12-10_anexoi-sefinadn-dpsnfse-snnfse-v1.02",
       "title": "ANEXO_I-SEFIN_ADN-DPS_NFSe-SNNFSe-v1.02",
@@ -133,6 +150,23 @@
       ],
       "downloaded_at": "",
       "status": "skipped"
+    },
+    {
+      "slug": "2026-10-26_rtc-anexo-viii-v1.02.00-26102026",
+      "title": "Anexo VIII v1.02.00 26/10/2026",
+      "description": "Anexo VIII v1.02.00 26/10/2026",
+      "published_at": "2026-10-26",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexo_viii-tabela-correlacao-v01-02-00-20261026.xlsx",
+      "folder": "data/nfse/2026-10-26_rtc-anexo-viii-v1.02.00-26102026",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-10-26_rtc-anexo-viii-v1.02.00-26102026",
+      "files": [
+        "data/nfse/2026-10-26_rtc-anexo-viii-v1.02.00-26102026/anexo_viii-tabela-correlacao-v01-02-00-20261026.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-10-26_rtc-anexo-viii-v1.02.00-26102026/anexo_viii-tabela-correlacao-v01-02-00-20261026.xlsx"
+      ],
+      "downloaded_at": "2026-12-19T09:01:36+00:00",
+      "status": "ok"
     },
     {
       "slug": "2026-02-09_nfse-esquemasxsd-v1.01",
@@ -328,6 +362,32 @@
       "status": "skipped"
     },
     {
+      "slug": "2025-12-10_rtc-nota-tecnica-secgnfs-e-no-004-versao-2.00-10122025",
+      "title": "Nota Técnica SE/CGNFS-e nº 004 versão 2.00 10/12/2025",
+      "description": "Nota Técnica SE/CGNFS-e nº 004 versão 2.00 10/12/2025",
+      "published_at": "2025-12-10",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/nt-004-se-cgnfse-novo-layout-rtc-v2-00-20251210.pdf",
+      "folder": "",
+      "folder_url": "",
+      "files": [],
+      "file_urls": [],
+      "downloaded_at": "",
+      "status": "failed"
+    },
+    {
+      "slug": "2025-12-10_rtc-esquemas-xsd-do-anexovi-v1.01.03",
+      "title": "Esquemas XSD do AnexoVI v1.01.03",
+      "description": "Esquemas XSD do AnexoVI v1.01.03",
+      "published_at": "2025-12-10",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/nfse-esquemas_xsd-rtc-v1-00-20251210.zip",
+      "folder": "",
+      "folder_url": "",
+      "files": [],
+      "file_urls": [],
+      "downloaded_at": "",
+      "status": "failed"
+    },
+    {
       "slug": "2025-11-25_api-manual-de-municipios-adn-compartilhamento",
       "title": "API - Manual de Municípios - ADN (Compartilhamento)",
       "description": "API - Manual de Municípios - ADN (Compartilhamento)",
@@ -411,6 +471,291 @@
       ],
       "downloaded_at": "",
       "status": "skipped"
+    },
+    {
+      "slug": "undated_rtc-nota-tecnica-secgnfs-e-011-versao-1.00",
+      "title": "Nota Técnica SE/CGNFS-e 011 versão 1.00",
+      "description": "Nota Técnica SE/CGNFS-e 011 versão 1.00",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-011-se-cgnfse-v1-0.pdf",
+      "folder": "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-011-versao-1.00",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-011-versao-1.00",
+      "files": [
+        "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-011-versao-1.00/nt-011-se-cgnfse-v1-0.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-011-versao-1.00/nt-011-se-cgnfse-v1-0.pdf"
+      ],
+      "downloaded_at": "2026-12-19T09:01:45+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "undated_rtc-anexox-snnfsedigi-v1.00",
+      "title": "ANEXO_X-SNNFSeDigi-v1.00",
+      "description": "ANEXO_X-SNNFSeDigi-v1.00",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexo_x-snnfsedigi-v1-00-1.xlsx",
+      "folder": "data/nfse/undated_rtc-anexox-snnfsedigi-v1.00",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-anexox-snnfsedigi-v1.00",
+      "files": [
+        "data/nfse/undated_rtc-anexox-snnfsedigi-v1.00/anexo_x-snnfsedigi-v1-00-1.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-anexox-snnfsedigi-v1.00/anexo_x-snnfsedigi-v1-00-1.xlsx"
+      ],
+      "downloaded_at": "2026-12-19T09:01:46+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "undated_rtc-nota-tecnica-secgnfs-e-no-009-versao-1.02-23102026",
+      "title": "Nota Técnica SE/CGNFS-e nº 009 versão 1.02 23/10/2026",
+      "description": "Nota Técnica SE/CGNFS-e nº 009 versão 1.02 23/10/2026",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf",
+      "folder": "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-009-versao-1.02-23102026",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-009-versao-1.02-23102026",
+      "files": [
+        "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-009-versao-1.02-23102026/nt-009-se-cgnfse-v1-02.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-009-versao-1.02-23102026/nt-009-se-cgnfse-v1-02.pdf"
+      ],
+      "downloaded_at": "",
+      "status": "skipped"
+    },
+    {
+      "slug": "undated_rtc-anexovi-leiautesrnrtcibscbs-v1.04.02-nt009-v1.02",
+      "title": "AnexoVI-Leiautes_RN_RTC_IBSCBS-v1.04.02 (NT009 v1.02)",
+      "description": "AnexoVI-Leiautes_RN_RTC_IBSCBS-v1.04.02 (NT009 v1.02)",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovi-leiautesrn_rtc_ibscbs-v1-04-02-nt009.xlsx",
+      "folder": "data/nfse/undated_rtc-anexovi-leiautesrnrtcibscbs-v1.04.02-nt009-v1.02",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-anexovi-leiautesrnrtcibscbs-v1.04.02-nt009-v1.02",
+      "files": [
+        "data/nfse/undated_rtc-anexovi-leiautesrnrtcibscbs-v1.04.02-nt009-v1.02/anexovi-leiautesrn_rtc_ibscbs-v1-04-02-nt009.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-anexovi-leiautesrnrtcibscbs-v1.04.02-nt009-v1.02/anexovi-leiautesrn_rtc_ibscbs-v1-04-02-nt009.xlsx"
+      ],
+      "downloaded_at": "",
+      "status": "skipped"
+    },
+    {
+      "slug": "undated_rtc-anexovii-indopibscbs-v1.03.00-nt009-v1.01",
+      "title": "AnexoVII-IndOp_IBSCBS-v1.03.00 (NT009 v1.01)",
+      "description": "AnexoVII-IndOp_IBSCBS-v1.03.00 (NT009 v1.01)",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx",
+      "folder": "data/nfse/undated_rtc-anexovii-indopibscbs-v1.03.00-nt009-v1.01",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-anexovii-indopibscbs-v1.03.00-nt009-v1.01",
+      "files": [
+        "data/nfse/undated_rtc-anexovii-indopibscbs-v1.03.00-nt009-v1.01/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-anexovii-indopibscbs-v1.03.00-nt009-v1.01/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx"
+      ],
+      "downloaded_at": "2026-12-19T09:01:47+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "undated_rtc-nota-tecnica-secgnfs-e-no-010-versao-1.00",
+      "title": "Nota Técnica SE/CGNFS-e nº 010 versão 1.00",
+      "description": "Nota Técnica SE/CGNFS-e nº 010 versão 1.00",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/nfs-e-via/documentacao-tecnica/notas-tecnicas/nt-010-se-cgnfse-leiaute-nfse-via-v-1.00.pdf",
+      "folder": "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-010-versao-1.00",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-010-versao-1.00",
+      "files": [
+        "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-010-versao-1.00/nt-010-se-cgnfse-leiaute-nfse-via-v-1.00.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-010-versao-1.00/nt-010-se-cgnfse-leiaute-nfse-via-v-1.00.pdf"
+      ],
+      "downloaded_at": "2026-12-19T09:01:48+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "undated_rtc-nota-tecnica-secgnfs-e-no-007",
+      "title": "Nota Técnica SE/CGNFS-e nº 007",
+      "description": "Nota Técnica SE/CGNFS-e nº 007",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-007-se-cgnfse-v1-0.pdf",
+      "folder": "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-007",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-007",
+      "files": [
+        "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-007/nt-007-se-cgnfse-v1-0.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-007/nt-007-se-cgnfse-v1-0.pdf"
+      ],
+      "downloaded_at": "",
+      "status": "skipped"
+    },
+    {
+      "slug": "undated_rtc-anexovi-leiautesrnrtcibscbs-v1.03.00-nt007",
+      "title": "AnexoVI-Leiautes_RN_RTC_IBSCBS-v1.03.00 (NT007)",
+      "description": "AnexoVI-Leiautes_RN_RTC_IBSCBS-v1.03.00 (NT007)",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovi-leiautesrn_rtc_ibscbs-v1-03-00-2013-nt007.xlsx",
+      "folder": "data/nfse/undated_rtc-anexovi-leiautesrnrtcibscbs-v1.03.00-nt007",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-anexovi-leiautesrnrtcibscbs-v1.03.00-nt007",
+      "files": [
+        "data/nfse/undated_rtc-anexovi-leiautesrnrtcibscbs-v1.03.00-nt007/anexovi-leiautesrn_rtc_ibscbs-v1-03-00-2013-nt007.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-anexovi-leiautesrnrtcibscbs-v1.03.00-nt007/anexovi-leiautesrn_rtc_ibscbs-v1-03-00-2013-nt007.xlsx"
+      ],
+      "downloaded_at": "",
+      "status": "skipped"
+    },
+    {
+      "slug": "undated_rtc-anexovii-indopibscbs-v1.01.00",
+      "title": "AnexoVII-IndOp_IBSCBS-v1.01.00",
+      "description": "AnexoVII-IndOp_IBSCBS-v1.01.00",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-01-00.xlsx",
+      "folder": "data/nfse/undated_rtc-anexovii-indopibscbs-v1.01.00",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-anexovii-indopibscbs-v1.01.00",
+      "files": [
+        "data/nfse/undated_rtc-anexovii-indopibscbs-v1.01.00/anexovii-indop_ibscbs_v1-01-00.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-anexovii-indopibscbs-v1.01.00/anexovii-indop_ibscbs_v1-01-00.xlsx"
+      ],
+      "downloaded_at": "2026-12-19T09:01:48+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "undated_rtc-nota-tecnica-secgnfs-e-no-006",
+      "title": "Nota Técnica SE/CGNFS-e nº 006",
+      "description": "Nota Técnica SE/CGNFS-e nº 006",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-006-se-cgnfse-leiaute-nfse-via.pdf",
+      "folder": "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-006",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-006",
+      "files": [
+        "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-006/nt-006-se-cgnfse-leiaute-nfse-via.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-006/nt-006-se-cgnfse-leiaute-nfse-via.pdf"
+      ],
+      "downloaded_at": "",
+      "status": "skipped"
+    },
+    {
+      "slug": "undated_rtc-nota-tecnica-secgnfs-e-no-005",
+      "title": "Nota Técnica SE/CGNFS-e nº 005",
+      "description": "Nota Técnica SE/CGNFS-e nº 005",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-005-se-cgnfse-novo-layout-rtc.pdf",
+      "folder": "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-005",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-005",
+      "files": [
+        "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-005/nt-005-se-cgnfse-novo-layout-rtc.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-005/nt-005-se-cgnfse-novo-layout-rtc.pdf"
+      ],
+      "downloaded_at": "",
+      "status": "skipped"
+    },
+    {
+      "slug": "undated_rtc-anexovi-leiautesrnrtcibscbs-v1.02.01-nt005",
+      "title": "AnexoVI-Leiautes_RN_RTC_IBSCBS-v1.02.01 (NT005)",
+      "description": "AnexoVI-Leiautes_RN_RTC_IBSCBS-v1.02.01 (NT005)",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovi-leiautesrn_rtc_ibscbs-v1-02-00.xlsx",
+      "folder": "data/nfse/undated_rtc-anexovi-leiautesrnrtcibscbs-v1.02.01-nt005",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-anexovi-leiautesrnrtcibscbs-v1.02.01-nt005",
+      "files": [
+        "data/nfse/undated_rtc-anexovi-leiautesrnrtcibscbs-v1.02.01-nt005/anexovi-leiautesrn_rtc_ibscbs-v1-02-00.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-anexovi-leiautesrnrtcibscbs-v1.02.01-nt005/anexovi-leiautesrn_rtc_ibscbs-v1-02-00.xlsx"
+      ],
+      "downloaded_at": "",
+      "status": "skipped"
+    },
+    {
+      "slug": "undated_rtc-anexovi-leiautesrnrtcibscbs-v1.01.03",
+      "title": "AnexoVI-Leiautes_RN_RTC_IBSCBS-v1.01.03",
+      "description": "AnexoVI-Leiautes_RN_RTC_IBSCBS-v1.01.03",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexovi-leiautesrn_rtc_ibscbs-v1-01-03-nt004.xlsx",
+      "folder": "",
+      "folder_url": "",
+      "files": [],
+      "file_urls": [],
+      "downloaded_at": "",
+      "status": "failed"
+    },
+    {
+      "slug": "undated_rtc-anexovii-indopibscbs-v1.00.00",
+      "title": "AnexoVII-IndOp_IBSCBS-v1.00.00",
+      "description": "AnexoVII-IndOp_IBSCBS-v1.00.00",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-00-00.xlsx",
+      "folder": "data/nfse/undated_rtc-anexovii-indopibscbs-v1.00.00",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-anexovii-indopibscbs-v1.00.00",
+      "files": [
+        "data/nfse/undated_rtc-anexovii-indopibscbs-v1.00.00/anexovii-indop_ibscbs_v1-00-00.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-anexovii-indopibscbs-v1.00.00/anexovii-indop_ibscbs_v1-00-00.xlsx"
+      ],
+      "downloaded_at": "2026-12-19T09:01:54+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "undated_rtc-nota-tecnica-secgnfs-e-no-003",
+      "title": "Nota Técnica SE/CGNFS-e nº 003",
+      "description": "Nota Técnica SE/CGNFS-e nº 003",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-003-1-2-se-cgnfse-novo-layout-rtc.pdf",
+      "folder": "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-003",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-003",
+      "files": [
+        "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-003/nt-003-1-2-se-cgnfse-novo-layout-rtc.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-003/nt-003-1-2-se-cgnfse-novo-layout-rtc.pdf"
+      ],
+      "downloaded_at": "",
+      "status": "skipped"
+    },
+    {
+      "slug": "undated_rtc-nota-tecnica-secgnfs-e-no-001",
+      "title": "Nota Técnica SE/CGNFS-e nº 001",
+      "description": "Nota Técnica SE/CGNFS-e nº 001",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nota-tecnica-001-se-cgnfse-novo-layout-rtc.pdf",
+      "folder": "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-001",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-001",
+      "files": [
+        "data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-001/nota-tecnica-001-se-cgnfse-novo-layout-rtc.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-001/nota-tecnica-001-se-cgnfse-novo-layout-rtc.pdf"
+      ],
+      "downloaded_at": "",
+      "status": "skipped"
+    },
+    {
+      "slug": "undated_rtc-anexo-viii-v1.00.00",
+      "title": "Anexo VIII v1.00.00",
+      "description": "Anexo VIII v1.00.00",
+      "published_at": "",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexoviii-correlacaoitemnbsindopcclasstrib_ibscbs_v1-00-00.xlsx",
+      "folder": "data/nfse/undated_rtc-anexo-viii-v1.00.00",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/undated_rtc-anexo-viii-v1.00.00",
+      "files": [
+        "data/nfse/undated_rtc-anexo-viii-v1.00.00/anexoviii-correlacaoitemnbsindopcclasstrib_ibscbs_v1-00-00.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-anexo-viii-v1.00.00/anexoviii-correlacaoitemnbsindopcclasstrib_ibscbs_v1-00-00.xlsx"
+      ],
+      "downloaded_at": "2026-12-19T09:01:54+00:00",
+      "status": "ok"
     }
   ]
 }
