@@ -2,16 +2,33 @@
   "context": "nfe/informes-tecnicos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/informes-tecnicos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/informes-tecnicos",
-  "generated_at": "2026-12-18T15:30:02+00:00",
-  "started_at": "2026-12-18T15:29:58+00:00",
-  "duration_s": 3.52,
+  "generated_at": "2026-12-19T00:27:32+00:00",
+  "started_at": "2026-12-19T00:27:27+00:00",
+  "duration_s": 5.03,
   "totals": {
-    "discovered": 53,
-    "persisted": 0,
+    "discovered": 54,
+    "persisted": 1,
     "skipped": 51,
     "failed": 0
   },
   "items": [
+    {
+      "slug": "2026-12-18_informe-tecnico-2026.004-v1.00-publicado-em-18122026",
+      "title": "Informe Técnico 2026.004 v1.00 - Publicado em 18/12/2026",
+      "description": "Informe Técnico 2026.004 v1.00",
+      "published_at": "2026-12-18",
+      "source_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=7/pL4JcNqWM=",
+      "folder": "data/nfe/informes-tecnicos/2026-12-18_informe-tecnico-2026.004-v1.00-publicado-em-18122026",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/informes-tecnicos/2026-12-18_informe-tecnico-2026.004-v1.00-publicado-em-18122026",
+      "files": [
+        "data/nfe/informes-tecnicos/2026-12-18_informe-tecnico-2026.004-v1.00-publicado-em-18122026/IT 2026_004-v.1.00-Tabelas_do_Imposto_Seletivo.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/informes-tecnicos/2026-12-18_informe-tecnico-2026.004-v1.00-publicado-em-18122026/IT 2026_004-v.1.00-Tabelas_do_Imposto_Seletivo.pdf"
+      ],
+      "downloaded_at": "2026-12-19T00:27:31+00:00",
+      "status": "ok"
+    },
     {
       "slug": "2026-10-30_informe-tecnico-2026.003-v1.00-publicado-em-30102026",
       "title": "Informe Técnico 2026.003 v1.00 - Publicado em 30/10/2026",
@@ -889,7 +906,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-18T15:30:01+00:00",
+      "downloaded_at": "2026-12-19T00:27:31+00:00",
       "status": "no_file"
     },
     {
@@ -902,7 +919,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-18T15:30:02+00:00",
+      "downloaded_at": "2026-12-19T00:27:32+00:00",
       "status": "no_file"
     }
   ]

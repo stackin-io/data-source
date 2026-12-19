@@ -2,16 +2,50 @@
   "context": "nfe/diversos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/diversos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/diversos",
-  "generated_at": "2026-12-18T15:30:06+00:00",
-  "started_at": "2026-12-18T15:30:02+00:00",
-  "duration_s": 3.52,
+  "generated_at": "2026-12-19T00:27:38+00:00",
+  "started_at": "2026-12-19T00:27:32+00:00",
+  "duration_s": 5.45,
   "totals": {
-    "discovered": 100,
-    "persisted": 0,
+    "discovered": 102,
+    "persisted": 2,
     "skipped": 98,
     "failed": 0
   },
   "items": [
+    {
+      "slug": "2026-12-18_tabela-de-ncm-do-imposto-seletivo-publicada-em-18122026",
+      "title": "Tabela de NCM do Imposto Seletivo - Publicada em 18/12/2026",
+      "description": "Tabela de NCM do Imposto Seletivo",
+      "published_at": "2026-12-18",
+      "source_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=4IkCi0Sj3AY=",
+      "folder": "data/nfe/diversos/2026-12-18_tabela-de-ncm-do-imposto-seletivo-publicada-em-18122026",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/diversos/2026-12-18_tabela-de-ncm-do-imposto-seletivo-publicada-em-18122026",
+      "files": [
+        "data/nfe/diversos/2026-12-18_tabela-de-ncm-do-imposto-seletivo-publicada-em-18122026/IT 2026_004-v.1.00-Tabela_NCMIS.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/diversos/2026-12-18_tabela-de-ncm-do-imposto-seletivo-publicada-em-18122026/IT 2026_004-v.1.00-Tabela_NCMIS.xlsx"
+      ],
+      "downloaded_at": "2026-12-19T00:27:36+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-18_tabela-de-classificacao-tributaria-do-imposto-seletivo-publicada-em-18122026",
+      "title": "Tabela de Classificação Tributária do Imposto Seletivo - Publicada em 18/12/2026",
+      "description": "Tabela de Classificação Tributária do Imposto Seletivo",
+      "published_at": "2026-12-18",
+      "source_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=nJEwqis0Fl8=",
+      "folder": "data/nfe/diversos/2026-12-18_tabela-de-classificacao-tributaria-do-imposto-seletivo-publicada-em-18122026",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/diversos/2026-12-18_tabela-de-classificacao-tributaria-do-imposto-seletivo-publicada-em-18122026",
+      "files": [
+        "data/nfe/diversos/2026-12-18_tabela-de-classificacao-tributaria-do-imposto-seletivo-publicada-em-18122026/IT 2026_004-v.1.00-Tabela_cClassTribIS.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/diversos/2026-12-18_tabela-de-classificacao-tributaria-do-imposto-seletivo-publicada-em-18122026/IT 2026_004-v.1.00-Tabela_cClassTribIS.xlsx"
+      ],
+      "downloaded_at": "2026-12-19T00:27:36+00:00",
+      "status": "ok"
+    },
     {
       "slug": "2026-10-30_tabela-de-classificacao-tributaria-do-ibs-e-cbs-publicada-em-30102026",
       "title": "Tabela de Classificação Tributária do IBS e CBS - Publicada em 30/10/2026",
@@ -1484,7 +1518,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-18T15:30:06+00:00",
+      "downloaded_at": "2026-12-19T00:27:37+00:00",
       "status": "no_file"
     },
     {
@@ -1497,7 +1531,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-18T15:30:06+00:00",
+      "downloaded_at": "2026-12-19T00:27:38+00:00",
       "status": "no_file"
     },
     {
