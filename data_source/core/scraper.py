@@ -18,7 +18,12 @@ from data_source.core.logger import configure as configure_logging
 from data_source.core.logger import get_logger
 from data_source.core.storage import LocalStorage, Storage
 from data_source.core.unpack import maybe_unpack_zip
-from data_source.exceptions import DiscoveryError, ScraperError, TooFewItemsError
+from data_source.exceptions import (
+    AccessRestrictedError,
+    DiscoveryError,
+    ScraperError,
+    TooFewItemsError,
+)
 
 
 @dataclass(frozen=True)
@@ -193,6 +198,12 @@ class BaseScraper(ABC):
                         continue
                 try:
                     artifacts = list(self.extract(item))
+                except AccessRestrictedError as exc:
+                    result.skipped += 1
+                    record.status = "restricted"
+                    result.items.append(record)
+                    self._log.warning("scrape.item_restricted", url=item.url, error=str(exc))
+                    continue
                 except Exception as exc:
                     result.failed += 1
                     record.status = "failed"

@@ -11,10 +11,10 @@ from urllib.parse import unquote, urlparse
 
 import certifi
 import httpx
-from tenacity import retry, retry_if_exception_type, stop_after_attempt, wait_exponential
+from tenacity import retry, retry_if_exception, stop_after_attempt, wait_exponential
 
 from data_source.core.logger import get_logger
-from data_source.exceptions import DownloadError
+from data_source.exceptions import AccessRestrictedError, DownloadError
 
 _CONTENT_TYPE_EXT = {
     "application/pdf": ".pdf",
@@ -37,6 +37,19 @@ def build_ssl_context() -> ssl.SSLContext:
     for name in EXTRA_CA_FILES:
         ctx.load_verify_locations(cadata=certs.joinpath(name).read_text(encoding="ascii"))
     return ctx
+
+
+RESTRICTED_STATUSES = (401, 403)
+
+
+def _is_restricted(exc: BaseException) -> bool:
+    return (
+        isinstance(exc, httpx.HTTPStatusError) and exc.response.status_code in RESTRICTED_STATUSES
+    )
+
+
+def _is_retryable(exc: BaseException) -> bool:
+    return isinstance(exc, httpx.HTTPError) and not _is_restricted(exc)
 
 
 @dataclass(frozen=True)
@@ -90,7 +103,7 @@ class Downloader:
             reraise=True,
             stop=stop_after_attempt(self._max_retries),
             wait=wait_exponential(multiplier=1, min=1, max=self._retry_max_wait_s),
-            retry=retry_if_exception_type((httpx.HTTPError,)),
+            retry=retry_if_exception(_is_retryable),
         )
         def _do() -> httpx.Response:
             self._throttle()
@@ -102,7 +115,8 @@ class Downloader:
         try:
             resp = _do()
         except httpx.HTTPError as exc:
-            raise DownloadError(f"failed to download {url}: {exc}") from exc
+            error = AccessRestrictedError if _is_restricted(exc) else DownloadError
+            raise error(f"failed to download {url}: {exc}") from exc
 
         content_type = resp.headers.get("content-type", "application/octet-stream").split(";")[0]
         filename = self._resolve_filename(url, resp.headers, title_hint, content_type)

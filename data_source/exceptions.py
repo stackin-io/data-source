@@ -40,6 +40,10 @@ class DownloadError(DataSourceError):
     """Raised when a file download fails after retries."""
 
 
+class AccessRestrictedError(DownloadError):
+    """Raised when the source answers 401 or 403: the file is behind a login."""
+
+
 class StorageError(DataSourceError):
     """Raised when persisting an artifact fails."""
 
