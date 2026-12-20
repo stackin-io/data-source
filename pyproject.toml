@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "data-source"
-version = "0.1.2"
+version = "0.1.3"
 description = "Scheduled Selenium scraping jobs for NFe/NFSe official docs and XMLs (extendable to other sources)."
 authors = ["Stackin <dev@stackin.io>"]
 readme = "README.md"
