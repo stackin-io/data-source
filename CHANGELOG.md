@@ -1,5 +1,35 @@
 # Changelog
 
+## v0.1.3 — 2026-12-20
+
+### Bug Fixes
+- **scrape:** treat 401 and 403 as restricted access, not a failed item (#276)
+
+### Chores
+- **data:** scheduled svrs scrape 2026-12-20T09:11Z (#277)
+- **data:** scheduled nfe scrape 2026-12-19T23:53Z (#274)
+- **data:** scheduled nfe scrape 2026-12-19T14:49Z (#273)
+- **data:** scheduled rfb/mei-ocupacoes scrape 2026-12-19T09:56Z (#272)
+- **data:** scheduled ibge/cnae scrape 2026-12-19T09:40Z (#271)
+- **data:** scheduled sef/sc scrape 2026-12-19T09:25Z (#270)
+- **data:** scheduled svrs scrape 2026-12-19T09:11Z (#269)
+- **data:** scheduled nfse scrape 2026-12-19T09:01Z (#268)
+- **data:** scheduled nfe scrape 2026-12-19T00:27Z (#267)
+- **data:** scheduled nfe scrape 2026-12-18T15:30Z (#266)
+- **data:** scheduled rfb/mei-ocupacoes scrape 2026-12-18T09:56Z (#265)
+- **data:** scheduled ibge/cnae scrape 2026-12-18T09:41Z (#264)
+- **data:** scheduled sef/sc scrape 2026-12-18T09:26Z (#263)
+- **data:** scheduled svrs scrape 2026-12-18T09:11Z (#262)
+- **data:** scheduled nfse scrape 2026-12-18T09:01Z (#261)
+- **data:** scheduled nfe scrape 2026-12-18T00:31Z (#259)
+- **data:** scheduled nfe scrape 2026-12-17T15:30Z (#258)
+- **data:** scheduled rfb/mei-ocupacoes scrape 2026-12-17T09:56Z (#257)
+- **data:** scheduled ibge/cnae scrape 2026-12-17T09:41Z (#256)
+- **data:** scheduled sef/sc scrape 2026-12-17T09:26Z (#255)
+- **data:** scheduled svrs scrape 2026-12-17T09:11Z (#254)
+- **data:** scheduled nfse scrape 2026-12-17T09:01Z (#253)
+- **data:** scheduled nfse scrape 2026-12-17T03:37Z (#251)
+
 ## v0.1.2 — 2026-12-17
 
 ### Bug Fixes
