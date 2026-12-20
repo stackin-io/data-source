@@ -4,7 +4,7 @@ from unittest.mock import patch
 import httpx
 
 from data_source.core.downloader import Downloader, _parse_content_disposition, slugify
-from data_source.exceptions import DownloadError
+from data_source.exceptions import AccessRestrictedError, DownloadError
 
 
 def _downloader(handler, *, max_retries=3):
@@ -150,6 +150,15 @@ class TestFetchRetries(unittest.TestCase):
 
         with _downloader(calls) as d, self.assertRaises(DownloadError):
             d.fetch("https://x/gone.pdf")
+
+    def test_a_login_wall_is_restricted_and_not_retried(self, _sleep):
+        for status in (401, 403):
+            calls = _Calls(*[httpx.Response(status)] * 3)
+
+            with _downloader(calls) as d, self.assertRaises(AccessRestrictedError):
+                d.fetch("https://x/restricted.pdf")
+
+            self.assertEqual(calls.count, 1)
 
     def test_transport_failure_on_every_attempt_is_a_download_error(self, _sleep):
         calls = _Calls(*[httpx.ConnectError("down")] * 2)

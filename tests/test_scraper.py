@@ -7,7 +7,12 @@ from unittest.mock import MagicMock
 from data_source.config import Settings
 from data_source.core.scraper import Artifact, BaseScraper, ScrapeItem
 from data_source.core.storage import LocalStorage
-from data_source.exceptions import DiscoveryError, ScraperError, TooFewItemsError
+from data_source.exceptions import (
+    AccessRestrictedError,
+    DiscoveryError,
+    ScraperError,
+    TooFewItemsError,
+)
 
 
 class _FakeScraper(BaseScraper):
@@ -102,6 +107,34 @@ class TestBaseScraperRun(unittest.TestCase):
         self.assertEqual(result.discovered, 2)
         self.assertEqual(result.persisted, 1)
         self.assertEqual(result.failed, 1)
+
+    def test_restricted_item_is_skipped_and_the_run_continues(self):
+        items = [
+            ScrapeItem(url="https://x/1", kind="file"),
+            ScrapeItem(url="https://x/2", kind="file"),
+        ]
+
+        class Walled(_FakeScraper):
+            def extract(self, item):
+                if item.url == "https://x/1":
+                    raise AccessRestrictedError("401")
+                return [Artifact(filename="b.xml", data=b"<b/>")]
+
+        scraper = Walled(
+            items,
+            {},
+            settings=self.settings,
+            storage=self.storage,
+            browser=self.browser,
+            downloader=self.downloader,
+        )
+
+        result = scraper.run()
+
+        self.assertEqual(result.persisted, 1)
+        self.assertEqual(result.skipped, 1)
+        self.assertEqual(result.failed, 0)
+        self.assertEqual(result.items[0].status, "restricted")
 
     def test_raises_discovery_error_when_discover_fails(self):
         class BadDiscover(_FakeScraper):
