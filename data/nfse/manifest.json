@@ -2,14 +2,14 @@
   "context": "nfse",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse",
-  "generated_at": "2026-12-19T09:01:54+00:00",
-  "started_at": "2026-12-19T09:01:32+00:00",
-  "duration_s": 21.78,
+  "generated_at": "2026-12-21T09:01:43+00:00",
+  "started_at": "2026-12-21T09:01:39+00:00",
+  "duration_s": 4.11,
   "totals": {
     "discovered": 41,
-    "persisted": 9,
-    "skipped": 29,
-    "failed": 3
+    "persisted": 0,
+    "skipped": 41,
+    "failed": 0
   },
   "items": [
     {
@@ -26,8 +26,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-15_rtc-nota-tecnica-secgnfs-e-no-008-versao-1.03.01-15122026/nt-008-se-cgnfse-danfse-20261215-v-1-03-01.pdf"
       ],
-      "downloaded_at": "2026-12-19T09:01:35+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-10_anexoi-sefinadn-dpsnfse-snnfse-v1.02",
@@ -165,8 +165,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-10-26_rtc-anexo-viii-v1.02.00-26102026/anexo_viii-tabela-correlacao-v01-02-00-20261026.xlsx"
       ],
-      "downloaded_at": "2026-12-19T09:01:36+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-02-09_nfse-esquemasxsd-v1.01",
@@ -372,7 +372,7 @@
       "files": [],
       "file_urls": [],
       "downloaded_at": "",
-      "status": "failed"
+      "status": "restricted"
     },
     {
       "slug": "2025-12-10_rtc-esquemas-xsd-do-anexovi-v1.01.03",
@@ -385,7 +385,7 @@
       "files": [],
       "file_urls": [],
       "downloaded_at": "",
-      "status": "failed"
+      "status": "restricted"
     },
     {
       "slug": "2025-11-25_api-manual-de-municipios-adn-compartilhamento",
@@ -486,8 +486,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-011-versao-1.00/nt-011-se-cgnfse-v1-0.pdf"
       ],
-      "downloaded_at": "2026-12-19T09:01:45+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "undated_rtc-anexox-snnfsedigi-v1.00",
@@ -503,8 +503,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-anexox-snnfsedigi-v1.00/anexo_x-snnfsedigi-v1-00-1.xlsx"
       ],
-      "downloaded_at": "2026-12-19T09:01:46+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "undated_rtc-nota-tecnica-secgnfs-e-no-009-versao-1.02-23102026",
@@ -554,8 +554,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-anexovii-indopibscbs-v1.03.00-nt009-v1.01/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx"
       ],
-      "downloaded_at": "2026-12-19T09:01:47+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "undated_rtc-nota-tecnica-secgnfs-e-no-010-versao-1.00",
@@ -571,8 +571,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-nota-tecnica-secgnfs-e-no-010-versao-1.00/nt-010-se-cgnfse-leiaute-nfse-via-v-1.00.pdf"
       ],
-      "downloaded_at": "2026-12-19T09:01:48+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "undated_rtc-nota-tecnica-secgnfs-e-no-007",
@@ -622,8 +622,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-anexovii-indopibscbs-v1.01.00/anexovii-indop_ibscbs_v1-01-00.xlsx"
       ],
-      "downloaded_at": "2026-12-19T09:01:48+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "undated_rtc-nota-tecnica-secgnfs-e-no-006",
@@ -687,7 +687,7 @@
       "files": [],
       "file_urls": [],
       "downloaded_at": "",
-      "status": "failed"
+      "status": "restricted"
     },
     {
       "slug": "undated_rtc-anexovii-indopibscbs-v1.00.00",
@@ -703,8 +703,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-anexovii-indopibscbs-v1.00.00/anexovii-indop_ibscbs_v1-00-00.xlsx"
       ],
-      "downloaded_at": "2026-12-19T09:01:54+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "undated_rtc-nota-tecnica-secgnfs-e-no-003",
@@ -754,8 +754,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/undated_rtc-anexo-viii-v1.00.00/anexoviii-correlacaoitemnbsindopcclasstrib_ibscbs_v1-00-00.xlsx"
       ],
-      "downloaded_at": "2026-12-19T09:01:54+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     }
   ]
 }
