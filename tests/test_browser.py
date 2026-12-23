@@ -53,6 +53,17 @@ class TestStart(_ChromeTest):
         self.driver.implicitly_wait.assert_called_once_with(10)
         self.assertIs(browser.driver, self.driver)
 
+    def test_restart_quits_the_hung_driver_and_starts_a_new_one(self):
+        browser = Browser()
+        first = browser.start()
+        self.chrome.return_value = MagicMock()
+
+        second = browser.restart()
+
+        first.quit.assert_called_once()
+        self.assertIsNot(second, first)
+        self.assertIs(browser.driver, second)
+
     def test_starting_twice_reuses_the_driver(self):
         browser = Browser()
 
