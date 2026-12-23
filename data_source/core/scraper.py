@@ -20,7 +20,6 @@ from data_source.core.storage import LocalStorage, Storage
 from data_source.core.unpack import maybe_unpack_zip
 from data_source.exceptions import (
     AccessRestrictedError,
-    BrowserError,
     DiscoveryError,
     ScraperError,
     TooFewItemsError,
@@ -283,7 +282,7 @@ class BaseScraper(ABC):
 
         try:
             self._browser.restart()
-        except BrowserError as exc:
+        except Exception as exc:
             self._log.warning("scrape.browser_restart_failed", error=str(exc))
 
     def _checked(self, items: list[ScrapeItem], floor: int) -> list[ScrapeItem]:
