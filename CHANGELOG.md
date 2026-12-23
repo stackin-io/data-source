@@ -1,5 +1,29 @@
 # Changelog
 
+## v0.1.4 — 2026-12-23
+
+### Bug Fixes
+- **scraper:** restart Chrome before each discovery retry (#297)
+
+### Chores
+- **data:** scheduled nfe scrape 2026-12-23T01:21Z (#295)
+- **data:** scheduled rfb/mei-ocupacoes scrape 2026-12-22T09:56Z (#294)
+- **data:** scheduled ibge/cnae scrape 2026-12-22T09:41Z (#293)
+- **data:** scheduled sef/sc scrape 2026-12-22T09:26Z (#292)
+- **data:** scheduled svrs scrape 2026-12-22T09:11Z (#291)
+- **data:** scheduled nfse scrape 2026-12-22T09:02Z (#290)
+- **data:** scheduled nfe scrape 2026-12-22T02:41Z (#289)
+- **data:** scheduled rfb/mei-ocupacoes scrape 2026-12-21T09:56Z (#288)
+- **data:** scheduled ibge/cnae scrape 2026-12-21T09:40Z (#287)
+- **data:** scheduled sef/sc scrape 2026-12-21T09:25Z (#286)
+- **data:** scheduled svrs scrape 2026-12-21T09:11Z (#285)
+- **data:** scheduled nfse scrape 2026-12-21T09:01Z (#284)
+- **data:** scheduled nfe scrape 2026-12-21T00:24Z (#283)
+- **data:** scheduled nfe scrape 2026-12-20T14:58Z (#282)
+- **data:** scheduled rfb/mei-ocupacoes scrape 2026-12-20T09:56Z (#281)
+- **data:** scheduled ibge/cnae scrape 2026-12-20T09:40Z (#280)
+- **data:** scheduled sef/sc scrape 2026-12-20T09:25Z (#279)
+
 ## v0.1.3 — 2026-12-20
 
 ### Bug Fixes
