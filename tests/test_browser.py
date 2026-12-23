@@ -55,7 +55,8 @@ class TestStart(_ChromeTest):
 
     def test_restart_quits_the_hung_driver_and_starts_a_new_one(self):
         browser = Browser()
-        first = browser.start()
+        first = self.driver
+        browser.start()
         self.chrome.return_value = MagicMock()
 
         second = browser.restart()
