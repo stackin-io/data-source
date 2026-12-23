@@ -2,9 +2,9 @@
   "context": "nfse",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse",
-  "generated_at": "2026-12-22T09:02:14+00:00",
-  "started_at": "2026-12-22T09:02:10+00:00",
-  "duration_s": 4.47,
+  "generated_at": "2026-12-23T09:02:00+00:00",
+  "started_at": "2026-12-23T09:01:55+00:00",
+  "duration_s": 4.29,
   "totals": {
     "discovered": 41,
     "persisted": 0,
