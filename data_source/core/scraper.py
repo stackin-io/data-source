@@ -8,7 +8,7 @@ from dataclasses import asdict, dataclass, field
 from datetime import UTC, datetime
 from pathlib import Path
 
-from tenacity import Retrying, stop_after_attempt, wait_exponential
+from tenacity import RetryCallState, Retrying, stop_after_attempt, wait_exponential
 
 from data_source.config import Settings, get_settings
 from data_source.core.browser import Browser
@@ -267,13 +267,23 @@ class BaseScraper(ABC):
             reraise=True,
             stop=stop_after_attempt(max(1, self._settings.max_retries)),
             wait=wait_exponential(multiplier=1, min=1, max=self._settings.retry_max_wait_s),
-            before_sleep=lambda state: self._log.warning(
-                "scrape.discovery_retry",
-                attempt=state.attempt_number,
-                error=str(state.outcome and state.outcome.exception()),
-            ),
+            before_sleep=self._before_discovery_retry,
         )
         return retrying(lambda: self._checked(list(self._safe_discover()), floor))
+
+    def _before_discovery_retry(self, state: RetryCallState) -> None:
+        self._log.warning(
+            "scrape.discovery_retry",
+            attempt=state.attempt_number,
+            error=str(state.outcome and state.outcome.exception()),
+        )
+        if not self.uses_browser:
+            return
+
+        try:
+            self._browser.restart()
+        except Exception as exc:
+            self._log.warning("scrape.browser_restart_failed", error=str(exc))
 
     def _checked(self, items: list[ScrapeItem], floor: int) -> list[ScrapeItem]:
         if len(items) < floor:

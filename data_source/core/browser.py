@@ -55,6 +55,11 @@ class Browser:
         except WebDriverException as exc:
             raise BrowserError(f"failed to start webdriver: {exc}") from exc
 
+    def restart(self) -> WebDriver:
+        self.stop()
+
+        return self.start()
+
     def stop(self) -> None:
         if self._driver is None:
             return

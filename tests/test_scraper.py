@@ -9,6 +9,7 @@ from data_source.core.scraper import Artifact, BaseScraper, ScrapeItem
 from data_source.core.storage import LocalStorage
 from data_source.exceptions import (
     AccessRestrictedError,
+    BrowserError,
     DiscoveryError,
     ScraperError,
     TooFewItemsError,
@@ -177,6 +178,78 @@ class TestBaseScraperRun(unittest.TestCase):
 
         self.assertEqual(len(calls), 2)
         self.assertEqual(result.persisted, 1)
+
+    def test_restarts_the_browser_before_each_discovery_retry(self):
+        calls = []
+
+        class Flaky(_FakeScraper):
+            def discover(self):
+                calls.append(1)
+                if len(calls) < 3:
+                    raise RuntimeError("renderer timeout")
+                yield from self._items
+
+        scraper = Flaky(
+            [ScrapeItem(url="https://x/1", kind="file")],
+            {"https://x/1": [Artifact(filename="a.xml", data=b"<a/>")]},
+            settings=self.settings,
+            storage=self.storage,
+            browser=self.browser,
+            downloader=self.downloader,
+        )
+
+        scraper.run()
+
+        self.assertEqual(self.browser.restart.call_count, 2)
+
+    def test_a_failed_restart_does_not_stop_the_retry(self):
+        calls = []
+        self.browser.restart.side_effect = BrowserError("no chrome")
+
+        class Flaky(_FakeScraper):
+            def discover(self):
+                calls.append(1)
+                if len(calls) < 2:
+                    raise RuntimeError("renderer timeout")
+                yield from self._items
+
+        scraper = Flaky(
+            [ScrapeItem(url="https://x/1", kind="file")],
+            {"https://x/1": [Artifact(filename="a.xml", data=b"<a/>")]},
+            settings=self.settings,
+            storage=self.storage,
+            browser=self.browser,
+            downloader=self.downloader,
+        )
+
+        result = scraper.run()
+
+        self.assertEqual(result.persisted, 1)
+
+    def test_a_scraper_without_a_browser_never_restarts_it(self):
+        calls = []
+
+        class Flaky(_FakeScraper):
+            uses_browser = False
+
+            def discover(self):
+                calls.append(1)
+                if len(calls) < 2:
+                    raise RuntimeError("down")
+                yield from self._items
+
+        scraper = Flaky(
+            [ScrapeItem(url="https://x/1", kind="file")],
+            {"https://x/1": [Artifact(filename="a.xml", data=b"<a/>")]},
+            settings=self.settings,
+            storage=self.storage,
+            browser=self.browser,
+            downloader=self.downloader,
+        )
+
+        scraper.run()
+
+        self.browser.restart.assert_not_called()
 
     def test_gives_up_after_max_retries(self):
         calls = []
