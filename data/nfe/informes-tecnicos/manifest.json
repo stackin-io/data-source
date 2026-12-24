@@ -2,13 +2,13 @@
   "context": "nfe/informes-tecnicos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/informes-tecnicos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/informes-tecnicos",
-  "generated_at": "2026-12-24T01:25:53+00:00",
-  "started_at": "2026-12-24T01:25:48+00:00",
-  "duration_s": 5.53,
+  "generated_at": "2026-12-24T16:00:35+00:00",
+  "started_at": "2026-12-24T16:00:32+00:00",
+  "duration_s": 3.53,
   "totals": {
     "discovered": 55,
-    "persisted": 1,
-    "skipped": 52,
+    "persisted": 0,
+    "skipped": 53,
     "failed": 0
   },
   "items": [
@@ -26,8 +26,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/informes-tecnicos/2026-12-23_informe-tecnico-2025.002-v1.80-publicado-em-23122026/IT 2025.002 v.1.80 - Tabelas de Classificação do IBS e da CBS.pdf"
       ],
-      "downloaded_at": "2026-12-24T01:25:53+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-18_informe-tecnico-2026.004-v1.00-publicado-em-18122026",
@@ -923,7 +923,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-24T01:25:53+00:00",
+      "downloaded_at": "2026-12-24T16:00:35+00:00",
       "status": "no_file"
     },
     {
@@ -936,7 +936,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-24T01:25:53+00:00",
+      "downloaded_at": "2026-12-24T16:00:35+00:00",
       "status": "no_file"
     }
   ]
