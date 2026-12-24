@@ -2,16 +2,163 @@
   "context": "svrs/bpe/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/bpe/documentos",
-  "generated_at": "2026-12-23T09:11:29+00:00",
-  "started_at": "2026-12-23T09:11:28+00:00",
-  "duration_s": 0.91,
+  "generated_at": "2026-12-24T09:11:33+00:00",
+  "started_at": "2026-12-24T09:11:28+00:00",
+  "duration_s": 4.27,
   "totals": {
-    "discovered": 34,
-    "persisted": 0,
-    "skipped": 34,
+    "discovered": 36,
+    "persisted": 5,
+    "skipped": 31,
     "failed": 0
   },
   "items": [
+    {
+      "slug": "2026-12-23_schemas-nt-2027.001",
+      "title": "Schemas NT 2027.001",
+      "description": "Schemas NT 2027.001",
+      "published_at": "2026-12-23",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?sistema=BPE&tipoArquivo=2&nomeArquivo=PL_BPE_100b_NT2027.001+Pre%C3%A7o+final.zip",
+      "folder": "data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001",
+      "files": [
+        "data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final.zip",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/bpeTA_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/bpeTiposBasico_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/bpeTM_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/bpe_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/consSitBPeTiposBasico_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/consSitBPe_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/consStatServBPeTiposBasico_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/consStatServBPe_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/DFeTiposBasicos_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evAlteracaoPoltrona_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evCancBPe_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evCancConfirmacaoEmb_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evCancTributacaoSN_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evCancVincPgto_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evConfirmacaoEmb_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/eventoBPeTiposBasico_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/eventoBPe_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evExcessoBagagem_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evFornecNaoRealizBPe_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evNaoEmbBPe_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evTributacaoSN_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evVincPgto_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/procBPeTM_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/procBPe_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/procEventoBPe_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/retBPe_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/retConsSitBPe_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/retConsStatServBPe_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/retEventoBPe_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/tiposGeralBPe_v1.00.xsd",
+        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/xmldsig-core-schema_v1.01.xsd"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final.zip",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/bpeTA_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/bpeTiposBasico_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/bpeTM_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/bpe_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/consSitBPeTiposBasico_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/consSitBPe_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/consStatServBPeTiposBasico_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/consStatServBPe_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/DFeTiposBasicos_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evAlteracaoPoltrona_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evCancBPe_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evCancConfirmacaoEmb_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evCancTributacaoSN_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evCancVincPgto_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evConfirmacaoEmb_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/eventoBPeTiposBasico_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/eventoBPe_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evExcessoBagagem_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evFornecNaoRealizBPe_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evNaoEmbBPe_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evTributacaoSN_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/evVincPgto_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/procBPeTM_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/procBPe_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/procEventoBPe_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/retBPe_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/retConsSitBPe_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/retConsStatServBPe_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/retEventoBPe_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/tiposGeralBPe_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_schemas-nt-2027.001/pl-bpe-100b-nt2027.001-preco-final/PL_BPE_100b_NT2027.001 Preço final/xmldsig-core-schema_v1.01.xsd"
+      ],
+      "downloaded_at": "2026-12-24T09:11:30+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-23_nota-tecnica-2027.001-preco-final",
+      "title": "Nota Técnica 2027.001 - Preço Final",
+      "description": "Nota Técnica 2027.001 - Preço Final",
+      "published_at": "2026-12-23",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?sistema=BPE&tipoArquivo=3&nomeArquivo=BPe_Nota_Tecnica_2027_Pre%C3%A7o+Final_001_v1.00.pdf",
+      "folder": "data/svrs/bpe/documentos/2026-12-23_nota-tecnica-2027.001-preco-final",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/bpe/documentos/2026-12-23_nota-tecnica-2027.001-preco-final",
+      "files": [
+        "data/svrs/bpe/documentos/2026-12-23_nota-tecnica-2027.001-preco-final/bpe-nota-tecnica-2027-preco-final-001-v1.00.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_nota-tecnica-2027.001-preco-final/bpe-nota-tecnica-2027-preco-final-001-v1.00.pdf"
+      ],
+      "downloaded_at": "2026-12-24T09:11:31+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-23_nota-tecnica-2026.005-simples-nacional-v1.02",
+      "title": "Nota Técnica 2026.005 - Simples Nacional v1.02",
+      "description": "Nota Técnica 2026.005 - Simples Nacional v1.02",
+      "published_at": "2026-12-23",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?sistema=BPE&tipoArquivo=3&nomeArquivo=BPe_Nota_Tecnica_2026_005_SN_v1.02.pdf",
+      "folder": "data/svrs/bpe/documentos/2026-12-23_nota-tecnica-2026.005-simples-nacional-v1.02",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/bpe/documentos/2026-12-23_nota-tecnica-2026.005-simples-nacional-v1.02",
+      "files": [
+        "data/svrs/bpe/documentos/2026-12-23_nota-tecnica-2026.005-simples-nacional-v1.02/bpe-nota-tecnica-2026-005-sn-v1.02.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_nota-tecnica-2026.005-simples-nacional-v1.02/bpe-nota-tecnica-2026-005-sn-v1.02.pdf"
+      ],
+      "downloaded_at": "2026-12-24T09:11:31+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt",
+      "title": "Tabela de Código de Classificação Tributária da RT",
+      "description": "Tabela de Código de Classificação Tributária da RT",
+      "published_at": "2026-12-23",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT+2025.002+v.1.80+-+cClassTrib.xlsx",
+      "folder": "data/svrs/bpe/documentos/2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/bpe/documentos/2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt",
+      "files": [
+        "data/svrs/bpe/documentos/2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt/it-2025.002-v.1.80-cclasstrib.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt/it-2025.002-v.1.80-cclasstrib.xlsx"
+      ],
+      "downloaded_at": "2026-12-24T09:11:32+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80",
+      "title": "IT 2025.002 RT Tabela de Classificação Tributária v1.80",
+      "description": "IT 2025.002 RT Tabela de Classificação Tributária v1.80",
+      "published_at": "2026-12-23",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT+2025.002+v.1.80+-+Tabelas+de+Classifica%C3%A7%C3%A3o+do+IBS+e+da+CBS.pdf",
+      "folder": "data/svrs/bpe/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/bpe/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80",
+      "files": [
+        "data/svrs/bpe/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80/it-2025.002-v.1.80-tabelas-de-classificacao-do-ibs-e-da-cbs.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80/it-2025.002-v.1.80-tabelas-de-classificacao-do-ibs-e-da-cbs.pdf"
+      ],
+      "downloaded_at": "2026-12-24T09:11:33+00:00",
+      "status": "ok"
+    },
     {
       "slug": "2026-12-17_schemas-nt-2026.006-confirmacao-do-embarque",
       "title": "Schemas NT 2026.006 Confirmação do Embarque",
@@ -255,23 +402,6 @@
       "status": "skipped"
     },
     {
-      "slug": "2026-12-02_nota-tecnica-2026.005-simples-nacional-v1.01",
-      "title": "Nota Técnica 2026.005 - Simples Nacional v1.01",
-      "description": "Nota Técnica 2026.005 - Simples Nacional v1.01",
-      "published_at": "2026-12-02",
-      "source_url": "https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?sistema=BPE&tipoArquivo=3&nomeArquivo=BPe_Nota_Tecnica_2026_005_SN_v1.01.pdf",
-      "folder": "data/svrs/bpe/documentos/2026-12-02_nota-tecnica-2026.005-simples-nacional-v1.01",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/bpe/documentos/2026-12-02_nota-tecnica-2026.005-simples-nacional-v1.01",
-      "files": [
-        "data/svrs/bpe/documentos/2026-12-02_nota-tecnica-2026.005-simples-nacional-v1.01/bpe-nota-tecnica-2026-005-sn-v1.01.pdf"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-02_nota-tecnica-2026.005-simples-nacional-v1.01/bpe-nota-tecnica-2026-005-sn-v1.01.pdf"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
       "slug": "2026-12-02_nota-tecnica-2026.004-rtc-v1.02",
       "title": "Nota Técnica 2026.004 RTC v1.02",
       "description": "Nota Técnica 2026.004 RTC v1.02",
@@ -284,40 +414,6 @@
       ],
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-02_nota-tecnica-2026.004-rtc-v1.02/bpe-nota-tecnica-2026-004-v1.02.pdf"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
-      "slug": "2026-10-30_tabela-de-codigo-de-classificacao-tributaria-da-rt",
-      "title": "Tabela de Código de Classificação Tributária da RT",
-      "description": "Tabela de Código de Classificação Tributária da RT",
-      "published_at": "2026-10-30",
-      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=Tabela+IT+2025.002+v.1.71+-+cClassTrib.xlsx",
-      "folder": "data/svrs/bpe/documentos/2026-10-30_tabela-de-codigo-de-classificacao-tributaria-da-rt",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/bpe/documentos/2026-10-30_tabela-de-codigo-de-classificacao-tributaria-da-rt",
-      "files": [
-        "data/svrs/bpe/documentos/2026-10-30_tabela-de-codigo-de-classificacao-tributaria-da-rt/tabela-it-2025.002-v.1.71-cclasstrib.xlsx"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-10-30_tabela-de-codigo-de-classificacao-tributaria-da-rt/tabela-it-2025.002-v.1.71-cclasstrib.xlsx"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
-      "slug": "2026-10-30_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.71",
-      "title": "IT 2025.002 RT Tabela de Classificação Tributária v1.71",
-      "description": "IT 2025.002 RT Tabela de Classificação Tributária v1.71",
-      "published_at": "2026-10-30",
-      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT+2025.002+v.1.71+-+Tabelas+de+Classifica%C3%A7%C3%A3o+do+IBS+e+da+CBS.pdf",
-      "folder": "data/svrs/bpe/documentos/2026-10-30_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.71",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/bpe/documentos/2026-10-30_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.71",
-      "files": [
-        "data/svrs/bpe/documentos/2026-10-30_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.71/it-2025.002-v.1.71-tabelas-de-classificacao-do-ibs-e-da-cbs.pdf"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-10-30_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.71/it-2025.002-v.1.71-tabelas-de-classificacao-do-ibs-e-da-cbs.pdf"
       ],
       "downloaded_at": "",
       "status": "skipped"
