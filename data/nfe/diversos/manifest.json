@@ -2,16 +2,33 @@
   "context": "nfe/diversos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/diversos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/diversos",
-  "generated_at": "2026-12-23T16:06:43+00:00",
-  "started_at": "2026-12-23T16:06:39+00:00",
-  "duration_s": 4.24,
+  "generated_at": "2026-12-24T01:25:59+00:00",
+  "started_at": "2026-12-24T01:25:55+00:00",
+  "duration_s": 4.74,
   "totals": {
-    "discovered": 102,
-    "persisted": 0,
+    "discovered": 103,
+    "persisted": 1,
     "skipped": 100,
     "failed": 0
   },
   "items": [
+    {
+      "slug": "2026-12-23_tabela-de-classificacao-tributaria-do-ibs-e-cbs-publicada-em-23122026",
+      "title": "Tabela de Classificação Tributária do IBS e CBS - Publicada em 23/12/2026",
+      "description": "Tabela de Classificação Tributária do IBS e CBS",
+      "published_at": "2026-12-23",
+      "source_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=twJ9haV4jgE=",
+      "folder": "data/nfe/diversos/2026-12-23_tabela-de-classificacao-tributaria-do-ibs-e-cbs-publicada-em-23122026",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/diversos/2026-12-23_tabela-de-classificacao-tributaria-do-ibs-e-cbs-publicada-em-23122026",
+      "files": [
+        "data/nfe/diversos/2026-12-23_tabela-de-classificacao-tributaria-do-ibs-e-cbs-publicada-em-23122026/IT 2025.002 v.1.80 - cClassTrib.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/diversos/2026-12-23_tabela-de-classificacao-tributaria-do-ibs-e-cbs-publicada-em-23122026/IT 2025.002 v.1.80 - cClassTrib.xlsx"
+      ],
+      "downloaded_at": "2026-12-24T01:25:58+00:00",
+      "status": "ok"
+    },
     {
       "slug": "2026-12-18_tabela-de-ncm-do-imposto-seletivo-publicada-em-18122026",
       "title": "Tabela de NCM do Imposto Seletivo - Publicada em 18/12/2026",
@@ -51,7 +68,7 @@
       "title": "Tabela de Classificação Tributária do IBS e CBS - Publicada em 30/10/2026",
       "description": "Tabela de Classificação Tributária do IBS e CBS",
       "published_at": "2026-10-30",
-      "source_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=Lt6DZCZap0g=",
+      "source_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=Hpv7NLXtQoM=",
       "folder": "data/nfe/diversos/2026-10-30_tabela-de-classificacao-tributaria-do-ibs-e-cbs-publicada-em-30102026",
       "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/diversos/2026-10-30_tabela-de-classificacao-tributaria-do-ibs-e-cbs-publicada-em-30102026",
       "files": [
@@ -1518,7 +1535,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-23T16:06:43+00:00",
+      "downloaded_at": "2026-12-24T01:25:58+00:00",
       "status": "no_file"
     },
     {
@@ -1531,7 +1548,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-23T16:06:43+00:00",
+      "downloaded_at": "2026-12-24T01:25:59+00:00",
       "status": "no_file"
     },
     {
