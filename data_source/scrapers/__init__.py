@@ -1,6 +1,7 @@
 from data_source.core.scraper import BaseScraper
 from data_source.scrapers.confaz import ConfazCestScraper
 from data_source.scrapers.ibge import IbgeCnaeScraper
+from data_source.scrapers.nfce_webservices import NFCeWebServicesScraper
 from data_source.scrapers.nfe import (
     NFeDiversosScraper,
     NFeEsquemasXMLScraper,
@@ -38,6 +39,7 @@ REGISTRY: dict[str, type[BaseScraper]] = {
     NFeInformesTecnicosScraper.context: NFeInformesTecnicosScraper,
     NFeDiversosScraper.context: NFeDiversosScraper,
     NFeManuaisScraper.context: NFeManuaisScraper,
+    NFCeWebServicesScraper.context: NFCeWebServicesScraper,
     NFSeScraper.context: NFSeScraper,
     RfbMeiOcupacoesScraper.context: RfbMeiOcupacoesScraper,
     SefScCBenefScraper.context: SefScCBenefScraper,
@@ -62,6 +64,7 @@ __all__ = [
     "REGISTRY",
     "ConfazCestScraper",
     "IbgeCnaeScraper",
+    "NFCeWebServicesScraper",
     "NFSeScraper",
     "NFeDiversosScraper",
     "NFeEsquemasXMLScraper",
