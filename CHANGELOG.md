@@ -1,5 +1,24 @@
 # Changelog
 
+## v0.1.5 — 2026-12-24
+
+### Features
+- **nfce:** NFC-e web services, QR Code URLs, UF rules and XML retention (#312)
+
+### Build
+- **deps-dev:** bump types-openpyxl (#172)
+- **deps:** bump the python-minor-patch group across 1 directory with 4 updates (#260)
+
+### Chores
+- **data:** scheduled nfe scrape 2026-12-24T01:26Z (#306)
+- **data:** scheduled nfe scrape 2026-12-23T16:06Z (#305)
+- **data:** scheduled rfb/mei-ocupacoes scrape 2026-12-23T09:56Z (#304)
+- **data:** scheduled ibge/cnae scrape 2026-12-23T09:41Z (#303)
+- **data:** scheduled sef/sc scrape 2026-12-23T09:26Z (#302)
+- **data:** scheduled svrs scrape 2026-12-23T09:11Z (#301)
+- **data:** scheduled nfse scrape 2026-12-23T09:02Z (#300)
+- **data:** scheduled nfe scrape 2026-12-23T05:23Z (#299)
+
 ## v0.1.4 — 2026-12-23
 
 ### Bug Fixes
