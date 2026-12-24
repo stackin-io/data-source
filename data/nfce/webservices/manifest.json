@@ -1,0 +1,33 @@
+{
+  "context": "nfce/webservices",
+  "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfce/webservices",
+  "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfce/webservices",
+  "generated_at": "2026-12-24T04:57:51+00:00",
+  "started_at": "2026-12-24T04:57:49+00:00",
+  "duration_s": 1.84,
+  "totals": {
+    "discovered": 1,
+    "persisted": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "items": [
+    {
+      "slug": "2026-12-24_nfce-webservices",
+      "title": "NFC-e — web services por UF",
+      "description": "Autorizador de cada UF e endereços dos web services da NFC-e (modelo 65) em produção e homologação, da SVRS e da SEF/MG.",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos",
+      "folder": "data/nfce/webservices/2026-12-24_nfce-webservices",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfce/webservices/2026-12-24_nfce-webservices",
+      "files": [
+        "data/nfce/webservices/2026-12-24_nfce-webservices/nfce-webservices.json"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfce/webservices/2026-12-24_nfce-webservices/nfce-webservices.json"
+      ],
+      "downloaded_at": "2026-12-24T04:57:51+00:00",
+      "status": "ok"
+    }
+  ]
+}

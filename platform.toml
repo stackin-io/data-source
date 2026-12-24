@@ -67,6 +67,16 @@ stages = ["prod"]
 branch = "master"
 
 [[deploy.targets]]
+name = "scrape-nfce-webservices-prod"
+kind = "jenkins"
+run_by = "jenkins"
+observe = false
+job = "data-source/scrape-nfce-webservices"
+version_parameter = "RELEASE_TAG"
+stages = ["prod"]
+branch = "master"
+
+[[deploy.targets]]
 name = "scrapes-prod"
 kind = "github_actions"
 run_by = "github_actions"

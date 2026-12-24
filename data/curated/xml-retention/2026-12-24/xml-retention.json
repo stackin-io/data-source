@@ -1,0 +1,48 @@
+{
+  "curated": true,
+  "official": false,
+  "scope": "Prazo de guarda do XML da NF-e e da NFC-e",
+  "reviewed_at": "2026-12-24",
+  "notes": "Curada pela Stackin, not official. Os Ajustes SINIEF não fixam número de anos: remetem ao 'prazo estabelecido na legislação tributária'. O CTN manda guardar até a prescrição dos créditos (art. 195, parágrafo único), e decadência e prescrição são de 5 anos (arts. 173 e 174). A legislação de cada UF pode fixar prazo próprio (ex.: SP remete ao art. 202 do RICMS/SP).",
+  "years": null,
+  "years_status": "unconfirmed",
+  "years_note": "Nenhum dispositivo nacional lido fixa um número de anos para o XML; 5 anos é o prazo de decadência/prescrição do CTN, ao qual o art. 195 remete, contado conforme o art. 173.",
+  "entries": [
+    {
+      "who": "emitente NF-e",
+      "dispositivo": "Ajuste SINIEF 07/05, cláusula décima, caput",
+      "source": "https://www.confaz.fazenda.gov.br/legislacao/ajustes/2005/AJ_007_05",
+      "quote": "O emitente deverá manter a NF-e em arquivo digital, sob sua guarda e responsabilidade, pelo prazo estabelecido na legislação tributária, mesmo que fora da empresa, devendo ser disponibilizado para a Administração Tributária quando solicitado."
+    },
+    {
+      "who": "destinatário NF-e",
+      "dispositivo": "Ajuste SINIEF 07/05, cláusula décima, § 2º",
+      "source": "https://www.confaz.fazenda.gov.br/legislacao/ajustes/2005/AJ_007_05",
+      "quote": "O destinatário da NF-e também deverá cumprir o disposto no caput desta cláusula e, caso não seja contribuinte credenciado para a emissão de NF-e, poderá, alternativamente, manter em arquivo o DANFE relativo à NF-e da operação, o qual deverá ser apresentado à Administração Tributária, quando solicitado."
+    },
+    {
+      "who": "emitente NFC-e",
+      "dispositivo": "Ajuste SINIEF 19/16, cláusula nona, caput",
+      "source": "https://www.confaz.fazenda.gov.br/legislacao/ajustes/2016/AJ_019_16",
+      "quote": "O emitente deverá manter a NFC-e em arquivo digital, sob sua guarda e responsabilidade, pelo prazo estabelecido na legislação tributária, mesmo que fora da empresa, devendo ser disponibilizado para a administração tributária quando solicitado."
+    },
+    {
+      "who": "todo contribuinte",
+      "dispositivo": "CTN (Lei 5.172/66), art. 195, parágrafo único",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+      "quote": "Os livros obrigatórios de escrituração comercial e fiscal e os comprovantes dos lançamentos nêles efetuados serão conservados até que ocorra a prescrição dos créditos tributários decorrentes das operações a que se refiram."
+    },
+    {
+      "who": "Fazenda Pública (decadência, 5 anos)",
+      "dispositivo": "CTN, art. 173, caput",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+      "quote": "O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados:"
+    },
+    {
+      "who": "Fazenda Pública (prescrição, 5 anos)",
+      "dispositivo": "CTN, art. 174, caput",
+      "source": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+      "quote": "A ação para a cobrança do crédito tributário prescreve em cinco anos, contados da data da sua constituição definitiva."
+    }
+  ]
+}
