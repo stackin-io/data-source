@@ -1,0 +1,1118 @@
+{
+  "sources": [
+    "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores",
+    "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos",
+    "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+  ],
+  "model": "65",
+  "sha256": "94f9495c1a6554872ba7a6c8b545120f9dc7b14a25860166a200e961a7ed33f6",
+  "generated_at": "2026-12-24T04:57:51+00:00",
+  "authorizers": [
+    {
+      "uf": "AC",
+      "cuf": "12",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "AL",
+      "cuf": "27",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "AM",
+      "cuf": "13",
+      "autorizador": "PROPRIO",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "AP",
+      "cuf": "16",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "BA",
+      "cuf": "29",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "CE",
+      "cuf": "23",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "DF",
+      "cuf": "53",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "ES",
+      "cuf": "32",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "GO",
+      "cuf": "52",
+      "autorizador": "PROPRIO",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "MA",
+      "cuf": "21",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "MG",
+      "cuf": "31",
+      "autorizador": "PROPRIO",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "MS",
+      "cuf": "50",
+      "autorizador": "PROPRIO",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "MT",
+      "cuf": "51",
+      "autorizador": "PROPRIO",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "PA",
+      "cuf": "15",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "PB",
+      "cuf": "25",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "PE",
+      "cuf": "26",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "PI",
+      "cuf": "22",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "PR",
+      "cuf": "41",
+      "autorizador": "PROPRIO",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "RJ",
+      "cuf": "33",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "RN",
+      "cuf": "24",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "RO",
+      "cuf": "11",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "RR",
+      "cuf": "14",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "RS",
+      "cuf": "43",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "SC",
+      "cuf": "42",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "SE",
+      "cuf": "28",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "SP",
+      "cuf": "35",
+      "autorizador": "PROPRIO",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    },
+    {
+      "uf": "TO",
+      "cuf": "17",
+      "autorizador": "SVRS",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/MapaAutorizadores"
+    }
+  ],
+  "services": [
+    {
+      "autorizador": "AM",
+      "ambiente": "producao",
+      "servico": "NFeAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.am.gov.br/nfce-services/services/NfeAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "AM",
+      "ambiente": "producao",
+      "servico": "NFeRetAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.am.gov.br/nfce-services/services/NfeRetAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "AM",
+      "ambiente": "producao",
+      "servico": "NFeInutilizacao",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.am.gov.br/nfce-services/services/NfeInutilizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "AM",
+      "ambiente": "producao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.am.gov.br/nfce-services/services/NfeConsulta4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "AM",
+      "ambiente": "producao",
+      "servico": "NFeStatusServico",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.am.gov.br/nfce-services/services/NfeStatusServico4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "AM",
+      "ambiente": "producao",
+      "servico": "RecepcaoEvento",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.am.gov.br/nfce-services/services/RecepcaoEvento4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "AM",
+      "ambiente": "homologacao",
+      "servico": "NFeAutorizacao",
+      "versao": "4.00",
+      "url": "https://homnfce.sefaz.am.gov.br/nfce-services/services/NfeAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "AM",
+      "ambiente": "homologacao",
+      "servico": "NFeRetAutorizacao",
+      "versao": "4.00",
+      "url": "https://homnfce.sefaz.am.gov.br/nfce-services/services/NfeRetAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "AM",
+      "ambiente": "homologacao",
+      "servico": "NFeInutilizacao",
+      "versao": "4.00",
+      "url": "https://homnfce.sefaz.am.gov.br/nfce-services/services/NfeInutilizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "AM",
+      "ambiente": "homologacao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": "4.00",
+      "url": "https://homnfce.sefaz.am.gov.br/nfce-services/services/NfeConsulta4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "AM",
+      "ambiente": "homologacao",
+      "servico": "NFeStatusServico",
+      "versao": "4.00",
+      "url": "https://homnfce.sefaz.am.gov.br/nfce-services/services/NfeStatusServico4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "AM",
+      "ambiente": "homologacao",
+      "servico": "RecepcaoEvento",
+      "versao": "4.00",
+      "url": "https://homnfce.sefaz.am.gov.br/nfce-services/services/RecepcaoEvento4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "GO",
+      "ambiente": "producao",
+      "servico": "NFeAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfe.sefaz.go.gov.br/nfe/services/NFeAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "GO",
+      "ambiente": "producao",
+      "servico": "NFeRetAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfe.sefaz.go.gov.br/nfe/services/NFeRetAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "GO",
+      "ambiente": "producao",
+      "servico": "NFeInutilizacao",
+      "versao": "4.00",
+      "url": "https://nfe.sefaz.go.gov.br/nfe/services/NFeInutilizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "GO",
+      "ambiente": "producao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": "4.00",
+      "url": "https://nfe.sefaz.go.gov.br/nfe/services/NFeConsultaProtocolo4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "GO",
+      "ambiente": "producao",
+      "servico": "NFeStatusServico",
+      "versao": "4.00",
+      "url": "https://nfe.sefaz.go.gov.br/nfe/services/NFeStatusServico4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "GO",
+      "ambiente": "producao",
+      "servico": "NFeConsultaCadastro",
+      "versao": "4.00",
+      "url": "https://nfe.sefaz.go.gov.br/nfe/services/CadConsultaCadastro4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "GO",
+      "ambiente": "producao",
+      "servico": "RecepcaoEvento",
+      "versao": "4.00",
+      "url": "https://nfe.sefaz.go.gov.br/nfe/services/NFeRecepcaoEvento4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "GO",
+      "ambiente": "homologacao",
+      "servico": "NFeAutorizacao",
+      "versao": "4.00",
+      "url": "https://homolog.sefaz.go.gov.br/nfe/services/NFeAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "GO",
+      "ambiente": "homologacao",
+      "servico": "NFeRetAutorizacao",
+      "versao": "4.00",
+      "url": "https://homolog.sefaz.go.gov.br/nfe/services/NFeRetAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "GO",
+      "ambiente": "homologacao",
+      "servico": "NFeInutilizacao",
+      "versao": "4.00",
+      "url": "https://homolog.sefaz.go.gov.br/nfe/services/NFeInutilizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "GO",
+      "ambiente": "homologacao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": "4.00",
+      "url": "https://homolog.sefaz.go.gov.br/nfe/services/NFeConsultaProtocolo4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "GO",
+      "ambiente": "homologacao",
+      "servico": "NFeStatusServico",
+      "versao": "4.00",
+      "url": "https://homolog.sefaz.go.gov.br/nfe/services/NFeStatusServico4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "GO",
+      "ambiente": "homologacao",
+      "servico": "NFeConsultaCadastro",
+      "versao": "4.00",
+      "url": "https://homolog.sefaz.go.gov.br/nfe/services/CadConsultaCadastro4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "GO",
+      "ambiente": "homologacao",
+      "servico": "RecepcaoEvento",
+      "versao": "4.00",
+      "url": "https://homolog.sefaz.go.gov.br/nfe/services/NFeRecepcaoEvento4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MS",
+      "ambiente": "producao",
+      "servico": "NFeAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.ms.gov.br/ws/NFeAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MS",
+      "ambiente": "producao",
+      "servico": "NFeRetAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.ms.gov.br/ws/NFeRetAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MS",
+      "ambiente": "producao",
+      "servico": "NFeInutilizacao",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.ms.gov.br/ws/NFeInutilizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MS",
+      "ambiente": "producao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.ms.gov.br/ws/NFeConsultaProtocolo4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MS",
+      "ambiente": "producao",
+      "servico": "NFeStatusServico",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.ms.gov.br/ws/NFeStatusServico4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MS",
+      "ambiente": "producao",
+      "servico": "NFeConsultaCadastro",
+      "versao": "4.00",
+      "url": "https://nfe.sefaz.ms.gov.br/ws/CadConsultaCadastro4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MS",
+      "ambiente": "producao",
+      "servico": "RecepcaoEvento",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.ms.gov.br/ws/NFeRecepcaoEvento4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MS",
+      "ambiente": "homologacao",
+      "servico": "NFeAutorizacao",
+      "versao": "4.00",
+      "url": "https://hom.nfce.sefaz.ms.gov.br/ws/NFeAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MS",
+      "ambiente": "homologacao",
+      "servico": "NFeRetAutorizacao",
+      "versao": "4.00",
+      "url": "https://hom.nfce.sefaz.ms.gov.br/ws/NFeRetAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MS",
+      "ambiente": "homologacao",
+      "servico": "NFeInutilizacao",
+      "versao": "4.00",
+      "url": "https://hom.nfce.sefaz.ms.gov.br/ws/NFeInutilizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MS",
+      "ambiente": "homologacao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": "4.00",
+      "url": "https://hom.nfce.sefaz.ms.gov.br/ws/NFeConsultaProtocolo4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MS",
+      "ambiente": "homologacao",
+      "servico": "NFeStatusServico",
+      "versao": "4.00",
+      "url": "https://hom.nfce.sefaz.ms.gov.br/ws/NFeStatusServico4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MS",
+      "ambiente": "homologacao",
+      "servico": "NFeConsultaCadastro",
+      "versao": "4.00",
+      "url": "https://hom.nfe.sefaz.ms.gov.br/ws/CadConsultaCadastro4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MS",
+      "ambiente": "homologacao",
+      "servico": "RecepcaoEvento",
+      "versao": "4.00",
+      "url": "https://hom.nfce.sefaz.ms.gov.br/ws/NFeRecepcaoEvento4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MT",
+      "ambiente": "producao",
+      "servico": "NFeAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.mt.gov.br/nfcews/services/NfeAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MT",
+      "ambiente": "producao",
+      "servico": "NFeRetAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.mt.gov.br/nfcews/services/NfeRetAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MT",
+      "ambiente": "producao",
+      "servico": "NFeInutilizacao",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.mt.gov.br/nfcews/services/NfeInutilizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MT",
+      "ambiente": "producao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.mt.gov.br/nfcews/services/NfeConsulta4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MT",
+      "ambiente": "producao",
+      "servico": "NFeStatusServico",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.mt.gov.br/nfcews/services/NfeStatusServico4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MT",
+      "ambiente": "producao",
+      "servico": "RecepcaoEvento",
+      "versao": "4.00",
+      "url": "https://nfce.sefaz.mt.gov.br/nfcews/services/RecepcaoEvento4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MT",
+      "ambiente": "homologacao",
+      "servico": "NFeAutorizacao",
+      "versao": "4.00",
+      "url": "https://homologacao.sefaz.mt.gov.br/nfcews/services/NfeAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MT",
+      "ambiente": "homologacao",
+      "servico": "NFeRetAutorizacao",
+      "versao": "4.00",
+      "url": "https://homologacao.sefaz.mt.gov.br/nfcews/services/NfeRetAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MT",
+      "ambiente": "homologacao",
+      "servico": "NFeInutilizacao",
+      "versao": "4.00",
+      "url": "https://homologacao.sefaz.mt.gov.br/nfcews/services/NfeInutilizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MT",
+      "ambiente": "homologacao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": "4.00",
+      "url": "https://homologacao.sefaz.mt.gov.br/nfcews/services/NfeConsulta4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MT",
+      "ambiente": "homologacao",
+      "servico": "NFeStatusServico",
+      "versao": "4.00",
+      "url": "https://homologacao.sefaz.mt.gov.br/nfcews/services/NfeStatusServico4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MT",
+      "ambiente": "homologacao",
+      "servico": "RecepcaoEvento",
+      "versao": "4.00",
+      "url": "https://homologacao.sefaz.mt.gov.br/nfcews/services/RecepcaoEvento4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "PR",
+      "ambiente": "producao",
+      "servico": "NFeAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce.sefa.pr.gov.br/nfce/NFeAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "PR",
+      "ambiente": "producao",
+      "servico": "NFeRetAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce.sefa.pr.gov.br/nfce/NFeRetAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "PR",
+      "ambiente": "producao",
+      "servico": "NFeInutilizacao",
+      "versao": "4.00",
+      "url": "https://nfce.sefa.pr.gov.br/nfce/NFeInutilizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "PR",
+      "ambiente": "producao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": "4.00",
+      "url": "https://nfce.sefa.pr.gov.br/nfce/NFeConsultaProtocolo4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "PR",
+      "ambiente": "producao",
+      "servico": "NFeStatusServico",
+      "versao": "4.00",
+      "url": "https://nfce.sefa.pr.gov.br/nfce/NFeStatusServico4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "PR",
+      "ambiente": "producao",
+      "servico": "NFeConsultaCadastro",
+      "versao": "4.00",
+      "url": "https://nfce.sefa.pr.gov.br/nfce/CadConsultaCadastro4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "PR",
+      "ambiente": "producao",
+      "servico": "RecepcaoEvento",
+      "versao": "4.00",
+      "url": "https://nfce.sefa.pr.gov.br/nfce/NFeRecepcaoEvento4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "PR",
+      "ambiente": "homologacao",
+      "servico": "NFeAutorizacao",
+      "versao": "4.00",
+      "url": "https://homologacao.nfce.sefa.pr.gov.br/nfce/NFeAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "PR",
+      "ambiente": "homologacao",
+      "servico": "NFeRetAutorizacao",
+      "versao": "4.00",
+      "url": "https://homologacao.nfce.sefa.pr.gov.br/nfce/NFeRetAutorizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "PR",
+      "ambiente": "homologacao",
+      "servico": "NFeInutilizacao",
+      "versao": "4.00",
+      "url": "https://homologacao.nfce.sefa.pr.gov.br/nfce/NFeInutilizacao4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "PR",
+      "ambiente": "homologacao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": "4.00",
+      "url": "https://homologacao.nfce.sefa.pr.gov.br/nfce/NFeConsultaProtocolo4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "PR",
+      "ambiente": "homologacao",
+      "servico": "NFeStatusServico",
+      "versao": "4.00",
+      "url": "https://homologacao.nfce.sefa.pr.gov.br/nfce/NFeStatusServico4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "PR",
+      "ambiente": "homologacao",
+      "servico": "NFeConsultaCadastro",
+      "versao": "4.00",
+      "url": "https://homologacao.nfce.sefa.pr.gov.br/nfce/CadConsultaCadastro4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "PR",
+      "ambiente": "homologacao",
+      "servico": "RecepcaoEvento",
+      "versao": "4.00",
+      "url": "https://homologacao.nfce.sefa.pr.gov.br/nfce/NFeRecepcaoEvento4",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "RS",
+      "ambiente": "producao",
+      "servico": "NFeAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce.sefazrs.rs.gov.br/ws/NfeAutorizacao/NFeAutorizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "RS",
+      "ambiente": "producao",
+      "servico": "NFeRetAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce.sefazrs.rs.gov.br/ws/NfeRetAutorizacao/NFeRetAutorizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "RS",
+      "ambiente": "producao",
+      "servico": "NFeInutilizacao",
+      "versao": "4.00",
+      "url": "https://nfce.sefazrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "RS",
+      "ambiente": "producao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": "4.00",
+      "url": "https://nfce.sefazrs.rs.gov.br/ws/NfeConsulta/NfeConsulta4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "RS",
+      "ambiente": "producao",
+      "servico": "NFeStatusServico",
+      "versao": "4.00",
+      "url": "https://nfce.sefazrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "RS",
+      "ambiente": "producao",
+      "servico": "RecepcaoEvento",
+      "versao": "4.00",
+      "url": "https://nfce.sefazrs.rs.gov.br/ws/recepcaoevento/recepcaoevento4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "RS",
+      "ambiente": "homologacao",
+      "servico": "NFeAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce-homologacao.sefazrs.rs.gov.br/ws/NfeAutorizacao/NFeAutorizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "RS",
+      "ambiente": "homologacao",
+      "servico": "NFeRetAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce-homologacao.sefazrs.rs.gov.br/ws/NfeRetAutorizacao/NFeRetAutorizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "RS",
+      "ambiente": "homologacao",
+      "servico": "NFeInutilizacao",
+      "versao": "4.00",
+      "url": "https://nfce-homologacao.sefazrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "RS",
+      "ambiente": "homologacao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": "4.00",
+      "url": "https://nfce-homologacao.sefazrs.rs.gov.br/ws/NfeConsulta/NfeConsulta4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "RS",
+      "ambiente": "homologacao",
+      "servico": "NFeStatusServico",
+      "versao": "4.00",
+      "url": "https://nfce-homologacao.sefazrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "RS",
+      "ambiente": "homologacao",
+      "servico": "RecepcaoEvento",
+      "versao": "4.00",
+      "url": "https://nfce-homologacao.sefazrs.rs.gov.br/ws/recepcaoevento/recepcaoevento4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SP",
+      "ambiente": "producao",
+      "servico": "NFeAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce.fazenda.sp.gov.br/ws/NFeAutorizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SP",
+      "ambiente": "producao",
+      "servico": "NFeRetAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce.fazenda.sp.gov.br/ws/NFeRetAutorizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SP",
+      "ambiente": "producao",
+      "servico": "NFeInutilizacao",
+      "versao": "4.00",
+      "url": "https://nfce.fazenda.sp.gov.br/ws/NFeInutilizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SP",
+      "ambiente": "producao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": "4.00",
+      "url": "https://nfce.fazenda.sp.gov.br/ws/NFeConsultaProtocolo4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SP",
+      "ambiente": "producao",
+      "servico": "NFeStatusServico",
+      "versao": "4.00",
+      "url": "https://nfce.fazenda.sp.gov.br/ws/NFeStatusServico4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SP",
+      "ambiente": "producao",
+      "servico": "RecepcaoEvento",
+      "versao": "4.00",
+      "url": "https://nfce.fazenda.sp.gov.br/ws/NFeRecepcaoEvento4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SP",
+      "ambiente": "homologacao",
+      "servico": "NFeAutorizacao",
+      "versao": "4.00",
+      "url": "https://homologacao.nfce.fazenda.sp.gov.br/ws/NFeAutorizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SP",
+      "ambiente": "homologacao",
+      "servico": "NFeRetAutorizacao",
+      "versao": "4.00",
+      "url": "https://homologacao.nfce.fazenda.sp.gov.br/ws/NFeRetAutorizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SP",
+      "ambiente": "homologacao",
+      "servico": "NFeInutilizacao",
+      "versao": "4.00",
+      "url": "https://homologacao.nfce.fazenda.sp.gov.br/ws/NFeInutilizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SP",
+      "ambiente": "homologacao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": "4.00",
+      "url": "https://homologacao.nfce.fazenda.sp.gov.br/ws/NFeConsultaProtocolo4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SP",
+      "ambiente": "homologacao",
+      "servico": "NFeStatusServico",
+      "versao": "4.00",
+      "url": "https://homologacao.nfce.fazenda.sp.gov.br/ws/NFeStatusServico4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SP",
+      "ambiente": "homologacao",
+      "servico": "RecepcaoEvento",
+      "versao": "4.00",
+      "url": "https://homologacao.nfce.fazenda.sp.gov.br/ws/NFeRecepcaoEvento4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SVRS",
+      "ambiente": "producao",
+      "servico": "NFeAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeAutorizacao/NFeAutorizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SVRS",
+      "ambiente": "producao",
+      "servico": "NFeRetAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeRetAutorizacao/NFeRetAutorizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SVRS",
+      "ambiente": "producao",
+      "servico": "NFeInutilizacao",
+      "versao": "4.00",
+      "url": "https://nfce.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SVRS",
+      "ambiente": "producao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": "4.00",
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeConsulta/NfeConsulta4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SVRS",
+      "ambiente": "producao",
+      "servico": "NFeStatusServico",
+      "versao": "4.00",
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SVRS",
+      "ambiente": "producao",
+      "servico": "RecepcaoEvento",
+      "versao": "4.00",
+      "url": "https://nfce.svrs.rs.gov.br/ws/recepcaoevento/recepcaoevento4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SVRS",
+      "ambiente": "homologacao",
+      "servico": "NFeAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce-homologacao.svrs.rs.gov.br/ws/NfeAutorizacao/NFeAutorizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SVRS",
+      "ambiente": "homologacao",
+      "servico": "NFeRetAutorizacao",
+      "versao": "4.00",
+      "url": "https://nfce-homologacao.svrs.rs.gov.br/ws/NfeRetAutorizacao/NFeRetAutorizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SVRS",
+      "ambiente": "homologacao",
+      "servico": "NFeInutilizacao",
+      "versao": "4.00",
+      "url": "https://nfce-homologacao.svrs.rs.gov.br/ws/nfeinutilizacao/nfeinutilizacao4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SVRS",
+      "ambiente": "homologacao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": "4.00",
+      "url": "https://nfce-homologacao.svrs.rs.gov.br/ws/NfeConsulta/NfeConsulta4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SVRS",
+      "ambiente": "homologacao",
+      "servico": "NFeStatusServico",
+      "versao": "4.00",
+      "url": "https://nfce-homologacao.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "SVRS",
+      "ambiente": "homologacao",
+      "servico": "RecepcaoEvento",
+      "versao": "4.00",
+      "url": "https://nfce-homologacao.svrs.rs.gov.br/ws/recepcaoevento/recepcaoevento4.asmx",
+      "source": "https://dfe-portal.svrs.rs.gov.br/Nfce/Servicos"
+    },
+    {
+      "autorizador": "MG",
+      "ambiente": "producao",
+      "servico": "RecepcaoEvento",
+      "versao": null,
+      "url": "https://nfce.fazenda.mg.gov.br/nfce/services/NFeRecepcaoEvento4",
+      "source": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    },
+    {
+      "autorizador": "MG",
+      "ambiente": "producao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": null,
+      "url": "https://nfce.fazenda.mg.gov.br/nfce/services/NFeConsultaProtocolo4",
+      "source": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    },
+    {
+      "autorizador": "MG",
+      "ambiente": "producao",
+      "servico": "NFeStatusServico",
+      "versao": null,
+      "url": "https://nfce.fazenda.mg.gov.br/nfce/services/NFeStatusServico4",
+      "source": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    },
+    {
+      "autorizador": "MG",
+      "ambiente": "producao",
+      "servico": "NFeInutilizacao",
+      "versao": null,
+      "url": "https://nfce.fazenda.mg.gov.br/nfce/services/NFeInutilizacao4",
+      "source": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    },
+    {
+      "autorizador": "MG",
+      "ambiente": "producao",
+      "servico": "NFeAutorizacao",
+      "versao": null,
+      "url": "https://nfce.fazenda.mg.gov.br/nfce/services/NFeAutorizacao4",
+      "source": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    },
+    {
+      "autorizador": "MG",
+      "ambiente": "producao",
+      "servico": "NFeRetAutorizacao",
+      "versao": null,
+      "url": "https://nfce.fazenda.mg.gov.br/nfce/services/NFeRetAutorizacao4",
+      "source": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    },
+    {
+      "autorizador": "MG",
+      "ambiente": "homologacao",
+      "servico": "RecepcaoEvento",
+      "versao": null,
+      "url": "https://hnfce.fazenda.mg.gov.br/nfce/services/NFeRecepcaoEvento4",
+      "source": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    },
+    {
+      "autorizador": "MG",
+      "ambiente": "homologacao",
+      "servico": "NFeConsultaProtocolo",
+      "versao": null,
+      "url": "https://hnfce.fazenda.mg.gov.br/nfce/services/NFeConsultaProtocolo4",
+      "source": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    },
+    {
+      "autorizador": "MG",
+      "ambiente": "homologacao",
+      "servico": "NFeStatusServico",
+      "versao": null,
+      "url": "https://hnfce.fazenda.mg.gov.br/nfce/services/NFeStatusServico4",
+      "source": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    },
+    {
+      "autorizador": "MG",
+      "ambiente": "homologacao",
+      "servico": "NFeInutilizacao",
+      "versao": null,
+      "url": "https://hnfce.fazenda.mg.gov.br/nfce/services/NFeInutilizacao4",
+      "source": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    },
+    {
+      "autorizador": "MG",
+      "ambiente": "homologacao",
+      "servico": "NFeAutorizacao",
+      "versao": null,
+      "url": "https://hnfce.fazenda.mg.gov.br/nfce/services/NFeAutorizacao4",
+      "source": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    },
+    {
+      "autorizador": "MG",
+      "ambiente": "homologacao",
+      "servico": "NFeRetAutorizacao",
+      "versao": null,
+      "url": "https://hnfce.fazenda.mg.gov.br/nfce/services/NFeRetAutorizacao4",
+      "source": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    }
+  ],
+  "consultas": [
+    {
+      "uf": "MG",
+      "ambiente": "producao",
+      "tipo": "qrcode",
+      "url": "https://portalsped.fazenda.mg.gov.br/portalnfce/sistema/qrcode.xhtml",
+      "source": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    },
+    {
+      "uf": "MG",
+      "ambiente": "producao",
+      "tipo": "url_chave",
+      "url": "https://portalsped.fazenda.mg.gov.br/portalnfce",
+      "source": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    },
+    {
+      "uf": "MG",
+      "ambiente": "homologacao",
+      "tipo": "qrcode",
+      "url": "https://portalsped.fazenda.mg.gov.br/portalnfce/sistema/qrcode.xhtml",
+      "source": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    },
+    {
+      "uf": "MG",
+      "ambiente": "homologacao",
+      "tipo": "url_chave",
+      "url": "https://hportalsped.fazenda.mg.gov.br/portalnfce",
+      "source": "https://portalsped.fazenda.mg.gov.br/spedmg/nfce/web-services/"
+    }
+  ]
+}
