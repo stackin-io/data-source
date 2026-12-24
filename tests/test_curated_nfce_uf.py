@@ -48,10 +48,13 @@ def _load(pattern):
     return path, json.loads(path.read_text(encoding="utf-8"))
 
 
-class _Header:
+class _Header(unittest.TestCase):
     pattern = ""
 
     def test_says_curated_and_not_official(self):
+        if not self.pattern:
+            self.skipTest("base class")
+
         path, data = _load(self.pattern)
 
         self.assertIs(data["curated"], True)
@@ -60,7 +63,7 @@ class _Header:
         self.assertEqual(path.parent.name, data["reviewed_at"])
 
 
-class TestQrCodeUrls(_Header, unittest.TestCase):
+class TestQrCodeUrls(_Header):
     pattern = "nfce-uf/*/nfce-qrcode-urls.json"
 
     def test_every_uf_and_environment_once(self):
@@ -86,7 +89,7 @@ class TestQrCodeUrls(_Header, unittest.TestCase):
                     self.assertTrue(row[f"{field}_source"], row)
 
 
-class TestUfRules(_Header, unittest.TestCase):
+class TestUfRules(_Header):
     pattern = "nfce-uf/*/nfce-uf-rules.json"
 
     def test_every_uf_once_with_a_source_when_confirmed(self):
@@ -102,7 +105,7 @@ class TestUfRules(_Header, unittest.TestCase):
                 self.assertIsNone(row["cancel_minutes"], row)
 
 
-class TestXmlRetention(_Header, unittest.TestCase):
+class TestXmlRetention(_Header):
     pattern = "xml-retention/*/xml-retention.json"
 
     def test_every_entry_cites_a_provision(self):
