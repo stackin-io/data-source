@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.7 — 2026-12-24
+
+### Bug Fixes
+- **nfce:** official https sources and schemed values in curated QR Code URLs (#319)
+- **nfce:** fail the webservices scrape on incomplete SVRS extraction (#318)
+
 ## v0.1.6 — 2026-12-24
 
 ### Bug Fixes
