@@ -1,6 +1,8 @@
 import json
+import re
 import unittest
 from pathlib import Path
+from urllib.parse import urlparse
 
 DATA = Path(__file__).resolve().parent.parent / "data" / "curated"
 UFS = {
@@ -32,6 +34,17 @@ UFS = {
     "SP",
     "TO",
 }
+
+
+HOST = re.compile(r"^(?=.{4,253}$)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,}$")
+
+
+def _assert_url(case, value, schemes, row):
+    parsed = urlparse(value)
+
+    case.assertIn(parsed.scheme, schemes, row)
+    case.assertTrue(parsed.hostname and HOST.match(parsed.hostname), row)
+    case.assertFalse(any(ch.isspace() for ch in value), row)
 
 
 def _latest(pattern):
@@ -87,6 +100,28 @@ class TestQrCodeUrls(_Header):
                 else:
                     self.assertEqual(row[f"{field}_status"], "confirmed", row)
                     self.assertTrue(row[f"{field}_source"], row)
+
+    def test_values_are_urls_and_sources_are_https_pages(self):
+        _, data = _load(self.pattern)
+
+        for row in data["entries"]:
+            for field, key in (("qrcode", "qrcode_url"), ("url_chave", "url_chave")):
+                if row[key] is not None:
+                    _assert_url(self, row[key], {"http", "https"}, row)
+                    _assert_url(self, row[f"{field}_source"], {"https"}, row)
+
+    def test_url_check_rejects_missing_scheme_and_repository_paths(self):
+        for bad in (
+            "www.fazenda.pr.gov.br/nfce/qrcode?",
+            "data/nfe/informes-tecnicos/2025-06-11_informe",
+            "http://",
+            "https://localhost/x",
+        ):
+            with self.assertRaises(AssertionError, msg=bad):
+                _assert_url(self, bad, {"http", "https"}, bad)
+
+        with self.assertRaises(AssertionError):
+            _assert_url(self, "http://nfce.sefaz.ce.gov.br/x", {"https"}, "row")
 
 
 class TestUfRules(_Header):
