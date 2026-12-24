@@ -100,7 +100,7 @@ Cola a URL do feed em qualquer leitor de RSS/Atom — Feedly, Inoreader, NetNews
 - **Todas as fontes:** `https://raw.githubusercontent.com/stackin-io/data-source/master/data/feed.xml`
 
 <details>
-<summary><b>Feeds por fonte</b> (24 URLs)</summary>
+<summary><b>Feeds por fonte</b> (25 URLs)</summary>
 
 Base: `https://raw.githubusercontent.com/stackin-io/data-source/master/data/`
 
@@ -130,6 +130,7 @@ Base: `https://raw.githubusercontent.com/stackin-io/data-source/master/data/`
 | SEF/SC — Tabela 5.2 (cBenef) | `sef/sc/cbenef/feed.xml` |
 | IBGE — CNAE 2.3 subclasses | `ibge/cnae/feed.xml` |
 | Receita — Anexo XI (ocupações do MEI) | `rfb/mei-ocupacoes/feed.xml` |
+| NFC-e — web services por UF | `nfce/webservices/feed.xml` |
 
 </details>
 
@@ -143,7 +144,7 @@ Sua aplicação consome o manifest diretamente e reage a mudanças. Recomendado 
 - **Histórico por fonte:** `.../data/<fonte>/history.json`
 
 <details>
-<summary><b>Manifests por fonte</b> (24 URLs)</summary>
+<summary><b>Manifests por fonte</b> (25 URLs)</summary>
 
 Base: `https://raw.githubusercontent.com/stackin-io/data-source/master/data/`
 
@@ -173,6 +174,7 @@ Base: `https://raw.githubusercontent.com/stackin-io/data-source/master/data/`
 | SEF/SC — Tabela 5.2 (cBenef) | `sef/sc/cbenef/manifest.json` |
 | IBGE — CNAE 2.3 subclasses | `ibge/cnae/manifest.json` |
 | Receita — Anexo XI (ocupações do MEI) | `rfb/mei-ocupacoes/manifest.json` |
+| NFC-e — web services por UF | `nfce/webservices/manifest.json` |
 
 </details>
 
@@ -217,6 +219,7 @@ Legenda de origem: **SEFAZ** = portal SEFAZ homologação (base normativa nacion
 | Tabela CEST | CONFAZ | cadastro | Código Especificador da Substituição Tributária: tabela consolidada dos anexos do Convênio ICMS 142/2018 (`confaz/cest/<data>_convenio-icms-142-2018/tabela-cest.json`) | JSON |
 | CNAE 2.3 — subclasses | IBGE | cadastro | As subclasses com classe, grupo, divisão e seção (`ibge/cnae/<data>_cnae-2.3-subclasses/cnae-subclasses.json`); pasta nova só quando o conteúdo muda | JSON |
 | MEI — ocupações permitidas | Receita | cadastro | Anexo XI da Resolução CGSN 140/2018, Tabelas A e B: ocupação, subclasse CNAE, ISS e ICMS (`rfb/mei-ocupacoes/<data>_anexo-xi-cgsn-140/anexo-xi.json`, mais o PDF); pasta nova só quando o PDF muda | PDF, JSON |
+| NFC-e — web services por UF | SVRS, SEF/MG | cadastro | Autorizador de cada UF (próprio ou SVRS) e os web services da NFC-e (modelo 65) em produção e homologação, com a versão do leiaute; de MG também as URLs de QR Code e de consulta por chave (`nfce/webservices/<data>_nfce-webservices/nfce-webservices.json`); pasta nova só quando o conteúdo muda | JSON |
 
 A NF-e tem **duas origens oficiais** aqui, e as duas ficam: SEFAZ é a base normativa nacional, SVRS é o que 22 UFs publicam. As duas podem divulgar o mesmo documento em datas diferentes, então nada é deduplicado entre elas — o contexto `svrs/` existe justamente pra você escolher qual segue.
 
@@ -236,6 +239,16 @@ Portais estaduais próprios (SP, MG, PR, MT, MS) entram sob demanda.
 - Um teste (`tests/test_curated_mei_ctribnac.py`) confere que todo cTribNac existe no Anexo B espelhado, que as subclasses são exatamente as do Anexo XI com ISS = S e existem no IBGE, e que 01.06.01 (assessoria e consultoria em informática) e 01.01/01.02 (desenvolvimento de software) não estão ligados a nenhuma ocupação.
 
 Não é atualizada pelo robô: uma revisão nova vira uma pasta nova com a data dela.
+
+## Dados curados da NFC-e
+
+> **Curados pela Stackin, não oficiais.** Cada valor foi copiado de uma página ou norma oficial, citada na própria linha. Valor que não foi achado em fonte oficial fica `null` com status `unconfirmed`.
+
+- `data/curated/nfce-uf/<data>/nfce-qrcode-urls.json`: URL de consulta por QR Code e por chave (`urlChave`) por UF e ambiente.
+- `data/curated/nfce-uf/<data>/nfce-uf-rules.json`: contingência off-line (`tpEmis=9`) e prazo de cancelamento por UF, com a regra nacional do Ajuste SINIEF 19/16 no cabeçalho.
+- `data/curated/xml-retention/<data>/xml-retention.json`: prazo de guarda do XML, com os dispositivos do Ajuste SINIEF 07/05, do Ajuste SINIEF 19/16 e do CTN.
+
+Um teste (`tests/test_curated_nfce_uf.py`) confere que cada arquivo cobre as 27 UFs uma vez e que todo valor tem fonte. Não são atualizados pelo robô: uma revisão nova vira uma pasta nova com a data dela.
 
 ## Por que existe
 
