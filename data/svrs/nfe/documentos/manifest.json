@@ -2,32 +2,83 @@
   "context": "svrs/nfe/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos",
-  "generated_at": "2026-12-23T09:11:19+00:00",
-  "started_at": "2026-12-23T09:11:14+00:00",
-  "duration_s": 5.66,
+  "generated_at": "2026-12-24T09:11:10+00:00",
+  "started_at": "2026-12-24T09:11:02+00:00",
+  "duration_s": 8.23,
   "totals": {
     "discovered": 113,
-    "persisted": 0,
-    "skipped": 107,
+    "persisted": 4,
+    "skipped": 103,
     "failed": 0
   },
   "items": [
     {
-      "slug": "2026-12-09_nota-tecnica-2025.002-v1.61-rtc",
-      "title": "Nota Técnica 2025.002 v1.61 - RTC",
-      "description": "Nota Técnica 2025.002 v1.61 - RTC",
-      "published_at": "2026-12-09",
-      "source_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2025.002_v1.61_RTC_NF-e_IBS_CBS_IS.pdf",
-      "folder": "data/svrs/nfe/documentos/2026-12-09_nota-tecnica-2025.002-v1.61-rtc",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-09_nota-tecnica-2025.002-v1.61-rtc",
+      "slug": "2026-12-23_nota-tecnica-2026.011-v1.01-eventos-rtc",
+      "title": "Nota Técnica 2026.011 v1.01 - Eventos RTC",
+      "description": "Nota Técnica 2026.011 v1.01 - Eventos RTC",
+      "published_at": "2026-12-23",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.011_v1.01_Eventos_RTC_261223_1230.pdf",
+      "folder": "data/svrs/nfe/documentos/2026-12-23_nota-tecnica-2026.011-v1.01-eventos-rtc",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-23_nota-tecnica-2026.011-v1.01-eventos-rtc",
       "files": [
-        "data/svrs/nfe/documentos/2026-12-09_nota-tecnica-2025.002-v1.61-rtc/nt-2025.002-v1.61-rtc-nf-e-ibs-cbs-is.pdf"
+        "data/svrs/nfe/documentos/2026-12-23_nota-tecnica-2026.011-v1.01-eventos-rtc/nt-2026.011-v1.01-eventos-rtc-261223-1230.pdf"
       ],
       "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-09_nota-tecnica-2025.002-v1.61-rtc/nt-2025.002-v1.61-rtc-nf-e-ibs-cbs-is.pdf"
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-23_nota-tecnica-2026.011-v1.01-eventos-rtc/nt-2026.011-v1.01-eventos-rtc-261223-1230.pdf"
       ],
-      "downloaded_at": "",
-      "status": "skipped"
+      "downloaded_at": "2026-12-24T09:11:04+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-23_nota-tecnica-2025.002-v1.62-rtc",
+      "title": "Nota Técnica 2025.002 v1.62 - RTC",
+      "description": "Nota Técnica 2025.002 v1.62 - RTC",
+      "published_at": "2026-12-23",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2025.002_v1.62_RTC_NF-e_IBS_CBS_IS_261223_1900.pdf",
+      "folder": "data/svrs/nfe/documentos/2026-12-23_nota-tecnica-2025.002-v1.62-rtc",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-23_nota-tecnica-2025.002-v1.62-rtc",
+      "files": [
+        "data/svrs/nfe/documentos/2026-12-23_nota-tecnica-2025.002-v1.62-rtc/nt-2025.002-v1.62-rtc-nf-e-ibs-cbs-is-261223-1900.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-23_nota-tecnica-2025.002-v1.62-rtc/nt-2025.002-v1.62-rtc-nf-e-ibs-cbs-is-261223-1900.pdf"
+      ],
+      "downloaded_at": "2026-12-24T09:11:04+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt",
+      "title": "Tabela de Código de Classificação Tributária da RT",
+      "description": "Tabela de Código de Classificação Tributária da RT",
+      "published_at": "2026-12-23",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT+2025.002+v.1.80+-+cClassTrib.xlsx",
+      "folder": "data/svrs/nfe/documentos/2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt",
+      "files": [
+        "data/svrs/nfe/documentos/2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt/it-2025.002-v.1.80-cclasstrib.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt/it-2025.002-v.1.80-cclasstrib.xlsx"
+      ],
+      "downloaded_at": "2026-12-24T09:11:05+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80",
+      "title": "IT 2025.002 RT Tabela de Classificação Tributária v1.80",
+      "description": "IT 2025.002 RT Tabela de Classificação Tributária v1.80",
+      "published_at": "2026-12-23",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT+2025.002+v.1.80+-+Tabelas+de+Classifica%C3%A7%C3%A3o+do+IBS+e+da+CBS.pdf",
+      "folder": "data/svrs/nfe/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80",
+      "files": [
+        "data/svrs/nfe/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80/it-2025.002-v.1.80-tabelas-de-classificacao-do-ibs-e-da-cbs.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80/it-2025.002-v.1.80-tabelas-de-classificacao-do-ibs-e-da-cbs.pdf"
+      ],
+      "downloaded_at": "2026-12-24T09:11:06+00:00",
+      "status": "ok"
     },
     {
       "slug": "2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00",
@@ -99,23 +150,6 @@
       "status": "skipped"
     },
     {
-      "slug": "2026-12-07_nota-tecnica-2026.011-v1.00-eventos-rtc",
-      "title": "Nota Técnica 2026.011 v1.00 - Eventos RTC",
-      "description": "Nota Técnica 2026.011 v1.00 - Eventos RTC",
-      "published_at": "2026-12-07",
-      "source_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.011.v_1_0+_Eventos_RTC.pdf",
-      "folder": "data/svrs/nfe/documentos/2026-12-07_nota-tecnica-2026.011-v1.00-eventos-rtc",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-07_nota-tecnica-2026.011-v1.00-eventos-rtc",
-      "files": [
-        "data/svrs/nfe/documentos/2026-12-07_nota-tecnica-2026.011-v1.00-eventos-rtc/nt-2026.011.v-1-0-eventos-rtc.pdf"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-07_nota-tecnica-2026.011-v1.00-eventos-rtc/nt-2026.011.v-1-0-eventos-rtc.pdf"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
       "slug": "2026-12-04_nota-tecnica-2025.002-v1.60-rtc",
       "title": "Nota Técnica 2025.002 v1.60 - RTC",
       "description": "Nota Técnica 2025.002 v1.60 - RTC",
@@ -128,23 +162,6 @@
       ],
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-04_nota-tecnica-2025.002-v1.60-rtc/nt-2025.002-v1.60-rtc-nf-e-ibs-cbs-is.pdf"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
-      "slug": "2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional",
-      "title": "Nota Técnica 2026.005 v1.01 - RTC - Simples Nacional",
-      "description": "Nota Técnica 2026.005 v1.01 - RTC - Simples Nacional",
-      "published_at": "2026-12-02",
-      "source_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.005_v1.01_RTC_SimplesNacional.pdf",
-      "folder": "data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional",
-      "files": [
-        "data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional/nt-2026.005-v1.01-rtc-simplesnacional.pdf"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional/nt-2026.005-v1.01-rtc-simplesnacional.pdf"
       ],
       "downloaded_at": "",
       "status": "skipped"
@@ -184,18 +201,18 @@
       "status": "skipped"
     },
     {
-      "slug": "2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional",
-      "title": "Nota Técnica 2026.005 v1.00 - RTC - Simples Nacional",
-      "description": "Nota Técnica 2026.005 v1.00 - RTC - Simples Nacional",
-      "published_at": "2026-10-30",
-      "source_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.005_v1.00_RTC_SimplesNacional.pdf",
-      "folder": "data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional",
+      "slug": "2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional",
+      "title": "Nota Técnica 2026.005 v1.01 - RTC - Simples Nacional",
+      "description": "Nota Técnica 2026.005 v1.01 - RTC - Simples Nacional",
+      "published_at": "2026-12-02",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.005_v1.01_RTC_SimplesNacional.pdf",
+      "folder": "data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional",
       "files": [
-        "data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional/nt-2026.005-v1.00-rtc-simplesnacional.pdf"
+        "data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional/nt-2026.005-v1.01-rtc-simplesnacional.pdf"
       ],
       "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional/nt-2026.005-v1.00-rtc-simplesnacional.pdf"
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-02_nota-tecnica-2026.005-v1.01-rtc-simples-nacional/nt-2026.005-v1.01-rtc-simplesnacional.pdf"
       ],
       "downloaded_at": "",
       "status": "skipped"
@@ -269,35 +286,18 @@
       "status": "skipped"
     },
     {
-      "slug": "2026-10-30_tabela-de-codigo-de-classificacao-tributaria-da-rt",
-      "title": "Tabela de Código de Classificação Tributária da RT",
-      "description": "Tabela de Código de Classificação Tributária da RT",
+      "slug": "2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional",
+      "title": "Nota Técnica 2026.005 v1.00 - RTC - Simples Nacional",
+      "description": "Nota Técnica 2026.005 v1.00 - RTC - Simples Nacional",
       "published_at": "2026-10-30",
-      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=Tabela+IT+2025.002+v.1.71+-+cClassTrib.xlsx",
-      "folder": "data/svrs/nfe/documentos/2026-10-30_tabela-de-codigo-de-classificacao-tributaria-da-rt",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-10-30_tabela-de-codigo-de-classificacao-tributaria-da-rt",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.005_v1.00_RTC_SimplesNacional.pdf",
+      "folder": "data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional",
       "files": [
-        "data/svrs/nfe/documentos/2026-10-30_tabela-de-codigo-de-classificacao-tributaria-da-rt/tabela-it-2025.002-v.1.71-cclasstrib.xlsx"
+        "data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional/nt-2026.005-v1.00-rtc-simplesnacional.pdf"
       ],
       "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-10-30_tabela-de-codigo-de-classificacao-tributaria-da-rt/tabela-it-2025.002-v.1.71-cclasstrib.xlsx"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
-      "slug": "2026-10-30_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.71",
-      "title": "IT 2025.002 RT Tabela de Classificação Tributária v1.71",
-      "description": "IT 2025.002 RT Tabela de Classificação Tributária v1.71",
-      "published_at": "2026-10-30",
-      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT+2025.002+v.1.71+-+Tabelas+de+Classifica%C3%A7%C3%A3o+do+IBS+e+da+CBS.pdf",
-      "folder": "data/svrs/nfe/documentos/2026-10-30_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.71",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-10-30_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.71",
-      "files": [
-        "data/svrs/nfe/documentos/2026-10-30_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.71/it-2025.002-v.1.71-tabelas-de-classificacao-do-ibs-e-da-cbs.pdf"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-10-30_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.71/it-2025.002-v.1.71-tabelas-de-classificacao-do-ibs-e-da-cbs.pdf"
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-10-30_nota-tecnica-2026.005-v1.00-rtc-simples-nacional/nt-2026.005-v1.00-rtc-simplesnacional.pdf"
       ],
       "downloaded_at": "",
       "status": "skipped"
@@ -1514,7 +1514,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-23T09:11:15+00:00",
+      "downloaded_at": "2026-12-24T09:11:06+00:00",
       "status": "empty"
     },
     {
@@ -2104,7 +2104,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-23T09:11:16+00:00",
+      "downloaded_at": "2026-12-24T09:11:07+00:00",
       "status": "empty"
     },
     {
@@ -2117,7 +2117,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-23T09:11:17+00:00",
+      "downloaded_at": "2026-12-24T09:11:08+00:00",
       "status": "empty"
     },
     {
@@ -2130,7 +2130,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-23T09:11:18+00:00",
+      "downloaded_at": "2026-12-24T09:11:09+00:00",
       "status": "empty"
     },
     {
@@ -2143,7 +2143,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-23T09:11:18+00:00",
+      "downloaded_at": "2026-12-24T09:11:09+00:00",
       "status": "empty"
     },
     {
@@ -2156,7 +2156,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-23T09:11:19+00:00",
+      "downloaded_at": "2026-12-24T09:11:10+00:00",
       "status": "empty"
     },
     {
