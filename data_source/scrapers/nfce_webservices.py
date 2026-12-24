@@ -21,7 +21,16 @@ FOLDER_SUFFIX = "nfce-webservices"
 TABLE_FILENAME = "nfce-webservices.json"
 
 UFS = 27
-MIN_SVRS_TABLES = 10
+SVRS_AUTHORIZERS = ("AM", "GO", "MS", "MT", "PR", "RS", "SP", "SVRS")
+CORE_SERVICES = (
+    "NFeAutorizacao",
+    "NFeRetAutorizacao",
+    "NFeConsultaProtocolo",
+    "NFeStatusServico",
+    "NFeInutilizacao",
+    "RecepcaoEvento",
+)
+PAGE_FOOTER = "Voltar ao topo da página"
 
 AMBIENTES = {"produção": "producao", "homologação": "homologacao"}
 
@@ -145,10 +154,14 @@ def parse_authorizer_map(raw: bytes) -> list[dict[str, str]]:
 
 
 def parse_svrs_services(raw: bytes) -> list[dict[str, str | None]]:
-    """One row per service of every table captioned `<name> (<code>) - <ambiente>`."""
+    """One row per service of every table captioned `<name> (<code>) - <ambiente>`.
+
+    Fails unless every authorizer has exactly one table per environment and each
+    table lists the core services with an http URL.
+    """
     soup = BeautifulSoup(raw, "html.parser")
     rows: list[dict[str, str | None]] = []
-    tables = 0
+    seen: set[tuple[str, str]] = set()
 
     for table in soup.find_all("table"):
         caption = table.find("caption")
@@ -157,29 +170,56 @@ def parse_svrs_services(raw: bytes) -> list[dict[str, str | None]]:
         if match is None:
             continue
 
-        tables += 1
         ambiente = AMBIENTES.get(match["ambiente"].lower(), match["ambiente"].lower())
+        key = (match["code"], ambiente)
 
-        for tr in table.find_all("tr"):
-            cells = [_clean(td.get_text(" ")) for td in tr.find_all("td")]
+        if key in seen:
+            raise DiscoveryError(f"duplicate table {key} in {SVRS_SERVICES_URL}")
 
-            if len(cells) < 4 or not cells[3].startswith("http"):
-                continue
+        seen.add(key)
+        table_rows = _svrs_table_rows(table, match["code"], ambiente)
+        missing = [name for name in CORE_SERVICES if name not in {r["servico"] for r in table_rows}]
 
-            rows.append(
-                {
-                    "autorizador": match["code"],
-                    "ambiente": ambiente,
-                    "servico": cells[1],
-                    "versao": cells[2] or None,
-                    "url": cells[3],
-                    "source": SVRS_SERVICES_URL,
-                }
+        if missing:
+            raise DiscoveryError(f"table {key} in {SVRS_SERVICES_URL} lacks services {missing}")
+
+        rows.extend(table_rows)
+
+    expected = {(code, ambiente) for code in SVRS_AUTHORIZERS for ambiente in AMBIENTES.values()}
+
+    if seen != expected:
+        raise DiscoveryError(
+            f"parsed {len(seen)} service tables from {SVRS_SERVICES_URL}, "
+            f"expected {len(expected)}; missing {sorted(expected - seen)}, "
+            f"unexpected {sorted(seen - expected)}"
+        )
+
+    return rows
+
+
+def _svrs_table_rows(table: Any, code: str, ambiente: str) -> list[dict[str, str | None]]:
+    rows: list[dict[str, str | None]] = []
+
+    for tr in table.find_all("tr"):
+        cells = [_clean(td.get_text(" ")) for td in tr.find_all("td")]
+
+        if not cells or cells == [PAGE_FOOTER]:
+            continue
+
+        if len(cells) < 4 or not cells[3].startswith("http"):
+            raise DiscoveryError(
+                f"malformed row {cells} in table ({code}, {ambiente}) of {SVRS_SERVICES_URL}"
             )
 
-    if tables < MIN_SVRS_TABLES:
-        raise DiscoveryError(
-            f"parsed {tables} service tables from {SVRS_SERVICES_URL}, expected at least {MIN_SVRS_TABLES}"
+        rows.append(
+            {
+                "autorizador": code,
+                "ambiente": ambiente,
+                "servico": cells[1],
+                "versao": cells[2] or None,
+                "url": cells[3],
+                "source": SVRS_SERVICES_URL,
+            }
         )
 
     return rows

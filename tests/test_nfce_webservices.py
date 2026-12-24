@@ -4,6 +4,8 @@ import unittest
 from pathlib import Path
 from unittest.mock import MagicMock
 
+from bs4 import BeautifulSoup
+
 from data_source.config import Settings
 from data_source.core.storage import LocalStorage
 from data_source.exceptions import DiscoveryError
@@ -61,6 +63,73 @@ class TestParseSvrsServices(unittest.TestCase):
     def test_too_few_tables_is_a_discovery_error(self):
         with self.assertRaises(DiscoveryError):
             parse_svrs_services(b"<html><table></table></html>")
+
+    def test_fixture_has_the_sixteen_tables(self):
+        rows = parse_svrs_services(SERVICES)
+
+        self.assertEqual(len({(r["autorizador"], r["ambiente"]) for r in rows}), 16)
+
+    def test_a_lost_table_is_a_discovery_error(self):
+        soup = BeautifulSoup(SERVICES, "html.parser")
+        next(t for t in soup.find_all("table") if t.find("caption")).decompose()
+
+        with self.assertRaisesRegex(DiscoveryError, "expected 16"):
+            parse_svrs_services(str(soup).encode())
+
+    def test_a_renamed_caption_is_a_discovery_error(self):
+        soup = BeautifulSoup(SERVICES, "html.parser")
+        caption = next(c for c in soup.find_all("caption") if "(SP) - Homologa" in c.get_text())
+        caption.string = "SEFAZ São Paulo (SP) - Teste"
+
+        with self.assertRaisesRegex(DiscoveryError, "SP"):
+            parse_svrs_services(str(soup).encode())
+
+    def test_a_duplicated_table_is_a_discovery_error(self):
+        soup = BeautifulSoup(SERVICES, "html.parser")
+        table = next(t for t in soup.find_all("table") if t.find("caption"))
+        table.insert_after(BeautifulSoup(str(table), "html.parser"))
+
+        with self.assertRaisesRegex(DiscoveryError, "duplicate"):
+            parse_svrs_services(str(soup).encode())
+
+    def test_a_table_without_rows_is_a_discovery_error(self):
+        soup = BeautifulSoup(SERVICES, "html.parser")
+        table = next(t for t in soup.find_all("table") if t.find("caption"))
+
+        for tr in table.find_all("tr"):
+            tr.decompose()
+
+        with self.assertRaisesRegex(DiscoveryError, "lacks services"):
+            parse_svrs_services(str(soup).encode())
+
+    def test_a_table_missing_a_core_service_is_a_discovery_error(self):
+        soup = BeautifulSoup(SERVICES, "html.parser")
+        table = next(t for t in soup.find_all("table") if t.find("caption"))
+        row = next(tr for tr in table.find_all("tr") if "NFeStatusServico" in tr.get_text())
+        row.decompose()
+
+        with self.assertRaisesRegex(DiscoveryError, "NFeStatusServico"):
+            parse_svrs_services(str(soup).encode())
+
+    def test_a_row_with_too_few_cells_is_a_discovery_error(self):
+        soup = BeautifulSoup(SERVICES, "html.parser")
+        table = next(t for t in soup.find_all("table") if t.find("caption"))
+        row = next(tr for tr in table.find_all("tr") if "NFeAutorizacao" in tr.get_text())
+
+        for td in row.find_all("td")[3:]:
+            td.decompose()
+
+        with self.assertRaisesRegex(DiscoveryError, "malformed row"):
+            parse_svrs_services(str(soup).encode())
+
+    def test_a_row_with_a_url_without_http_is_a_discovery_error(self):
+        soup = BeautifulSoup(SERVICES, "html.parser")
+        table = next(t for t in soup.find_all("table") if t.find("caption"))
+        row = next(tr for tr in table.find_all("tr") if "NFeAutorizacao" in tr.get_text())
+        row.find_all("td")[3].string = "indisponivel"
+
+        with self.assertRaisesRegex(DiscoveryError, "malformed row"):
+            parse_svrs_services(str(soup).encode())
 
 
 class TestParseMg(unittest.TestCase):
@@ -121,3 +190,29 @@ class TestScraper(unittest.TestCase):
         result = self.scraper.run()
 
         self.assertEqual(result.skipped, 1)
+
+
+class TestScraperKeepsLastGoodFolder(unittest.TestCase):
+    def test_incomplete_page_publishes_nothing_and_keeps_the_previous_folder(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            pages = {SVRS_SERVICES_URL: SERVICES, SVRS_MAP_URL: MAP, MG_SERVICES_URL: MG}
+            downloader = MagicMock()
+            downloader.__enter__.return_value = downloader
+            downloader.get.side_effect = lambda url: pages[url]
+            scraper = NFCeWebServicesScraper(
+                settings=Settings(output_dir=root, max_retries=1),
+                storage=LocalStorage(root),
+                browser=MagicMock(),
+                downloader=downloader,
+            )
+            scraper.run()
+            before = sorted(p.name for p in (root / "nfce/webservices").iterdir())
+            soup = BeautifulSoup(SERVICES, "html.parser")
+            next(t for t in soup.find_all("table") if t.find("caption")).decompose()
+            pages[SVRS_SERVICES_URL] = str(soup).encode()
+
+            with self.assertRaises(DiscoveryError):
+                list(scraper.discover())
+
+            self.assertEqual(before, sorted(p.name for p in (root / "nfce/webservices").iterdir()))
