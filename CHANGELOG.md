@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.1.6 — 2026-12-24
+
+### Bug Fixes
+- **downloader:** reject HTML answered for a PDF link and retry (#314)
+
 ## v0.1.5 — 2026-12-24
 
 ### Features
