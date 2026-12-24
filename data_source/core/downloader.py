@@ -14,7 +14,7 @@ import httpx
 from tenacity import retry, retry_if_exception, stop_after_attempt, wait_exponential
 
 from data_source.core.logger import get_logger
-from data_source.exceptions import AccessRestrictedError, DownloadError
+from data_source.exceptions import AccessRestrictedError, DownloadError, UnexpectedContentError
 
 _CONTENT_TYPE_EXT = {
     "application/pdf": ".pdf",
@@ -49,7 +49,25 @@ def _is_restricted(exc: BaseException) -> bool:
 
 
 def _is_retryable(exc: BaseException) -> bool:
+    if isinstance(exc, UnexpectedContentError):
+        return True
+
     return isinstance(exc, httpx.HTTPError) and not _is_restricted(exc)
+
+
+_BINARY_EXTENSIONS = (".pdf", ".zip", ".xml", ".xsd", ".doc", ".docx")
+
+
+def _check_body(url: str, filename: str, content_type: str, data: bytes) -> None:
+    """Reject a body that is not the file its name or type promises."""
+    name = filename.lower()
+    expects_pdf = name.endswith(".pdf") or content_type == "application/pdf"
+
+    if expects_pdf and not data.startswith(b"%PDF"):
+        raise UnexpectedContentError(f"{url} is not a PDF (content-type {content_type})")
+
+    if content_type == "text/html" and name.endswith(_BINARY_EXTENSIONS):
+        raise UnexpectedContentError(f"{url} answered HTML for {filename}")
 
 
 @dataclass(frozen=True)
@@ -105,21 +123,27 @@ class Downloader:
             wait=wait_exponential(multiplier=1, min=1, max=self._retry_max_wait_s),
             retry=retry_if_exception(_is_retryable),
         )
-        def _do() -> httpx.Response:
+        def _do() -> tuple[httpx.Response, str, str]:
             self._throttle()
             self._log.info("download.start", url=url)
             resp = self._client.get(url)
             resp.raise_for_status()
-            return resp
+            content_type = (
+                resp.headers.get("content-type", "application/octet-stream").split(";")[0].lower()
+            )
+            filename = self._resolve_filename(url, resp.headers, title_hint, content_type)
+            _check_body(url, filename, content_type, resp.content)
+
+            return resp, content_type, filename
 
         try:
-            resp = _do()
+            resp, content_type, filename = _do()
+        except UnexpectedContentError as exc:
+            raise DownloadError(f"failed to download {url}: {exc}") from exc
         except httpx.HTTPError as exc:
             error = AccessRestrictedError if _is_restricted(exc) else DownloadError
             raise error(f"failed to download {url}: {exc}") from exc
 
-        content_type = resp.headers.get("content-type", "application/octet-stream").split(";")[0]
-        filename = self._resolve_filename(url, resp.headers, title_hint, content_type)
         return DownloadedFile(
             data=resp.content,
             filename=filename,

@@ -44,6 +44,10 @@ class AccessRestrictedError(DownloadError):
     """Raised when the source answers 401 or 403: the file is behind a login."""
 
 
+class UnexpectedContentError(DownloadError):
+    """Raised when a download is not the file type its name or content-type promises."""
+
+
 class StorageError(DataSourceError):
     """Raised when persisting an artifact fails."""
 

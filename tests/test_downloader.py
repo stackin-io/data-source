@@ -4,7 +4,7 @@ from unittest.mock import patch
 import httpx
 
 from data_source.core.downloader import Downloader, _parse_content_disposition, slugify
-from data_source.exceptions import AccessRestrictedError, DownloadError
+from data_source.exceptions import AccessRestrictedError, DownloadError, UnexpectedContentError
 
 
 def _downloader(handler, *, max_retries=3):
@@ -160,6 +160,39 @@ class TestFetchRetries(unittest.TestCase):
 
             self.assertEqual(calls.count, 1)
 
+    def test_html_answer_for_a_pdf_link_is_retried_then_fails(self, _sleep):
+        html = httpx.Response(
+            200, content=b"<html>login</html>", headers={"content-type": "text/html"}
+        )
+        calls = _Calls(*[html] * 3)
+
+        with _downloader(calls, max_retries=3) as d, self.assertRaises(DownloadError) as ctx:
+            d.fetch("https://x/manual.pdf")
+
+        self.assertEqual(calls.count, 3)
+        self.assertIsInstance(ctx.exception.__cause__, UnexpectedContentError)
+
+    def test_pdf_link_with_html_body_and_pdf_type_fails(self, _sleep):
+        page = httpx.Response(
+            200, content=b"<html></html>", headers={"content-type": "application/pdf"}
+        )
+        calls = _Calls(*[page] * 2)
+
+        with _downloader(calls, max_retries=2) as d, self.assertRaises(DownloadError):
+            d.fetch("https://x/manual.pdf")
+
+    def test_real_pdf_after_an_html_answer_is_kept(self, _sleep):
+        calls = _Calls(
+            httpx.Response(200, content=b"<html/>", headers={"content-type": "text/html"}),
+            httpx.Response(200, content=b"%PDF-1.7", headers={"content-type": "application/pdf"}),
+        )
+
+        with _downloader(calls) as d:
+            got = d.fetch("https://x/manual.pdf")
+
+        self.assertEqual(got.data, b"%PDF-1.7")
+        self.assertEqual(calls.count, 2)
+
     def test_transport_failure_on_every_attempt_is_a_download_error(self, _sleep):
         calls = _Calls(*[httpx.ConnectError("down")] * 2)
 
@@ -202,8 +235,8 @@ class TestThrottle(unittest.TestCase):
 
 @patch("time.sleep")
 class TestResolveFilename(unittest.TestCase):
-    def _fetch(self, url, headers=None, title_hint=None):
-        calls = _Calls(httpx.Response(200, content=b"x", headers=headers or {}))
+    def _fetch(self, url, headers=None, title_hint=None, content=b"x"):
+        calls = _Calls(httpx.Response(200, content=content, headers=headers or {}))
         with _downloader(calls) as d:
             return d.fetch(url, title_hint=title_hint)
 
@@ -211,6 +244,7 @@ class TestResolveFilename(unittest.TestCase):
         got = self._fetch(
             "https://x/download.aspx?id=1",
             {"content-disposition": 'attachment; filename="NT_2025.001.pdf"'},
+            content=b"%PDF-1.7",
         )
         self.assertEqual(got.filename, "NT_2025.001.pdf")
 
@@ -239,7 +273,9 @@ class TestResolveFilename(unittest.TestCase):
         self.assertEqual(got.filename, "manual.bin")
 
     def test_no_hint_falls_back_to_url_hash_with_type_extension(self, _sleep):
-        got = self._fetch("https://x/download?id=42", {"content-type": "application/pdf"})
+        got = self._fetch(
+            "https://x/download?id=42", {"content-type": "application/pdf"}, content=b"%PDF-1.7"
+        )
         self.assertRegex(got.filename, r"^[0-9a-f]{16}\.pdf$")
 
     def test_missing_content_type_is_octet_stream(self, _sleep):
