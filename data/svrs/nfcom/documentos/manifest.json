@@ -2,16 +2,84 @@
   "context": "svrs/nfcom/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfcom/documentos",
-  "generated_at": "2026-12-24T09:11:45+00:00",
-  "started_at": "2026-12-24T09:11:40+00:00",
-  "duration_s": 5.25,
+  "generated_at": "2026-12-25T09:12:11+00:00",
+  "started_at": "2026-12-25T09:12:07+00:00",
+  "duration_s": 3.45,
   "totals": {
-    "discovered": 32,
-    "persisted": 6,
-    "skipped": 26,
+    "discovered": 36,
+    "persisted": 4,
+    "skipped": 32,
     "failed": 0
   },
   "items": [
+    {
+      "slug": "2026-12-24_tabela-de-redutor-de-compras-governamentais",
+      "title": "Tabela de Redutor de Compras governamentais",
+      "description": "Tabela de Redutor de Compras governamentais",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT+2026.005+v.1.00+-+Redutor+de+Compras+Governamentais+para+CBS.xlsx",
+      "folder": "data/svrs/nfcom/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfcom/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais",
+      "files": [
+        "data/svrs/nfcom/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais/it-2026.005-v.1.00-redutor-de-compras-governamentais-para-cbs.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais/it-2026.005-v.1.00-redutor-de-compras-governamentais-para-cbs.xlsx"
+      ],
+      "downloaded_at": "2026-12-25T09:12:08+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_tabela-de-aliquotas-da-cbs",
+      "title": "Tabela de Aliquotas da CBS",
+      "description": "Tabela de Aliquotas da CBS",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT+2026.002+v.2.00+-+Aliquotas+da+CBS.xlsx",
+      "folder": "data/svrs/nfcom/documentos/2026-12-24_tabela-de-aliquotas-da-cbs",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfcom/documentos/2026-12-24_tabela-de-aliquotas-da-cbs",
+      "files": [
+        "data/svrs/nfcom/documentos/2026-12-24_tabela-de-aliquotas-da-cbs/it-2026.002-v.2.00-aliquotas-da-cbs.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-24_tabela-de-aliquotas-da-cbs/it-2026.002-v.2.00-aliquotas-da-cbs.xlsx"
+      ],
+      "downloaded_at": "2026-12-25T09:12:09+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_informe-tecnico-2026.005-v1.00",
+      "title": "Informe Técnico 2026.005 v1.00",
+      "description": "Informe Técnico 2026.005 v1.00",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT+2026.005+v.1.00+-+Tabela+de+Redutor+de+Compras+Governamentais+para+CBS.pdf",
+      "folder": "data/svrs/nfcom/documentos/2026-12-24_informe-tecnico-2026.005-v1.00",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfcom/documentos/2026-12-24_informe-tecnico-2026.005-v1.00",
+      "files": [
+        "data/svrs/nfcom/documentos/2026-12-24_informe-tecnico-2026.005-v1.00/it-2026.005-v.1.00-tabela-de-redutor-de-compras-governamentais-para-cbs.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-24_informe-tecnico-2026.005-v1.00/it-2026.005-v.1.00-tabela-de-redutor-de-compras-governamentais-para-cbs.pdf"
+      ],
+      "downloaded_at": "2026-12-25T09:12:10+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_informe-tecnico-2026.002-v2.00",
+      "title": "Informe Técnico 2026.002 v2.00",
+      "description": "Informe Técnico 2026.002 v2.00",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT+2026.002+v.2.00+-+Tabela+de+Aliquotas+da+CBS.pdf",
+      "folder": "data/svrs/nfcom/documentos/2026-12-24_informe-tecnico-2026.002-v2.00",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfcom/documentos/2026-12-24_informe-tecnico-2026.002-v2.00",
+      "files": [
+        "data/svrs/nfcom/documentos/2026-12-24_informe-tecnico-2026.002-v2.00/it-2026.002-v.2.00-tabela-de-aliquotas-da-cbs.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-24_informe-tecnico-2026.002-v2.00/it-2026.002-v.2.00-tabela-de-aliquotas-da-cbs.pdf"
+      ],
+      "downloaded_at": "2026-12-25T09:12:11+00:00",
+      "status": "ok"
+    },
     {
       "slug": "2026-12-23_schemas-nt-2027.001",
       "title": "Schemas NT 2027.001",
@@ -22,43 +90,43 @@
       "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001",
       "files": [
         "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00.zip",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/consSitNFComTiposBasico_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/consSitNFCom_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/consStatServNFComTiposBasico_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/consStatServNFCom_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/DFeTiposBasicos_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/evCancNFCom_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/evCancTributacaoSN_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/evCancVincPgto_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/eventoNFComTiposBasico_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/eventoNFCom_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/evTributacaoSN_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/evVincPgto_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/nfcomTiposBasico_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/nfcom_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/procEventoNFCom_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/procNFCom_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/retConsSitNFCom_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/retConsStatServNFCom_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/retEventoNFCom_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/retNFCom_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/tiposGeralNFCom_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/xmldsig-core-schema_v1.01.xsd"
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/DFeTiposBasicos_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/consSitNFComTiposBasico_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/consSitNFCom_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/consStatServNFComTiposBasico_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/consStatServNFCom_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/evCancNFCom_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/evCancTributacaoSN_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/evCancVincPgto_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/evTributacaoSN_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/evVincPgto_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/eventoNFComTiposBasico_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/eventoNFCom_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/nfcomTiposBasico_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/nfcom_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/procEventoNFCom_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/procNFCom_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/retConsSitNFCom_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/retConsStatServNFCom_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/retEventoNFCom_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/retNFCom_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/tiposGeralNFCom_v1.00.xsd",
+        "data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/xmldsig-core-schema_v1.01.xsd"
       ],
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00.zip",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/DFeTiposBasicos_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/consSitNFComTiposBasico_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/consSitNFCom_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/consStatServNFComTiposBasico_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/consStatServNFCom_v1.00.xsd",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/DFeTiposBasicos_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/evCancNFCom_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/evCancTributacaoSN_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/evCancVincPgto_v1.00.xsd",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/eventoNFComTiposBasico_v1.00.xsd",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/eventoNFCom_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/evTributacaoSN_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/evVincPgto_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/eventoNFComTiposBasico_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/eventoNFCom_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/nfcomTiposBasico_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/nfcom_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/procEventoNFCom_v1.00.xsd",
@@ -70,8 +138,8 @@
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/tiposGeralNFCom_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_schemas-nt-2027.001/pl-nfcom-1.00-nt2027.001-preco-final-1.00/PL_NFCOM_1.00_NT2027.001 Preço Final_1.00/xmldsig-core-schema_v1.01.xsd"
       ],
-      "downloaded_at": "2026-12-24T09:11:41+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_nota-tecnica-2026.005-simples-nacional-v1.02",
@@ -87,8 +155,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_nota-tecnica-2026.005-simples-nacional-v1.02/nfcom-nota-tecnica-2026-005-sn-v1.02.pdf"
       ],
-      "downloaded_at": "2026-12-24T09:11:42+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_nota-tecnica-2027.001-preco-final",
@@ -104,8 +172,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_nota-tecnica-2027.001-preco-final/nfcom-nota-tecnica-2027-preco-final-001-v1.00.pdf"
       ],
-      "downloaded_at": "2026-12-24T09:11:43+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt",
@@ -121,8 +189,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt/it-2025.002-v.1.80-cclasstrib.xlsx"
       ],
-      "downloaded_at": "2026-12-24T09:11:43+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_informe-tecnico-2027.001-novos-cclass-de-ajuste-tecnico",
@@ -138,8 +206,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_informe-tecnico-2027.001-novos-cclass-de-ajuste-tecnico/it-dfe-2027.001-v.1.00-cclass-de-ajuste-tecnico.pdf"
       ],
-      "downloaded_at": "2026-12-24T09:11:44+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80",
@@ -155,8 +223,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfcom/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80/it-2025.002-v.1.80-tabelas-de-classificacao-do-ibs-e-da-cbs.pdf"
       ],
-      "downloaded_at": "2026-12-24T09:11:45+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-02_schemas-nt-2026.005-sn-1.01",

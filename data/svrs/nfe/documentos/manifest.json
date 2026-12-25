@@ -2,16 +2,118 @@
   "context": "svrs/nfe/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos",
-  "generated_at": "2026-12-24T09:11:10+00:00",
-  "started_at": "2026-12-24T09:11:02+00:00",
-  "duration_s": 8.23,
+  "generated_at": "2026-12-25T09:11:39+00:00",
+  "started_at": "2026-12-25T09:11:29+00:00",
+  "duration_s": 9.62,
   "totals": {
-    "discovered": 113,
-    "persisted": 4,
-    "skipped": 103,
+    "discovered": 119,
+    "persisted": 6,
+    "skipped": 107,
     "failed": 0
   },
   "items": [
+    {
+      "slug": "2026-12-24_nota-tecnica-2026.007-v1.12",
+      "title": "Nota Técnica 2026.007 v1.12",
+      "description": "Nota Técnica 2026.007 v1.12",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT2026.007_v1.12+-+Emiss%C3%A3o+NF-e+sem+IE+e+RV+LCC.pdf",
+      "folder": "data/svrs/nfe/documentos/2026-12-24_nota-tecnica-2026.007-v1.12",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-24_nota-tecnica-2026.007-v1.12",
+      "files": [
+        "data/svrs/nfe/documentos/2026-12-24_nota-tecnica-2026.007-v1.12/nt2026.007-v1.12-emissao-nf-e-sem-ie-e-rv-lcc.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-24_nota-tecnica-2026.007-v1.12/nt2026.007-v1.12-emissao-nf-e-sem-ie-e-rv-lcc.pdf"
+      ],
+      "downloaded_at": "2026-12-25T09:11:31+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_nt-2026.012-v1.00-valor-final-do-produto-preco-de-gondola",
+      "title": "NT 2026.012 v1.00 - Valor final do produto (Preço de Gôndola)",
+      "description": "NT 2026.012 v1.00 - Valor final do produto (Preço de Gôndola)",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.012_Preco_de_Gondola_vFinal.pdf",
+      "folder": "data/svrs/nfe/documentos/2026-12-24_nt-2026.012-v1.00-valor-final-do-produto-preco-de-gondola",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-24_nt-2026.012-v1.00-valor-final-do-produto-preco-de-gondola",
+      "files": [
+        "data/svrs/nfe/documentos/2026-12-24_nt-2026.012-v1.00-valor-final-do-produto-preco-de-gondola/nt-2026.012-preco-de-gondola-vfinal.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-24_nt-2026.012-v1.00-valor-final-do-produto-preco-de-gondola/nt-2026.012-preco-de-gondola-vfinal.pdf"
+      ],
+      "downloaded_at": "2026-12-25T09:11:31+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_tabela-de-redutor-de-compras-governamentais",
+      "title": "Tabela de Redutor de Compras governamentais",
+      "description": "Tabela de Redutor de Compras governamentais",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT+2026.005+v.1.00+-+Redutor+de+Compras+Governamentais+para+CBS.xlsx",
+      "folder": "data/svrs/nfe/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais",
+      "files": [
+        "data/svrs/nfe/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais/it-2026.005-v.1.00-redutor-de-compras-governamentais-para-cbs.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais/it-2026.005-v.1.00-redutor-de-compras-governamentais-para-cbs.xlsx"
+      ],
+      "downloaded_at": "2026-12-25T09:11:32+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_tabela-de-aliquotas-da-cbs",
+      "title": "Tabela de Aliquotas da CBS",
+      "description": "Tabela de Aliquotas da CBS",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT+2026.002+v.2.00+-+Aliquotas+da+CBS.xlsx",
+      "folder": "data/svrs/nfe/documentos/2026-12-24_tabela-de-aliquotas-da-cbs",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-24_tabela-de-aliquotas-da-cbs",
+      "files": [
+        "data/svrs/nfe/documentos/2026-12-24_tabela-de-aliquotas-da-cbs/it-2026.002-v.2.00-aliquotas-da-cbs.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-24_tabela-de-aliquotas-da-cbs/it-2026.002-v.2.00-aliquotas-da-cbs.xlsx"
+      ],
+      "downloaded_at": "2026-12-25T09:11:33+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_informe-tecnico-2026.005-v1.00",
+      "title": "Informe Técnico 2026.005 v1.00",
+      "description": "Informe Técnico 2026.005 v1.00",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT+2026.005+v.1.00+-+Tabela+de+Redutor+de+Compras+Governamentais+para+CBS.pdf",
+      "folder": "data/svrs/nfe/documentos/2026-12-24_informe-tecnico-2026.005-v1.00",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-24_informe-tecnico-2026.005-v1.00",
+      "files": [
+        "data/svrs/nfe/documentos/2026-12-24_informe-tecnico-2026.005-v1.00/it-2026.005-v.1.00-tabela-de-redutor-de-compras-governamentais-para-cbs.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-24_informe-tecnico-2026.005-v1.00/it-2026.005-v.1.00-tabela-de-redutor-de-compras-governamentais-para-cbs.pdf"
+      ],
+      "downloaded_at": "2026-12-25T09:11:34+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_informe-tecnico-2026.002-v2.00",
+      "title": "Informe Técnico 2026.002 v2.00",
+      "description": "Informe Técnico 2026.002 v2.00",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT+2026.002+v.2.00+-+Tabela+de+Aliquotas+da+CBS.pdf",
+      "folder": "data/svrs/nfe/documentos/2026-12-24_informe-tecnico-2026.002-v2.00",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos/2026-12-24_informe-tecnico-2026.002-v2.00",
+      "files": [
+        "data/svrs/nfe/documentos/2026-12-24_informe-tecnico-2026.002-v2.00/it-2026.002-v.2.00-tabela-de-aliquotas-da-cbs.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-24_informe-tecnico-2026.002-v2.00/it-2026.002-v.2.00-tabela-de-aliquotas-da-cbs.pdf"
+      ],
+      "downloaded_at": "2026-12-25T09:11:35+00:00",
+      "status": "ok"
+    },
     {
       "slug": "2026-12-23_nota-tecnica-2026.011-v1.01-eventos-rtc",
       "title": "Nota Técnica 2026.011 v1.01 - Eventos RTC",
@@ -26,8 +128,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-23_nota-tecnica-2026.011-v1.01-eventos-rtc/nt-2026.011-v1.01-eventos-rtc-261223-1230.pdf"
       ],
-      "downloaded_at": "2026-12-24T09:11:04+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_nota-tecnica-2025.002-v1.62-rtc",
@@ -43,8 +145,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-23_nota-tecnica-2025.002-v1.62-rtc/nt-2025.002-v1.62-rtc-nf-e-ibs-cbs-is-261223-1900.pdf"
       ],
-      "downloaded_at": "2026-12-24T09:11:04+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt",
@@ -60,8 +162,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt/it-2025.002-v.1.80-cclasstrib.xlsx"
       ],
-      "downloaded_at": "2026-12-24T09:11:05+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80",
@@ -77,8 +179,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80/it-2025.002-v.1.80-tabelas-de-classificacao-do-ibs-e-da-cbs.pdf"
       ],
-      "downloaded_at": "2026-12-24T09:11:06+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-07_pacote-de-schemas-no-010i-v1.02-nt-2025.002-v1.60-e-nt-2026.011-v1.00",
@@ -1514,7 +1616,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-24T09:11:06+00:00",
+      "downloaded_at": "2026-12-25T09:11:35+00:00",
       "status": "empty"
     },
     {
@@ -2104,7 +2206,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-24T09:11:07+00:00",
+      "downloaded_at": "2026-12-25T09:11:36+00:00",
       "status": "empty"
     },
     {
@@ -2117,7 +2219,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-24T09:11:08+00:00",
+      "downloaded_at": "2026-12-25T09:11:36+00:00",
       "status": "empty"
     },
     {
@@ -2130,7 +2232,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-24T09:11:09+00:00",
+      "downloaded_at": "2026-12-25T09:11:37+00:00",
       "status": "empty"
     },
     {
@@ -2143,7 +2245,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-24T09:11:09+00:00",
+      "downloaded_at": "2026-12-25T09:11:38+00:00",
       "status": "empty"
     },
     {
@@ -2156,7 +2258,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-24T09:11:10+00:00",
+      "downloaded_at": "2026-12-25T09:11:39+00:00",
       "status": "empty"
     },
     {

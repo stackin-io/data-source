@@ -2,16 +2,84 @@
   "context": "svrs/mdfe/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/mdfe/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/mdfe/documentos",
-  "generated_at": "2026-12-24T09:11:27+00:00",
-  "started_at": "2026-12-24T09:11:24+00:00",
-  "duration_s": 2.65,
+  "generated_at": "2026-12-25T09:11:56+00:00",
+  "started_at": "2026-12-25T09:11:52+00:00",
+  "duration_s": 3.45,
   "totals": {
-    "discovered": 30,
-    "persisted": 2,
-    "skipped": 28,
+    "discovered": 34,
+    "persisted": 4,
+    "skipped": 30,
     "failed": 0
   },
   "items": [
+    {
+      "slug": "2026-12-24_tabela-de-aliquotas-da-cbs",
+      "title": "Tabela de Aliquotas da CBS",
+      "description": "Tabela de Aliquotas da CBS",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT+2026.002+v.2.00+-+Aliquotas+da+CBS.xlsx",
+      "folder": "data/svrs/mdfe/documentos/2026-12-24_tabela-de-aliquotas-da-cbs",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/mdfe/documentos/2026-12-24_tabela-de-aliquotas-da-cbs",
+      "files": [
+        "data/svrs/mdfe/documentos/2026-12-24_tabela-de-aliquotas-da-cbs/it-2026.002-v.2.00-aliquotas-da-cbs.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/mdfe/documentos/2026-12-24_tabela-de-aliquotas-da-cbs/it-2026.002-v.2.00-aliquotas-da-cbs.xlsx"
+      ],
+      "downloaded_at": "2026-12-25T09:11:53+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_tabela-de-redutor-de-compras-governamentais",
+      "title": "Tabela de Redutor de Compras governamentais",
+      "description": "Tabela de Redutor de Compras governamentais",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT+2026.005+v.1.00+-+Redutor+de+Compras+Governamentais+para+CBS.xlsx",
+      "folder": "data/svrs/mdfe/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/mdfe/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais",
+      "files": [
+        "data/svrs/mdfe/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais/it-2026.005-v.1.00-redutor-de-compras-governamentais-para-cbs.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/mdfe/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais/it-2026.005-v.1.00-redutor-de-compras-governamentais-para-cbs.xlsx"
+      ],
+      "downloaded_at": "2026-12-25T09:11:54+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_informe-tecnico-2026.005-v1.00",
+      "title": "Informe Técnico 2026.005 v1.00",
+      "description": "Informe Técnico 2026.005 v1.00",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT+2026.005+v.1.00+-+Tabela+de+Redutor+de+Compras+Governamentais+para+CBS.pdf",
+      "folder": "data/svrs/mdfe/documentos/2026-12-24_informe-tecnico-2026.005-v1.00",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/mdfe/documentos/2026-12-24_informe-tecnico-2026.005-v1.00",
+      "files": [
+        "data/svrs/mdfe/documentos/2026-12-24_informe-tecnico-2026.005-v1.00/it-2026.005-v.1.00-tabela-de-redutor-de-compras-governamentais-para-cbs.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/mdfe/documentos/2026-12-24_informe-tecnico-2026.005-v1.00/it-2026.005-v.1.00-tabela-de-redutor-de-compras-governamentais-para-cbs.pdf"
+      ],
+      "downloaded_at": "2026-12-25T09:11:55+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_informe-tecnico-2026.002-v2.00",
+      "title": "Informe Técnico 2026.002 v2.00",
+      "description": "Informe Técnico 2026.002 v2.00",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT+2026.002+v.2.00+-+Tabela+de+Aliquotas+da+CBS.pdf",
+      "folder": "data/svrs/mdfe/documentos/2026-12-24_informe-tecnico-2026.002-v2.00",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/mdfe/documentos/2026-12-24_informe-tecnico-2026.002-v2.00",
+      "files": [
+        "data/svrs/mdfe/documentos/2026-12-24_informe-tecnico-2026.002-v2.00/it-2026.002-v.2.00-tabela-de-aliquotas-da-cbs.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/mdfe/documentos/2026-12-24_informe-tecnico-2026.002-v2.00/it-2026.002-v.2.00-tabela-de-aliquotas-da-cbs.pdf"
+      ],
+      "downloaded_at": "2026-12-25T09:11:56+00:00",
+      "status": "ok"
+    },
     {
       "slug": "2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt",
       "title": "Tabela de Código de Classificação Tributária da RT",
@@ -26,8 +94,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/mdfe/documentos/2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt/it-2025.002-v.1.80-cclasstrib.xlsx"
       ],
-      "downloaded_at": "2026-12-24T09:11:25+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80",
@@ -43,8 +111,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/mdfe/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80/it-2025.002-v.1.80-tabelas-de-classificacao-do-ibs-e-da-cbs.pdf"
       ],
-      "downloaded_at": "2026-12-24T09:11:27+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-10-01_tabela-de-codigos-de-credito-presumido",
