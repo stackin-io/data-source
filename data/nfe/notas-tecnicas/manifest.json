@@ -2,16 +2,50 @@
   "context": "nfe/notas-tecnicas",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/notas-tecnicas",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/notas-tecnicas",
-  "generated_at": "2026-12-24T16:00:31+00:00",
-  "started_at": "2026-12-24T16:00:27+00:00",
-  "duration_s": 3.66,
+  "generated_at": "2026-12-25T01:18:06+00:00",
+  "started_at": "2026-12-25T01:17:58+00:00",
+  "duration_s": 7.5,
   "totals": {
-    "discovered": 338,
-    "persisted": 0,
+    "discovered": 340,
+    "persisted": 2,
     "skipped": 336,
     "failed": 0
   },
   "items": [
+    {
+      "slug": "2026-12-24_nota-tecnica-2026.011-v1.01-publicada-em-24122026",
+      "title": "Nota Técnica 2026.011 v1.01 - Publicada em 24/12/2026",
+      "description": "Nota Técnica 2026.011 v1.01",
+      "published_at": "2026-12-24",
+      "source_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=8//E5DW4zYk=",
+      "folder": "data/nfe/notas-tecnicas/2026-12-24_nota-tecnica-2026.011-v1.01-publicada-em-24122026",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/notas-tecnicas/2026-12-24_nota-tecnica-2026.011-v1.01-publicada-em-24122026",
+      "files": [
+        "data/nfe/notas-tecnicas/2026-12-24_nota-tecnica-2026.011-v1.01-publicada-em-24122026/NT_2026.011_v1.01_Eventos_RTC_261223_1230.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/notas-tecnicas/2026-12-24_nota-tecnica-2026.011-v1.01-publicada-em-24122026/NT_2026.011_v1.01_Eventos_RTC_261223_1230.pdf"
+      ],
+      "downloaded_at": "2026-12-25T01:18:04+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_nota-tecnica-2025.002-v1.62-publicada-em-24122026",
+      "title": "Nota Técnica 2025.002 v1.62 - Publicada em 24/12/2026",
+      "description": "Nota Técnica 2025.002 v1.62",
+      "published_at": "2026-12-24",
+      "source_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=jSbrC2dPO8M=",
+      "folder": "data/nfe/notas-tecnicas/2026-12-24_nota-tecnica-2025.002-v1.62-publicada-em-24122026",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/notas-tecnicas/2026-12-24_nota-tecnica-2025.002-v1.62-publicada-em-24122026",
+      "files": [
+        "data/nfe/notas-tecnicas/2026-12-24_nota-tecnica-2025.002-v1.62-publicada-em-24122026/NT_2025.002_v1.62_RTC_NF-e_IBS_CBS_IS_261223_1900.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/notas-tecnicas/2026-12-24_nota-tecnica-2025.002-v1.62-publicada-em-24122026/NT_2025.002_v1.62_RTC_NF-e_IBS_CBS_IS_261223_1900.pdf"
+      ],
+      "downloaded_at": "2026-12-25T01:18:05+00:00",
+      "status": "ok"
+    },
     {
       "slug": "2026-12-23_nota-tecnica-2026.007-v1.12-publicada-em-23122026",
       "title": "Nota Técnica 2026.007 v1.12 - Publicada em 23/12/2026",
@@ -5734,7 +5768,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-24T16:00:31+00:00",
+      "downloaded_at": "2026-12-25T01:18:05+00:00",
       "status": "no_file"
     },
     {
@@ -5747,7 +5781,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-24T16:00:31+00:00",
+      "downloaded_at": "2026-12-25T01:18:06+00:00",
       "status": "no_file"
     }
   ]
