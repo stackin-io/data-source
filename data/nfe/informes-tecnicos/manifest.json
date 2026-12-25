@@ -2,16 +2,67 @@
   "context": "nfe/informes-tecnicos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/informes-tecnicos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/informes-tecnicos",
-  "generated_at": "2026-12-24T16:00:35+00:00",
-  "started_at": "2026-12-24T16:00:32+00:00",
-  "duration_s": 3.53,
+  "generated_at": "2026-12-25T01:18:15+00:00",
+  "started_at": "2026-12-25T01:18:07+00:00",
+  "duration_s": 8.14,
   "totals": {
-    "discovered": 55,
-    "persisted": 0,
+    "discovered": 58,
+    "persisted": 3,
     "skipped": 53,
     "failed": 0
   },
   "items": [
+    {
+      "slug": "2026-12-24_informe-tecnico-2027.001-v.1.00-publicado-em-24122026",
+      "title": "Informe Técnico 2027.001 v.1.00 - Publicado em 24/12/2026",
+      "description": "Informe Técnico 2027.001 v.1.00",
+      "published_at": "2026-12-24",
+      "source_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=LA0Jum2vvHQ=",
+      "folder": "data/nfe/informes-tecnicos/2026-12-24_informe-tecnico-2027.001-v.1.00-publicado-em-24122026",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/informes-tecnicos/2026-12-24_informe-tecnico-2027.001-v.1.00-publicado-em-24122026",
+      "files": [
+        "data/nfe/informes-tecnicos/2026-12-24_informe-tecnico-2027.001-v.1.00-publicado-em-24122026/IT DFe 2027.001 v.1.00 - cClass de Ajuste Tecnico.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/informes-tecnicos/2026-12-24_informe-tecnico-2027.001-v.1.00-publicado-em-24122026/IT DFe 2027.001 v.1.00 - cClass de Ajuste Tecnico.pdf"
+      ],
+      "downloaded_at": "2026-12-25T01:18:13+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_informe-tecnico-2026.005-v1.00-publicado-em-24122026",
+      "title": "Informe Técnico 2026.005 v1.00 - Publicado em 24/12/2026",
+      "description": "Informe Técnico 2026.005 v1.00",
+      "published_at": "2026-12-24",
+      "source_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=uBodmot89E4=",
+      "folder": "data/nfe/informes-tecnicos/2026-12-24_informe-tecnico-2026.005-v1.00-publicado-em-24122026",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/informes-tecnicos/2026-12-24_informe-tecnico-2026.005-v1.00-publicado-em-24122026",
+      "files": [
+        "data/nfe/informes-tecnicos/2026-12-24_informe-tecnico-2026.005-v1.00-publicado-em-24122026/IT 2026.005 v.1.00 - Tabela de Redutor de Compras Governamentais para CBS.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/informes-tecnicos/2026-12-24_informe-tecnico-2026.005-v1.00-publicado-em-24122026/IT 2026.005 v.1.00 - Tabela de Redutor de Compras Governamentais para CBS.pdf"
+      ],
+      "downloaded_at": "2026-12-25T01:18:13+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_informe-tecnico-2026.002-v2.00-publicado-em-24122026",
+      "title": "Informe Técnico 2026.002 v2.00 - Publicado em 24/12/2026",
+      "description": "Informe Técnico 2026.002 v2.00",
+      "published_at": "2026-12-24",
+      "source_url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=nyJ5CJntHW4=",
+      "folder": "data/nfe/informes-tecnicos/2026-12-24_informe-tecnico-2026.002-v2.00-publicado-em-24122026",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/informes-tecnicos/2026-12-24_informe-tecnico-2026.002-v2.00-publicado-em-24122026",
+      "files": [
+        "data/nfe/informes-tecnicos/2026-12-24_informe-tecnico-2026.002-v2.00-publicado-em-24122026/IT 2026.002 v.2.00 - Tabela de Aliquotas da CBS.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/informes-tecnicos/2026-12-24_informe-tecnico-2026.002-v2.00-publicado-em-24122026/IT 2026.002 v.2.00 - Tabela de Aliquotas da CBS.pdf"
+      ],
+      "downloaded_at": "2026-12-25T01:18:14+00:00",
+      "status": "ok"
+    },
     {
       "slug": "2026-12-23_informe-tecnico-2025.002-v1.80-publicado-em-23122026",
       "title": "Informe Técnico 2025.002 v1.80 - Publicado em 23/12/2026",
@@ -923,7 +974,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-24T16:00:35+00:00",
+      "downloaded_at": "2026-12-25T01:18:14+00:00",
       "status": "no_file"
     },
     {
@@ -936,7 +987,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-24T16:00:35+00:00",
+      "downloaded_at": "2026-12-25T01:18:15+00:00",
       "status": "no_file"
     }
   ]
