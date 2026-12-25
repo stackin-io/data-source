@@ -2,16 +2,84 @@
   "context": "svrs/nfgas/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfgas/documentos",
-  "generated_at": "2026-12-24T09:11:56+00:00",
-  "started_at": "2026-12-24T09:11:52+00:00",
-  "duration_s": 4.22,
+  "generated_at": "2026-12-25T09:12:21+00:00",
+  "started_at": "2026-12-25T09:12:17+00:00",
+  "duration_s": 3.5,
   "totals": {
-    "discovered": 20,
-    "persisted": 5,
-    "skipped": 15,
+    "discovered": 24,
+    "persisted": 4,
+    "skipped": 20,
     "failed": 0
   },
   "items": [
+    {
+      "slug": "2026-12-24_tabela-de-aliquotas-da-cbs",
+      "title": "Tabela de Aliquotas da CBS",
+      "description": "Tabela de Aliquotas da CBS",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT+2026.002+v.2.00+-+Aliquotas+da+CBS.xlsx",
+      "folder": "data/svrs/nfgas/documentos/2026-12-24_tabela-de-aliquotas-da-cbs",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfgas/documentos/2026-12-24_tabela-de-aliquotas-da-cbs",
+      "files": [
+        "data/svrs/nfgas/documentos/2026-12-24_tabela-de-aliquotas-da-cbs/it-2026.002-v.2.00-aliquotas-da-cbs.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-24_tabela-de-aliquotas-da-cbs/it-2026.002-v.2.00-aliquotas-da-cbs.xlsx"
+      ],
+      "downloaded_at": "2026-12-25T09:12:18+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_tabela-de-redutor-de-compras-governamentais",
+      "title": "Tabela de Redutor de Compras governamentais",
+      "description": "Tabela de Redutor de Compras governamentais",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=12&nomeArquivo=IT+2026.005+v.1.00+-+Redutor+de+Compras+Governamentais+para+CBS.xlsx",
+      "folder": "data/svrs/nfgas/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfgas/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais",
+      "files": [
+        "data/svrs/nfgas/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais/it-2026.005-v.1.00-redutor-de-compras-governamentais-para-cbs.xlsx"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais/it-2026.005-v.1.00-redutor-de-compras-governamentais-para-cbs.xlsx"
+      ],
+      "downloaded_at": "2026-12-25T09:12:19+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_informe-tecnico-2026.005-v1.00",
+      "title": "Informe Técnico 2026.005 v1.00",
+      "description": "Informe Técnico 2026.005 v1.00",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT+2026.005+v.1.00+-+Tabela+de+Redutor+de+Compras+Governamentais+para+CBS.pdf",
+      "folder": "data/svrs/nfgas/documentos/2026-12-24_informe-tecnico-2026.005-v1.00",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfgas/documentos/2026-12-24_informe-tecnico-2026.005-v1.00",
+      "files": [
+        "data/svrs/nfgas/documentos/2026-12-24_informe-tecnico-2026.005-v1.00/it-2026.005-v.1.00-tabela-de-redutor-de-compras-governamentais-para-cbs.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-24_informe-tecnico-2026.005-v1.00/it-2026.005-v.1.00-tabela-de-redutor-de-compras-governamentais-para-cbs.pdf"
+      ],
+      "downloaded_at": "2026-12-25T09:12:20+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-24_informe-tecnico-2026.002-v2.00",
+      "title": "Informe Técnico 2026.002 v2.00",
+      "description": "Informe Técnico 2026.002 v2.00",
+      "published_at": "2026-12-24",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT+2026.002+v.2.00+-+Tabela+de+Aliquotas+da+CBS.pdf",
+      "folder": "data/svrs/nfgas/documentos/2026-12-24_informe-tecnico-2026.002-v2.00",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfgas/documentos/2026-12-24_informe-tecnico-2026.002-v2.00",
+      "files": [
+        "data/svrs/nfgas/documentos/2026-12-24_informe-tecnico-2026.002-v2.00/it-2026.002-v.2.00-tabela-de-aliquotas-da-cbs.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-24_informe-tecnico-2026.002-v2.00/it-2026.002-v.2.00-tabela-de-aliquotas-da-cbs.pdf"
+      ],
+      "downloaded_at": "2026-12-25T09:12:21+00:00",
+      "status": "ok"
+    },
     {
       "slug": "2026-12-23_schemas-nt-2027.001",
       "title": "Schemas NT 2027.001",
@@ -22,39 +90,39 @@
       "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001",
       "files": [
         "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00.zip",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/consSitNFGasTiposBasico_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/consSitNFGas_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/consStatServNFGasTiposBasico_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/consStatServNFGas_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/DFeTiposBasicos_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/evCancNFGas_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/evCancVincPgto_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/eventoNFGasTiposBasico_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/eventoNFGas_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/evVincPgto_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/nfgasTiposBasico_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/nfgas_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/procEventoNFGas_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/procNFGas_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/retConsSitNFGas_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/retConsStatServNFGas_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/retEventoNFGas_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/retNFGas_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/tiposGeralNFGas_v1.00.xsd",
-        "/var/jenkins_home/workspace/data-source/scrape-svrs/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/xmldsig-core-schema_v1.01.xsd"
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/DFeTiposBasicos_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/consSitNFGasTiposBasico_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/consSitNFGas_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/consStatServNFGasTiposBasico_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/consStatServNFGas_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/evCancNFGas_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/evCancVincPgto_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/evVincPgto_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/eventoNFGasTiposBasico_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/eventoNFGas_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/nfgasTiposBasico_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/nfgas_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/procEventoNFGas_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/procNFGas_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/retConsSitNFGas_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/retConsStatServNFGas_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/retEventoNFGas_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/retNFGas_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/tiposGeralNFGas_v1.00.xsd",
+        "data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/xmldsig-core-schema_v1.01.xsd"
       ],
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00.zip",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/DFeTiposBasicos_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/consSitNFGasTiposBasico_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/consSitNFGas_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/consStatServNFGasTiposBasico_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/consStatServNFGas_v1.00.xsd",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/DFeTiposBasicos_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/evCancNFGas_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/evCancVincPgto_v1.00.xsd",
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/evVincPgto_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/eventoNFGasTiposBasico_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/eventoNFGas_v1.00.xsd",
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/evVincPgto_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/nfgasTiposBasico_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/nfgas_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/procEventoNFGas_v1.00.xsd",
@@ -66,8 +134,8 @@
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/tiposGeralNFGas_v1.00.xsd",
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_schemas-nt-2027.001/pl-nfgas-nt2027.001-preco-final-1.00/PL_NFGas_NT2027.001 Preço Final_1.00/xmldsig-core-schema_v1.01.xsd"
       ],
-      "downloaded_at": "2026-12-24T09:11:53+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_nota-tecnica-2027.001-preco-final",
@@ -83,8 +151,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_nota-tecnica-2027.001-preco-final/nfgas-nota-tecnica-2027-preco-final-001-v1.00.pdf"
       ],
-      "downloaded_at": "2026-12-24T09:11:55+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt",
@@ -100,25 +168,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_tabela-de-codigo-de-classificacao-tributaria-da-rt/it-2025.002-v.1.80-cclasstrib.xlsx"
       ],
-      "downloaded_at": "2026-12-24T09:11:55+00:00",
-      "status": "ok"
-    },
-    {
-      "slug": "2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80",
-      "title": "IT 2025.002 RT Tabela de Classificação Tributária v1.80",
-      "description": "IT 2025.002 RT Tabela de Classificação Tributária v1.80",
-      "published_at": "2026-12-23",
-      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT+2025.002+v.1.80+-+Tabelas+de+Classifica%C3%A7%C3%A3o+do+IBS+e+da+CBS.pdf",
-      "folder": "data/svrs/nfgas/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfgas/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80",
-      "files": [
-        "data/svrs/nfgas/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80/it-2025.002-v.1.80-tabelas-de-classificacao-do-ibs-e-da-cbs.pdf"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80/it-2025.002-v.1.80-tabelas-de-classificacao-do-ibs-e-da-cbs.pdf"
-      ],
-      "downloaded_at": "2026-12-24T09:11:56+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_informe-tecnico-2027.001-novos-cclass-de-ajuste-tecnico",
@@ -134,8 +185,25 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_informe-tecnico-2027.001-novos-cclass-de-ajuste-tecnico/it-dfe-2027.001-v.1.00-cclass-de-ajuste-tecnico.pdf"
       ],
-      "downloaded_at": "2026-12-24T09:11:56+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
+    },
+    {
+      "slug": "2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80",
+      "title": "IT 2025.002 RT Tabela de Classificação Tributária v1.80",
+      "description": "IT 2025.002 RT Tabela de Classificação Tributária v1.80",
+      "published_at": "2026-12-23",
+      "source_url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT+2025.002+v.1.80+-+Tabelas+de+Classifica%C3%A7%C3%A3o+do+IBS+e+da+CBS.pdf",
+      "folder": "data/svrs/nfgas/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfgas/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80",
+      "files": [
+        "data/svrs/nfgas/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80/it-2025.002-v.1.80-tabelas-de-classificacao-do-ibs-e-da-cbs.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfgas/documentos/2026-12-23_it-2025.002-rt-tabela-de-classificacao-tributaria-v1.80/it-2025.002-v.1.80-tabelas-de-classificacao-do-ibs-e-da-cbs.pdf"
+      ],
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-02_nota-tecnica-2026.004-rtc-v1.02",
