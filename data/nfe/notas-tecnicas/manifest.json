@@ -2,13 +2,13 @@
   "context": "nfe/notas-tecnicas",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/notas-tecnicas",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/notas-tecnicas",
-  "generated_at": "2026-12-25T01:18:06+00:00",
-  "started_at": "2026-12-25T01:17:58+00:00",
-  "duration_s": 7.5,
+  "generated_at": "2026-12-26T01:08:23+00:00",
+  "started_at": "2026-12-26T01:08:18+00:00",
+  "duration_s": 4.97,
   "totals": {
     "discovered": 340,
-    "persisted": 2,
-    "skipped": 336,
+    "persisted": 0,
+    "skipped": 338,
     "failed": 0
   },
   "items": [
@@ -26,8 +26,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/notas-tecnicas/2026-12-24_nota-tecnica-2026.011-v1.01-publicada-em-24122026/NT_2026.011_v1.01_Eventos_RTC_261223_1230.pdf"
       ],
-      "downloaded_at": "2026-12-25T01:18:04+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-24_nota-tecnica-2025.002-v1.62-publicada-em-24122026",
@@ -43,8 +43,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/notas-tecnicas/2026-12-24_nota-tecnica-2025.002-v1.62-publicada-em-24122026/NT_2025.002_v1.62_RTC_NF-e_IBS_CBS_IS_261223_1900.pdf"
       ],
-      "downloaded_at": "2026-12-25T01:18:05+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_nota-tecnica-2026.007-v1.12-publicada-em-23122026",
@@ -5768,7 +5768,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-25T01:18:05+00:00",
+      "downloaded_at": "2026-12-26T01:08:23+00:00",
       "status": "no_file"
     },
     {
@@ -5781,7 +5781,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-25T01:18:06+00:00",
+      "downloaded_at": "2026-12-26T01:08:23+00:00",
       "status": "no_file"
     }
   ]

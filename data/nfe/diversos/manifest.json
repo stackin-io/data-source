@@ -2,13 +2,13 @@
   "context": "nfe/diversos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/diversos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/diversos",
-  "generated_at": "2026-12-25T01:18:23+00:00",
-  "started_at": "2026-12-25T01:18:16+00:00",
-  "duration_s": 6.39,
+  "generated_at": "2026-12-26T01:08:34+00:00",
+  "started_at": "2026-12-26T01:08:29+00:00",
+  "duration_s": 4.4,
   "totals": {
     "discovered": 105,
-    "persisted": 2,
-    "skipped": 101,
+    "persisted": 0,
+    "skipped": 103,
     "failed": 0
   },
   "items": [
@@ -26,8 +26,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/diversos/2026-12-24_tabela-de-redutor-de-compras-governamentais-da-cbs-publicada-em-24122026/IT 2026.005 v.1.00 - Redutor de Compras Governamentais para CBS.xlsx"
       ],
-      "downloaded_at": "2026-12-25T01:18:21+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-24_tabela-de-aliquotas-da-cbs-publicada-em-24122026",
@@ -43,8 +43,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/diversos/2026-12-24_tabela-de-aliquotas-da-cbs-publicada-em-24122026/IT 2026.002 v.2.00 - Aliquotas da CBS.xlsx"
       ],
-      "downloaded_at": "2026-12-25T01:18:21+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_tabela-de-classificacao-tributaria-do-ibs-e-cbs-publicada-em-23122026",
@@ -1569,7 +1569,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-25T01:18:22+00:00",
+      "downloaded_at": "2026-12-26T01:08:33+00:00",
       "status": "no_file"
     },
     {
@@ -1582,7 +1582,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-25T01:18:23+00:00",
+      "downloaded_at": "2026-12-26T01:08:34+00:00",
       "status": "no_file"
     },
     {

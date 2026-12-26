@@ -2,13 +2,13 @@
   "context": "nfe/informes-tecnicos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/informes-tecnicos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/informes-tecnicos",
-  "generated_at": "2026-12-25T01:18:15+00:00",
-  "started_at": "2026-12-25T01:18:07+00:00",
-  "duration_s": 8.14,
+  "generated_at": "2026-12-26T01:08:28+00:00",
+  "started_at": "2026-12-26T01:08:24+00:00",
+  "duration_s": 4.41,
   "totals": {
     "discovered": 58,
-    "persisted": 3,
-    "skipped": 53,
+    "persisted": 0,
+    "skipped": 56,
     "failed": 0
   },
   "items": [
@@ -26,8 +26,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/informes-tecnicos/2026-12-24_informe-tecnico-2027.001-v.1.00-publicado-em-24122026/IT DFe 2027.001 v.1.00 - cClass de Ajuste Tecnico.pdf"
       ],
-      "downloaded_at": "2026-12-25T01:18:13+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-24_informe-tecnico-2026.005-v1.00-publicado-em-24122026",
@@ -43,8 +43,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/informes-tecnicos/2026-12-24_informe-tecnico-2026.005-v1.00-publicado-em-24122026/IT 2026.005 v.1.00 - Tabela de Redutor de Compras Governamentais para CBS.pdf"
       ],
-      "downloaded_at": "2026-12-25T01:18:13+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-24_informe-tecnico-2026.002-v2.00-publicado-em-24122026",
@@ -60,8 +60,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/informes-tecnicos/2026-12-24_informe-tecnico-2026.002-v2.00-publicado-em-24122026/IT 2026.002 v.2.00 - Tabela de Aliquotas da CBS.pdf"
       ],
-      "downloaded_at": "2026-12-25T01:18:14+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_informe-tecnico-2025.002-v1.80-publicado-em-23122026",
@@ -974,7 +974,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-25T01:18:14+00:00",
+      "downloaded_at": "2026-12-26T01:08:28+00:00",
       "status": "no_file"
     },
     {
@@ -987,7 +987,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-25T01:18:15+00:00",
+      "downloaded_at": "2026-12-26T01:08:28+00:00",
       "status": "no_file"
     }
   ]
