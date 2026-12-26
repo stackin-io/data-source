@@ -2,13 +2,13 @@
   "context": "svrs/bpe/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/bpe/documentos",
-  "generated_at": "2026-12-25T09:12:01+00:00",
-  "started_at": "2026-12-25T09:11:57+00:00",
-  "duration_s": 3.49,
+  "generated_at": "2026-12-26T09:11:27+00:00",
+  "started_at": "2026-12-26T09:11:26+00:00",
+  "duration_s": 0.93,
   "totals": {
     "discovered": 40,
-    "persisted": 4,
-    "skipped": 36,
+    "persisted": 0,
+    "skipped": 40,
     "failed": 0
   },
   "items": [
@@ -26,8 +26,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais/it-2026.005-v.1.00-redutor-de-compras-governamentais-para-cbs.xlsx"
       ],
-      "downloaded_at": "2026-12-25T09:11:58+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-24_tabela-de-aliquotas-da-cbs",
@@ -43,8 +43,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-24_tabela-de-aliquotas-da-cbs/it-2026.002-v.2.00-aliquotas-da-cbs.xlsx"
       ],
-      "downloaded_at": "2026-12-25T09:11:59+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-24_informe-tecnico-2026.005-v1.00",
@@ -60,8 +60,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-24_informe-tecnico-2026.005-v1.00/it-2026.005-v.1.00-tabela-de-redutor-de-compras-governamentais-para-cbs.pdf"
       ],
-      "downloaded_at": "2026-12-25T09:12:00+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-24_informe-tecnico-2026.002-v2.00",
@@ -77,8 +77,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/bpe/documentos/2026-12-24_informe-tecnico-2026.002-v2.00/it-2026.002-v.2.00-tabela-de-aliquotas-da-cbs.pdf"
       ],
-      "downloaded_at": "2026-12-25T09:12:01+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_schemas-nt-2027.001",

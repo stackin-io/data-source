@@ -2,13 +2,13 @@
   "context": "svrs/nfe/documentos",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/svrs/nfe/documentos",
-  "generated_at": "2026-12-25T09:11:39+00:00",
-  "started_at": "2026-12-25T09:11:29+00:00",
-  "duration_s": 9.62,
+  "generated_at": "2026-12-26T09:11:17+00:00",
+  "started_at": "2026-12-26T09:11:11+00:00",
+  "duration_s": 5.99,
   "totals": {
     "discovered": 119,
-    "persisted": 6,
-    "skipped": 107,
+    "persisted": 0,
+    "skipped": 113,
     "failed": 0
   },
   "items": [
@@ -26,8 +26,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-24_nota-tecnica-2026.007-v1.12/nt2026.007-v1.12-emissao-nf-e-sem-ie-e-rv-lcc.pdf"
       ],
-      "downloaded_at": "2026-12-25T09:11:31+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-24_nt-2026.012-v1.00-valor-final-do-produto-preco-de-gondola",
@@ -43,8 +43,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-24_nt-2026.012-v1.00-valor-final-do-produto-preco-de-gondola/nt-2026.012-preco-de-gondola-vfinal.pdf"
       ],
-      "downloaded_at": "2026-12-25T09:11:31+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-24_tabela-de-redutor-de-compras-governamentais",
@@ -60,8 +60,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-24_tabela-de-redutor-de-compras-governamentais/it-2026.005-v.1.00-redutor-de-compras-governamentais-para-cbs.xlsx"
       ],
-      "downloaded_at": "2026-12-25T09:11:32+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-24_tabela-de-aliquotas-da-cbs",
@@ -77,8 +77,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-24_tabela-de-aliquotas-da-cbs/it-2026.002-v.2.00-aliquotas-da-cbs.xlsx"
       ],
-      "downloaded_at": "2026-12-25T09:11:33+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-24_informe-tecnico-2026.005-v1.00",
@@ -94,8 +94,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-24_informe-tecnico-2026.005-v1.00/it-2026.005-v.1.00-tabela-de-redutor-de-compras-governamentais-para-cbs.pdf"
       ],
-      "downloaded_at": "2026-12-25T09:11:34+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-24_informe-tecnico-2026.002-v2.00",
@@ -111,8 +111,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/svrs/nfe/documentos/2026-12-24_informe-tecnico-2026.002-v2.00/it-2026.002-v.2.00-tabela-de-aliquotas-da-cbs.pdf"
       ],
-      "downloaded_at": "2026-12-25T09:11:35+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-23_nota-tecnica-2026.011-v1.01-eventos-rtc",
@@ -1616,7 +1616,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-25T09:11:35+00:00",
+      "downloaded_at": "2026-12-26T09:11:14+00:00",
       "status": "empty"
     },
     {
@@ -2206,7 +2206,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-25T09:11:36+00:00",
+      "downloaded_at": "2026-12-26T09:11:14+00:00",
       "status": "empty"
     },
     {
@@ -2219,7 +2219,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-25T09:11:36+00:00",
+      "downloaded_at": "2026-12-26T09:11:15+00:00",
       "status": "empty"
     },
     {
@@ -2232,7 +2232,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-25T09:11:37+00:00",
+      "downloaded_at": "2026-12-26T09:11:16+00:00",
       "status": "empty"
     },
     {
@@ -2245,7 +2245,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-25T09:11:38+00:00",
+      "downloaded_at": "2026-12-26T09:11:17+00:00",
       "status": "empty"
     },
     {
@@ -2258,7 +2258,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-25T09:11:39+00:00",
+      "downloaded_at": "2026-12-26T09:11:17+00:00",
       "status": "empty"
     },
     {
