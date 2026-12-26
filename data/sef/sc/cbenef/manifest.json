@@ -2,9 +2,9 @@
   "context": "sef/sc/cbenef",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/sef/sc/cbenef",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/sef/sc/cbenef",
-  "generated_at": "2026-12-25T09:26:07+00:00",
-  "started_at": "2026-12-25T09:26:06+00:00",
-  "duration_s": 0.86,
+  "generated_at": "2026-12-26T09:26:06+00:00",
+  "started_at": "2026-12-26T09:26:05+00:00",
+  "duration_s": 1.0,
   "totals": {
     "discovered": 1,
     "persisted": 0,
