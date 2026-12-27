@@ -13,6 +13,7 @@ from data_source.exceptions import (
     DiscoveryError,
     ScraperError,
     TooFewItemsError,
+    UnexpectedContentError,
 )
 
 
@@ -81,6 +82,35 @@ class TestBaseScraperRun(unittest.TestCase):
         self.assertEqual(result.persisted, 1)
         self.assertEqual(result.failed, 0)
         self.assertTrue(Path(result.paths[0]).exists())
+
+    def test_an_unserved_file_is_unavailable_not_failed(self):
+        items = [
+            ScrapeItem(url="https://x/1", kind="file"),
+            ScrapeItem(url="https://x/2", kind="file"),
+        ]
+
+        class Gone(_FakeScraper):
+            def extract(self, item):
+                if item.url == "https://x/1":
+                    raise UnexpectedContentError("https://x/1 is not a PDF")
+
+                return [Artifact(filename="b.xml", data=b"<b/>")]
+
+        scraper = Gone(
+            items,
+            {},
+            settings=self.settings,
+            storage=self.storage,
+            browser=self.browser,
+            downloader=self.downloader,
+        )
+
+        result = scraper.run()
+
+        self.assertEqual(result.persisted, 1)
+        self.assertEqual(result.failed, 0)
+        self.assertEqual(result.unavailable, 1)
+        self.assertEqual(result.items[0].status, "unavailable")
 
     def test_counts_extract_errors_as_failed_and_continues(self):
         items = [

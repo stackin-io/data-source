@@ -51,7 +51,8 @@ def scrape(
         raise typer.Exit(code=3) from exc
     typer.echo(
         f"[{result.context}] discovered={result.discovered} "
-        f"persisted={result.persisted} skipped={result.skipped} failed={result.failed}"
+        f"persisted={result.persisted} skipped={result.skipped} failed={result.failed} "
+        f"unavailable={result.unavailable}"
     )
     if result.failed and not result.persisted:
         raise typer.Exit(code=2)

@@ -70,6 +70,22 @@ def _check_body(url: str, filename: str, content_type: str, data: bytes) -> None
         raise UnexpectedContentError(f"{url} answered HTML for {filename}")
 
 
+DOWNLOAD_ENDPOINT = "@@download/file"
+
+
+def _has_download_endpoint(url: str) -> bool:
+    """A `.pdf` link a CMS portal may answer with its HTML page instead of the file."""
+    path = urlparse(url).path.lower()
+
+    return path.endswith(".pdf") and DOWNLOAD_ENDPOINT not in path
+
+
+def _download_endpoint(url: str) -> str:
+    parsed = urlparse(url)
+
+    return parsed._replace(path=f"{parsed.path.rstrip('/')}/{DOWNLOAD_ENDPOINT}").geturl()
+
+
 @dataclass(frozen=True)
 class DownloadedFile:
     data: bytes
@@ -124,22 +140,21 @@ class Downloader:
             retry=retry_if_exception(_is_retryable),
         )
         def _do() -> tuple[httpx.Response, str, str]:
-            self._throttle()
-            self._log.info("download.start", url=url)
-            resp = self._client.get(url)
-            resp.raise_for_status()
-            content_type = (
-                resp.headers.get("content-type", "application/octet-stream").split(";")[0].lower()
-            )
-            filename = self._resolve_filename(url, resp.headers, title_hint, content_type)
-            _check_body(url, filename, content_type, resp.content)
+            try:
+                return self._get(url, url, title_hint)
+            except UnexpectedContentError as exc:
+                if not _has_download_endpoint(url):
+                    raise
 
-            return resp, content_type, filename
+                try:
+                    return self._get(_download_endpoint(url), url, title_hint, keep_name=False)
+                except (UnexpectedContentError, httpx.HTTPStatusError):
+                    raise exc from None
 
         try:
             resp, content_type, filename = _do()
         except UnexpectedContentError as exc:
-            raise DownloadError(f"failed to download {url}: {exc}") from exc
+            raise UnexpectedContentError(f"failed to download {url}: {exc}") from exc
         except httpx.HTTPError as exc:
             error = AccessRestrictedError if _is_restricted(exc) else DownloadError
             raise error(f"failed to download {url}: {exc}") from exc
@@ -150,6 +165,27 @@ class Downloader:
             content_type=content_type,
             last_modified=resp.headers.get("last-modified", ""),
         )
+
+    def _get(
+        self,
+        request_url: str,
+        name_url: str,
+        title_hint: str | None,
+        *,
+        keep_name: bool = True,
+    ) -> tuple[httpx.Response, str, str]:
+        self._throttle()
+        self._log.info("download.start", url=request_url)
+        resp = self._client.get(request_url)
+        resp.raise_for_status()
+        content_type = (
+            resp.headers.get("content-type", "application/octet-stream").split(";")[0].lower()
+        )
+        headers = resp.headers if keep_name else httpx.Headers()
+        filename = self._resolve_filename(name_url, headers, title_hint, content_type)
+        _check_body(request_url, filename, content_type, resp.content)
+
+        return resp, content_type, filename
 
     def get(self, url: str) -> bytes:
         return self.fetch(url).data

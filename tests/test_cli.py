@@ -88,6 +88,14 @@ class TestScrape(_CliTest):
 
         self.assertEqual(result.exit_code, 2)
 
+    def test_unavailable_items_alone_exit_0(self):
+        _FakeScraper.result = ScrapeResult(context="fake", discovered=4, skipped=3, unavailable=1)
+
+        result = self.invoke("scrape", "fake")
+
+        self.assertEqual(result.exit_code, 0, result.output)
+        self.assertIn("unavailable=1", result.output)
+
     def test_partial_failure_still_exits_0(self):
         _FakeScraper.result = ScrapeResult(context="fake", discovered=3, persisted=1, failed=2)
 
