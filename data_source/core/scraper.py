@@ -23,6 +23,7 @@ from data_source.exceptions import (
     DiscoveryError,
     ScraperError,
     TooFewItemsError,
+    UnexpectedContentError,
 )
 
 
@@ -71,6 +72,7 @@ class ScrapeResult:
     persisted: int = 0
     skipped: int = 0
     failed: int = 0
+    unavailable: int = 0
     paths: list[str] = field(default_factory=list)
     items: list[ItemRecord] = field(default_factory=list)
 
@@ -204,6 +206,12 @@ class BaseScraper(ABC):
                     result.items.append(record)
                     self._log.warning("scrape.item_restricted", url=item.url, error=str(exc))
                     continue
+                except UnexpectedContentError as exc:
+                    result.unavailable += 1
+                    record.status = "unavailable"
+                    result.items.append(record)
+                    self._log.warning("scrape.item_unavailable", url=item.url, error=str(exc))
+                    continue
                 except Exception as exc:
                     result.failed += 1
                     record.status = "failed"
@@ -254,6 +262,7 @@ class BaseScraper(ABC):
             persisted=result.persisted,
             skipped=result.skipped,
             failed=result.failed,
+            unavailable=result.unavailable,
         )
         return result
 

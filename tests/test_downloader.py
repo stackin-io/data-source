@@ -164,19 +164,19 @@ class TestFetchRetries(unittest.TestCase):
         html = httpx.Response(
             200, content=b"<html>login</html>", headers={"content-type": "text/html"}
         )
-        calls = _Calls(*[html] * 3)
+        calls = _Calls(*[html] * 6)
 
         with _downloader(calls, max_retries=3) as d, self.assertRaises(DownloadError) as ctx:
             d.fetch("https://x/manual.pdf")
 
-        self.assertEqual(calls.count, 3)
+        self.assertEqual(calls.count, 6)
         self.assertIsInstance(ctx.exception.__cause__, UnexpectedContentError)
 
     def test_pdf_link_with_html_body_and_pdf_type_fails(self, _sleep):
         page = httpx.Response(
             200, content=b"<html></html>", headers={"content-type": "application/pdf"}
         )
-        calls = _Calls(*[page] * 2)
+        calls = _Calls(*[page] * 4)
 
         with _downloader(calls, max_retries=2) as d, self.assertRaises(DownloadError):
             d.fetch("https://x/manual.pdf")
@@ -184,6 +184,7 @@ class TestFetchRetries(unittest.TestCase):
     def test_real_pdf_after_an_html_answer_is_kept(self, _sleep):
         calls = _Calls(
             httpx.Response(200, content=b"<html/>", headers={"content-type": "text/html"}),
+            httpx.Response(404),
             httpx.Response(200, content=b"%PDF-1.7", headers={"content-type": "application/pdf"}),
         )
 
@@ -191,6 +192,42 @@ class TestFetchRetries(unittest.TestCase):
             got = d.fetch("https://x/manual.pdf")
 
         self.assertEqual(got.data, b"%PDF-1.7")
+        self.assertEqual(calls.count, 3)
+
+    def test_html_page_for_a_pdf_link_falls_back_to_the_download_endpoint(self, _sleep):
+        seen = []
+
+        def handler(request):
+            seen.append(request.url.path)
+            if request.url.path.endswith("/@@download/file"):
+                return httpx.Response(
+                    200,
+                    content=b"%PDF-1.7",
+                    headers={
+                        "content-type": "application/pdf",
+                        "content-disposition": "attachment; filename*=UTF-8''Other%20Name.pdf",
+                    },
+                )
+
+            return httpx.Response(200, content=b"<html/>", headers={"content-type": "text/html"})
+
+        with _downloader(handler) as d:
+            got = d.fetch("https://x/docs/manual-20261209.pdf")
+
+        self.assertEqual(got.data, b"%PDF-1.7")
+        self.assertEqual(got.content_type, "application/pdf")
+        self.assertEqual(got.filename, "manual-20261209.pdf")
+        self.assertEqual(
+            seen, ["/docs/manual-20261209.pdf", "/docs/manual-20261209.pdf/@@download/file"]
+        )
+
+    def test_a_non_pdf_link_never_tries_the_download_endpoint(self, _sleep):
+        html = httpx.Response(200, content=b"<html/>", headers={"content-type": "text/html"})
+        calls = _Calls(*[html] * 2)
+
+        with _downloader(calls, max_retries=2) as d, self.assertRaises(UnexpectedContentError):
+            d.fetch("https://x/docs/schema.xsd")
+
         self.assertEqual(calls.count, 2)
 
     def test_transport_failure_on_every_attempt_is_a_download_error(self, _sleep):
