@@ -1,5 +1,34 @@
 # Changelog
 
+## v0.1.8 — 2026-12-27
+
+### Bug Fixes
+- **nfse:** fetch PDFs from the portal download endpoint and treat unserved files as unavailable (#345) (#346)
+
+### Chores
+- **data:** scheduled rfb/mei-ocupacoes scrape 2026-12-27T09:56Z (#344)
+- **data:** scheduled ibge/cnae scrape 2026-12-27T09:41Z (#343)
+- **data:** scheduled sef/sc scrape 2026-12-27T09:26Z (#342)
+- **data:** scheduled svrs scrape 2026-12-27T09:11Z (#341)
+- **data:** scheduled nfe scrape 2026-12-27T00:42Z (#340)
+- **data:** scheduled nfe scrape 2026-12-26T15:25Z (#339)
+- **data:** scheduled rfb/mei-ocupacoes scrape 2026-12-26T09:56Z (#338)
+- **data:** scheduled ibge/cnae scrape 2026-12-26T09:41Z (#337)
+- **data:** scheduled sef/sc scrape 2026-12-26T09:26Z (#336)
+- **data:** scheduled svrs scrape 2026-12-26T09:11Z (#335)
+- **data:** scheduled nfe scrape 2026-12-26T01:08Z (#334)
+- **data:** scheduled rfb/mei-ocupacoes scrape 2026-12-25T09:56Z (#333)
+- **data:** scheduled ibge/cnae scrape 2026-12-25T09:41Z (#332)
+- **data:** scheduled sef/sc scrape 2026-12-25T09:26Z (#331)
+- **data:** scheduled svrs scrape 2026-12-25T09:12Z (#330)
+- **data:** scheduled nfe scrape 2026-12-25T01:18Z (#327)
+- **data:** scheduled nfe scrape 2026-12-24T16:00Z (#326)
+- **data:** scheduled rfb/mei-ocupacoes scrape 2026-12-24T09:56Z (#325)
+- **data:** scheduled ibge/cnae scrape 2026-12-24T09:41Z (#324)
+- **data:** scheduled sef/sc scrape 2026-12-24T09:25Z (#323)
+- **data:** scheduled svrs scrape 2026-12-24T09:12Z (#322)
+- **data:** scheduled nfse scrape 2026-12-24T09:01Z (#321)
+
 ## v0.1.7 — 2026-12-24
 
 ### Bug Fixes
