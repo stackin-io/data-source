@@ -2,9 +2,9 @@
   "context": "nfe/notas-tecnicas",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/notas-tecnicas",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/notas-tecnicas",
-  "generated_at": "2026-12-27T15:47:33+00:00",
-  "started_at": "2026-12-27T15:47:29+00:00",
-  "duration_s": 3.77,
+  "generated_at": "2026-12-28T01:01:11+00:00",
+  "started_at": "2026-12-28T01:01:06+00:00",
+  "duration_s": 5.4,
   "totals": {
     "discovered": 340,
     "persisted": 0,
@@ -5768,7 +5768,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-27T15:47:33+00:00",
+      "downloaded_at": "2026-12-28T01:01:11+00:00",
       "status": "no_file"
     },
     {
@@ -5781,7 +5781,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-27T15:47:33+00:00",
+      "downloaded_at": "2026-12-28T01:01:11+00:00",
       "status": "no_file"
     }
   ]
