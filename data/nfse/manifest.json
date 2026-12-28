@@ -2,13 +2,13 @@
   "context": "nfse",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse",
-  "generated_at": "2026-12-24T09:01:18+00:00",
-  "started_at": "2026-12-24T09:01:14+00:00",
-  "duration_s": 4.11,
+  "generated_at": "2026-12-28T09:02:06+00:00",
+  "started_at": "2026-12-28T09:01:47+00:00",
+  "duration_s": 18.55,
   "totals": {
     "discovered": 41,
-    "persisted": 0,
-    "skipped": 41,
+    "persisted": 4,
+    "skipped": 37,
     "failed": 0
   },
   "items": [
@@ -30,6 +30,40 @@
       "status": "skipped"
     },
     {
+      "slug": "2026-12-14_api-manual-de-municipios-adn-compartilhamento",
+      "title": "API - Manual de Municípios - ADN (Compartilhamento)",
+      "description": "API - Manual de Municípios - ADN (Compartilhamento)",
+      "published_at": "2026-12-14",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-municipios-api-adn-snnfse-v3-0-20261214.pdf",
+      "folder": "data/nfse/2026-12-14_api-manual-de-municipios-adn-compartilhamento",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-12-14_api-manual-de-municipios-adn-compartilhamento",
+      "files": [
+        "data/nfse/2026-12-14_api-manual-de-municipios-adn-compartilhamento/manual-municipios-api-adn-snnfse-v3-0-20261214.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-14_api-manual-de-municipios-adn-compartilhamento/manual-municipios-api-adn-snnfse-v3-0-20261214.pdf"
+      ],
+      "downloaded_at": "2026-12-28T09:01:51+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-14_api-manual-de-municipios-emissor-publico",
+      "title": "API - Manual de Municípios - Emissor Público",
+      "description": "API - Manual de Municípios - Emissor Público",
+      "published_at": "2026-12-14",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-municipios-emissor-publico-api-snnfs-e-v1-3-20261214.pdf",
+      "folder": "data/nfse/2026-12-14_api-manual-de-municipios-emissor-publico",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-12-14_api-manual-de-municipios-emissor-publico",
+      "files": [
+        "data/nfse/2026-12-14_api-manual-de-municipios-emissor-publico/manual-municipios-emissor-publico-api-snnfs-e-v1-3-20261214.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-14_api-manual-de-municipios-emissor-publico/manual-municipios-emissor-publico-api-snnfs-e-v1-3-20261214.pdf"
+      ],
+      "downloaded_at": "2026-12-28T09:01:52+00:00",
+      "status": "ok"
+    },
+    {
       "slug": "2026-12-10_anexoi-sefinadn-dpsnfse-snnfse-v1.02",
       "title": "ANEXO_I-SEFIN_ADN-DPS_NFSe-SNNFSe-v1.02",
       "description": "ANEXO_I-SEFIN_ADN-DPS_NFSe-SNNFSe-v1.02",
@@ -45,6 +79,40 @@
       ],
       "downloaded_at": "",
       "status": "skipped"
+    },
+    {
+      "slug": "2026-12-09_guia-do-emissor-publico-nacional-web",
+      "title": "Guia do Emissor Público Nacional Web",
+      "description": "Guia do Emissor Público Nacional Web",
+      "published_at": "2026-12-09",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/guia-emissor-publico-nacional-web-snnfse-ern-v1-5-20261209.pdf",
+      "folder": "data/nfse/2026-12-09_guia-do-emissor-publico-nacional-web",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-12-09_guia-do-emissor-publico-nacional-web",
+      "files": [
+        "data/nfse/2026-12-09_guia-do-emissor-publico-nacional-web/guia-emissor-publico-nacional-web-snnfse-ern-v1-5-20261209.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-09_guia-do-emissor-publico-nacional-web/guia-emissor-publico-nacional-web-snnfse-ern-v1-5-20261209.pdf"
+      ],
+      "downloaded_at": "2026-12-28T09:02:02+00:00",
+      "status": "ok"
+    },
+    {
+      "slug": "2026-12-09_api-manual-de-contribuintes-guia-de-utilizacao-das-apis-do-adn",
+      "title": "API - Manual de Contribuintes - Guia de Utilização das APIs do ADN",
+      "description": "API - Manual de Contribuintes - Guia de Utilização das APIs do ADN",
+      "published_at": "2026-12-09",
+      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-contribuintes-api-adn-snnfse-v1-2-20261209.pdf",
+      "folder": "data/nfse/2026-12-09_api-manual-de-contribuintes-guia-de-utilizacao-das-apis-do-adn",
+      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-12-09_api-manual-de-contribuintes-guia-de-utilizacao-das-apis-do-adn",
+      "files": [
+        "data/nfse/2026-12-09_api-manual-de-contribuintes-guia-de-utilizacao-das-apis-do-adn/manual-contribuintes-api-adn-snnfse-v1-2-20261209.pdf"
+      ],
+      "file_urls": [
+        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-09_api-manual-de-contribuintes-guia-de-utilizacao-das-apis-do-adn/manual-contribuintes-api-adn-snnfse-v1-2-20261209.pdf"
+      ],
+      "downloaded_at": "2026-12-28T09:02:03+00:00",
+      "status": "ok"
     },
     {
       "slug": "2026-12-08_nfse-esquemasxsd-v1.02",
@@ -101,23 +169,6 @@
       "status": "skipped"
     },
     {
-      "slug": "2026-12-08_guia-do-emissor-publico-nacional-web",
-      "title": "Guia do Emissor Público Nacional Web",
-      "description": "Guia do Emissor Público Nacional Web",
-      "published_at": "2026-12-08",
-      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/guia-emissor-publico-nacional-web-snnfse-erv-v1.4-20261208.pdf",
-      "folder": "data/nfse/2026-12-08_guia-do-emissor-publico-nacional-web",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-12-08_guia-do-emissor-publico-nacional-web",
-      "files": [
-        "data/nfse/2026-12-08_guia-do-emissor-publico-nacional-web/guia-emissor-publico-nacional-web-snnfse-erv-v1.4-20261208.pdf"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_guia-do-emissor-publico-nacional-web/guia-emissor-publico-nacional-web-snnfse-erv-v1.4-20261208.pdf"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
       "slug": "2026-12-08_guia-do-painel-administrativo-municipal",
       "title": "Guia do Painel Administrativo Municipal",
       "description": "Guia do Painel Administrativo Municipal",
@@ -130,23 +181,6 @@
       ],
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-08_guia-do-painel-administrativo-municipal/guia-painel-administrativo-municipal-snnfse-v1.4-20261208.pdf"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
-      "slug": "2026-11-03_api-manual-de-contribuintes-guia-de-utilizacao-das-apis-do-adn-versao-1.1",
-      "title": "API - Manual de Contribuintes - Guia de Utilização das APIs do ADN - versão 1.1",
-      "description": "API - Manual de Contribuintes - Guia de Utilização das APIs do ADN - versão 1.1",
-      "published_at": "2026-11-03",
-      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-contribuintes-api-adn-snnfse-v1-1-20261103.pdf",
-      "folder": "data/nfse/2026-11-03_api-manual-de-contribuintes-guia-de-utilizacao-das-apis-do-adn-versao-1.1",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2026-11-03_api-manual-de-contribuintes-guia-de-utilizacao-das-apis-do-adn-versao-1.1",
-      "files": [
-        "data/nfse/2026-11-03_api-manual-de-contribuintes-guia-de-utilizacao-das-apis-do-adn-versao-1.1/manual-contribuintes-api-adn-snnfse-v1-1-20261103.pdf"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-11-03_api-manual-de-contribuintes-guia-de-utilizacao-das-apis-do-adn-versao-1.1/manual-contribuintes-api-adn-snnfse-v1-1-20261103.pdf"
       ],
       "downloaded_at": "",
       "status": "skipped"
@@ -388,23 +422,6 @@
       "status": "restricted"
     },
     {
-      "slug": "2025-11-25_api-manual-de-municipios-adn-compartilhamento",
-      "title": "API - Manual de Municípios - ADN (Compartilhamento)",
-      "description": "API - Manual de Municípios - ADN (Compartilhamento)",
-      "published_at": "2025-11-25",
-      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-municipios-api-adn-snnfse-v2.0-20251125.pdf",
-      "folder": "data/nfse/2025-11-25_api-manual-de-municipios-adn-compartilhamento",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2025-11-25_api-manual-de-municipios-adn-compartilhamento",
-      "files": [
-        "data/nfse/2025-11-25_api-manual-de-municipios-adn-compartilhamento/manual-municipios-api-adn-snnfse-v2.0-20251125.pdf"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2025-11-25_api-manual-de-municipios-adn-compartilhamento/manual-municipios-api-adn-snnfse-v2.0-20251125.pdf"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
       "slug": "2025-03-25_api-manual-de-municipios-cnc-cadastro-nacional-de-contribuintes",
       "title": "API - Manual de Municípios - CNC (Cadastro Nacional de Contribuintes)",
       "description": "API - Manual de Municípios - CNC (Cadastro Nacional de Contribuintes)",
@@ -434,23 +451,6 @@
       ],
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2025-03-17_api-manual-de-contribuintes-emissor-publico/manual-contribuintes-emissor-publico-api-snnfse-v1.0-20250317.pdf"
-      ],
-      "downloaded_at": "",
-      "status": "skipped"
-    },
-    {
-      "slug": "2025-03-17_api-manual-de-municipios-emissor-publico",
-      "title": "API - Manual de Municípios - Emissor Público",
-      "description": "API - Manual de Municípios - Emissor Público",
-      "published_at": "2025-03-17",
-      "source_url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-municipios-emissor-publico-api-snnfse-v1.0-20250317.pdf",
-      "folder": "data/nfse/2025-03-17_api-manual-de-municipios-emissor-publico",
-      "folder_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse/2025-03-17_api-manual-de-municipios-emissor-publico",
-      "files": [
-        "data/nfse/2025-03-17_api-manual-de-municipios-emissor-publico/manual-municipios-emissor-publico-api-snnfse-v1.0-20250317.pdf"
-      ],
-      "file_urls": [
-        "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2025-03-17_api-manual-de-municipios-emissor-publico/manual-municipios-emissor-publico-api-snnfse-v1.0-20250317.pdf"
       ],
       "downloaded_at": "",
       "status": "skipped"
