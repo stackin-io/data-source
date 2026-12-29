@@ -2,13 +2,13 @@
   "context": "nfse",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfse",
-  "generated_at": "2026-12-28T09:02:06+00:00",
-  "started_at": "2026-12-28T09:01:47+00:00",
-  "duration_s": 18.55,
+  "generated_at": "2026-12-29T09:01:20+00:00",
+  "started_at": "2026-12-29T09:01:16+00:00",
+  "duration_s": 4.12,
   "totals": {
     "discovered": 41,
-    "persisted": 4,
-    "skipped": 37,
+    "persisted": 0,
+    "skipped": 41,
     "failed": 0
   },
   "items": [
@@ -43,8 +43,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-14_api-manual-de-municipios-adn-compartilhamento/manual-municipios-api-adn-snnfse-v3-0-20261214.pdf"
       ],
-      "downloaded_at": "2026-12-28T09:01:51+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-14_api-manual-de-municipios-emissor-publico",
@@ -60,8 +60,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-14_api-manual-de-municipios-emissor-publico/manual-municipios-emissor-publico-api-snnfs-e-v1-3-20261214.pdf"
       ],
-      "downloaded_at": "2026-12-28T09:01:52+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-10_anexoi-sefinadn-dpsnfse-snnfse-v1.02",
@@ -94,8 +94,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-09_guia-do-emissor-publico-nacional-web/guia-emissor-publico-nacional-web-snnfse-ern-v1-5-20261209.pdf"
       ],
-      "downloaded_at": "2026-12-28T09:02:02+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-09_api-manual-de-contribuintes-guia-de-utilizacao-das-apis-do-adn",
@@ -111,8 +111,8 @@
       "file_urls": [
         "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfse/2026-12-09_api-manual-de-contribuintes-guia-de-utilizacao-das-apis-do-adn/manual-contribuintes-api-adn-snnfse-v1-2-20261209.pdf"
       ],
-      "downloaded_at": "2026-12-28T09:02:03+00:00",
-      "status": "ok"
+      "downloaded_at": "",
+      "status": "skipped"
     },
     {
       "slug": "2026-12-08_nfse-esquemasxsd-v1.02",
