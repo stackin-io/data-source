@@ -2,9 +2,9 @@
   "context": "nfe/manuais",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/nfe/manuais",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/nfe/manuais",
-  "generated_at": "2026-12-28T19:35:33+00:00",
-  "started_at": "2026-12-28T19:35:29+00:00",
-  "duration_s": 4.33,
+  "generated_at": "2026-12-29T03:42:14+00:00",
+  "started_at": "2026-12-29T03:42:10+00:00",
+  "duration_s": 3.77,
   "totals": {
     "discovered": 14,
     "persisted": 0,
@@ -22,7 +22,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-28T19:35:33+00:00",
+      "downloaded_at": "2026-12-29T03:42:14+00:00",
       "status": "no_file"
     },
     {
@@ -35,7 +35,7 @@
       "folder_url": "",
       "files": [],
       "file_urls": [],
-      "downloaded_at": "2026-12-28T19:35:33+00:00",
+      "downloaded_at": "2026-12-29T03:42:14+00:00",
       "status": "no_file"
     },
     {
