@@ -2,9 +2,9 @@
   "context": "rfb/mei-ocupacoes",
   "public_base_url": "https://raw.githubusercontent.com/stackin-io/data-source/master/data/rfb/mei-ocupacoes",
   "browse_url": "https://github.com/stackin-io/data-source/tree/master/data/rfb/mei-ocupacoes",
-  "generated_at": "2026-12-29T09:56:03+00:00",
-  "started_at": "2026-12-29T09:55:55+00:00",
-  "duration_s": 7.68,
+  "generated_at": "2026-12-30T09:55:59+00:00",
+  "started_at": "2026-12-30T09:55:52+00:00",
+  "duration_s": 6.7,
   "totals": {
     "discovered": 1,
     "persisted": 0,
