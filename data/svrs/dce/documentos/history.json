@@ -1285,5 +1285,16 @@
       "skipped": 19,
       "failed": 0
     }
+  },
+  {
+    "started_at": "2027-01-01T09:11:23+00:00",
+    "generated_at": "2027-01-01T09:11:24+00:00",
+    "duration_s": 0.77,
+    "totals": {
+      "discovered": 19,
+      "persisted": 0,
+      "skipped": 19,
+      "failed": 0
+    }
   }
 ]
